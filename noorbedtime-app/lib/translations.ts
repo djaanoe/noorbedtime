@@ -3,7 +3,7 @@ import path from "path";
 import { getStoryBySlug } from "@/lib/stories";
 import { Story } from "@/types";
 
-export type Lang = "ur" | "tr" | "zh";
+export type Lang = "ur" | "tr" | "fr";
 
 export interface LangConfig {
   code: Lang;
@@ -83,30 +83,30 @@ export const LANGS: Record<Lang, LangConfig> = {
       moreStories: "Diğer hikâyeler",
     },
   },
-  zh: {
-    code: "zh",
-    htmlLang: "zh-Hans",
+  fr: {
+    code: "fr",
+    htmlLang: "fr",
     dir: "ltr",
-    nativeName: "简体中文",
+    nativeName: "Français",
     ui: {
-      homeTitle: "儿童伊斯兰睡前故事 | 免费中文故事 — NoorBedtime",
-      homeH1: "免费儿童伊斯兰睡前故事",
+      homeTitle: "Histoires islamiques pour enfants avant de dormir | Gratuites en français — NoorBedtime",
+      homeH1: "Histoires islamiques gratuites pour enfants, à lire avant de dormir",
       homeDescription:
-        "根据《古兰经》和可靠圣训改编的免费儿童伊斯兰绘本睡前故事，中文版。每个故事都注明出处，适合睡前亲子共读。",
+        "Histoires islamiques illustrées et gratuites pour enfants, inspirées du Coran et des hadiths authentiques, en français. Chaque histoire cite sa source. Idéales pour le coucher.",
       homeIntro:
-        "这是 NoorBedtime 故事的中文版。每个故事都免费，取材于《古兰经》或可靠圣训，并注明出处。",
-      storyTitleSuffix: "儿童伊斯兰睡前故事",
-      breadcrumbHome: "首页",
-      breadcrumbLibrary: "中文故事",
-      source: "伊斯兰出处",
-      page: (n, t) => `第 ${n} 页，共 ${t} 页`,
-      minRead: (n) => `阅读约 ${n} 分钟`,
-      ages: (r) => `${r} 岁`,
+        "Voici la version française des histoires de NoorBedtime. Chaque histoire est gratuite, inspirée du Coran ou d'un hadith authentique, et cite sa source.",
+      storyTitleSuffix: "Histoire islamique pour enfants",
+      breadcrumbHome: "Accueil",
+      breadcrumbLibrary: "Histoires en français",
+      source: "Source islamique",
+      page: (n, t) => `Page ${n} sur ${t}`,
+      minRead: (n) => `${n} min de lecture`,
+      ages: (r) => `${r} ans`,
       readInEnglish: "Read in English",
-      allStories: "全部中文故事",
-      readStory: "阅读故事",
-      freeNote: "NoorBedtime 对每个家庭都是免费的。",
-      moreStories: "更多故事",
+      allStories: "Toutes les histoires en français",
+      readStory: "Lire l'histoire",
+      freeNote: "NoorBedtime est gratuit pour toutes les familles.",
+      moreStories: "Autres histoires",
     },
   },
 };

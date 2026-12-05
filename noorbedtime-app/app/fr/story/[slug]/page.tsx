@@ -9,14 +9,14 @@ interface Props {
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return getTranslatedSlugs("zh").map((slug) => ({ slug }));
+  return getTranslatedSlugs("fr").map((slug) => ({ slug }));
 }
 
 export function generateMetadata({ params }: Props) {
-  return storyMetadata("zh", params.slug);
+  return storyMetadata("fr", params.slug);
 }
 
 export default function Page({ params }: Props) {
-  if (!getTranslatedSlugs("zh").includes(params.slug)) notFound();
-  return <TranslatedStory lang="zh" slug={params.slug} />;
+  if (!getTranslatedSlugs("fr").includes(params.slug)) notFound();
+  return <TranslatedStory lang="fr" slug={params.slug} />;
 }
