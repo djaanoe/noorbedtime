@@ -1,0 +1,7 @@
+# Next.js writes OG images without a file extension; tell browsers and social crawlers they are PNGs.
+/opengraph-image
+  Content-Type: image/png
+/*/opengraph-image
+  Content-Type: image/png
+/*/*/opengraph-image
+  Content-Type: image/png
