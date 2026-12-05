@@ -39,7 +39,12 @@ export default async function StoryPage({ params }: Props) {
   const story = getStoryBySlug(slug);
   if (!story) notFound();
 
-  const previewPages = story.pages.slice(0, 2);
+  const firstSentence = (text: string) => {
+    const t = text.replace(/\s+/g, " ").trim();
+    const end = t.search(/[.!?](\s|$)/);
+    const sentence = end > 0 ? t.slice(0, end + 1) : t;
+    return sentence.length > 140 ? sentence.slice(0, 137) + "..." : sentence;
+  };
   const ageUrl = AGE_TIER_RANGES[story.age_tier].replace("Ages ", "");
   const themeSlug = themeToSlug(story.theme);
   const relatedStories = getStoriesByTheme(themeSlug)
@@ -68,6 +73,16 @@ export default async function StoryPage({ params }: Props) {
       audience: { "@type": "Audience", audienceType: `Children ${story.age_range}` },
       about: story.theme,
       citation: story.source_reference,
+      isBasedOn: story.source_detail
+        ? `${story.source_reference}: ${story.source_detail}`
+        : story.source_reference,
+      inLanguage: "en",
+      isFamilyFriendly: true,
+      isAccessibleForFree: true,
+      numberOfPages: story.pages.length,
+      typicalAgeRange: story.age_range,
+      image: `https://noorbedtime.com/illustrations/${slug}/page-00.webp`,
+      publisher: { "@type": "Organization", name: "NoorBedtime", url: "https://noorbedtime.com" },
       url: `https://noorbedtime.com/story/${slug}`,
     },
     {
@@ -181,42 +196,46 @@ export default async function StoryPage({ params }: Props) {
             </div>
           </div>
 
-          {/* Preview */}
-          <div className="mt-12">
-            <h2 className="text-lg font-bold mb-4 flex items-center gap-2" style={{ fontFamily: "Outfit, sans-serif" }}>
-              <span className="text-gold">✨</span> Preview — First 2 Pages
+          {/* Full story text, rendered on the server so search engines can read it */}
+          <article className="mt-12">
+            <h2 className="text-lg font-bold mb-6 flex items-center gap-2" style={{ fontFamily: "Outfit, sans-serif" }}>
+              <span className="text-gold">✨</span> Read {story.title}
             </h2>
-            <div className="grid sm:grid-cols-2 gap-4">
-              {previewPages.map((page) => (
-                <div
+            <div className="space-y-6">
+              {story.pages.map((page) => (
+                <section
                   key={page.page_number}
-                  className="bg-navy-lighter rounded-xl overflow-hidden border border-gray-700/30"
+                  className="bg-navy-lighter rounded-xl overflow-hidden border border-gray-700/30 grid sm:grid-cols-[240px_1fr]"
                 >
-                  <div className="relative aspect-[4/3]">
+                  <div className="relative aspect-[4/3] sm:aspect-auto sm:min-h-[180px]">
                     <Image
                       src={`/illustrations/${slug}/page-${String(page.page_number).padStart(2, "0")}.webp`}
-                      alt={`Page ${page.page_number}`}
+                      alt={`${story.title}, page ${page.page_number}: ${firstSentence(page.text)}`}
                       fill
+                      sizes="(min-width: 640px) 240px, 100vw"
                       className="object-cover"
+                      loading="lazy"
                     />
                   </div>
-                  <div className="p-4">
-                    <p className="text-sm text-gray-300 leading-relaxed">{page.text}</p>
+                  <div className="p-5">
+                    <p className="text-xs text-gray-500 mb-2">Page {page.page_number} of {story.pages.length}</p>
+                    <p className="text-gray-200 leading-relaxed">{page.text}</p>
                   </div>
-                </div>
+                </section>
               ))}
             </div>
-            <div className="mt-4 text-center py-6 border border-dashed border-gold/20 rounded-xl bg-gold/5">
-              <p className="text-gray-400 text-sm mb-3">All 50+ stories are free — no account needed.</p>
+            <div className="mt-6 text-center py-6 border border-dashed border-gold/20 rounded-xl bg-gold/5">
+              <p className="text-gray-400 text-sm mb-3">Reading with your child? Open the page-by-page reader.</p>
               <Link
                 href={`/read/${slug}`}
                 className="inline-block bg-gold text-navy font-bold px-6 py-2.5 rounded-xl hover:bg-gold-light transition-colors text-sm"
                 style={{ fontFamily: "Outfit, sans-serif" }}
               >
-                Read Full Story →
+                Open Story Reader →
               </Link>
             </div>
-          </div>
+          </article>
+
           {/* Related stories */}
           {relatedStories.length > 0 && (
             <div className="mt-12">
