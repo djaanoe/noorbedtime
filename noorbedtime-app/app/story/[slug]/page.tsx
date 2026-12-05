@@ -8,6 +8,7 @@ import StoryCard from "@/components/StoryCard";
 import { getAllStories, getStoryBySlug, getStoriesByTheme, AGE_TIER_LABELS, AGE_TIER_RANGES, themeToSlug, themeToLabel, CATEGORIES } from "@/lib/stories";
 import { PROPHETS } from "@/lib/prophets";
 import { getPostsForStory, getProphetsForStory } from "@/lib/blog-related";
+import { LANGS, getLangsForStory, storyAlternates } from "@/lib/translations";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -25,7 +26,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${story.title} — Islamic Bedtime Story for Kids`,
     description: story.description,
-    alternates: { canonical: `https://noorbedtime.com/story/${slug}` },
+    alternates: {
+      canonical: `https://noorbedtime.com/story/${slug}`,
+      ...(getLangsForStory(slug).length > 0 ? { languages: storyAlternates(slug) } : {}),
+    },
     openGraph: {
       title: story.title,
       description: story.description,
@@ -52,6 +56,7 @@ export default async function StoryPage({ params }: Props) {
     .filter((s) => s.slug !== slug)
     .slice(0, 4);
 
+  const translatedLangs = getLangsForStory(slug);
   const guides = getPostsForStory(slug);
   const prophetPages = getProphetsForStory(slug);
 
@@ -163,6 +168,25 @@ export default async function StoryPage({ params }: Props) {
                   </div>
                 </div>
               </div>
+
+              {translatedLangs.length > 0 && (
+                <p className="text-xs text-gray-500 mb-4">
+                  Also available in:{" "}
+                  {translatedLangs.map((l, i) => (
+                    <span key={l}>
+                      {i > 0 && " · "}
+                      <Link
+                        href={`/${l}/story/${slug}`}
+                        hrefLang={LANGS[l].htmlLang}
+                        lang={LANGS[l].htmlLang}
+                        className="text-gold hover:underline"
+                      >
+                        {LANGS[l].nativeName}
+                      </Link>
+                    </span>
+                  ))}
+                </p>
+              )}
 
               <div className="flex flex-col sm:flex-row gap-3 mb-8">
                 <Link
