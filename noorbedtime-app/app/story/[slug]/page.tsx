@@ -236,6 +236,23 @@ export default async function StoryPage({ params }: Props) {
             </div>
           </article>
 
+          {/* Donate */}
+          <div className="mt-8 bg-gradient-to-br from-gold/10 to-navy-lighter rounded-xl p-5 border border-gold/20 text-center">
+            <p className="text-white text-sm font-semibold mb-1" style={{ fontFamily: "Outfit, sans-serif" }}>
+              NoorBedtime is free for every family 💛
+            </p>
+            <p className="text-gray-400 text-xs mb-3">
+              Support us to keep the stories flowing for Muslim children everywhere.
+            </p>
+            <Link
+              href="/donate"
+              className="inline-block text-xs font-bold text-navy bg-gold px-4 py-2 rounded-full hover:bg-gold-light transition-colors"
+              style={{ fontFamily: "Outfit, sans-serif" }}
+            >
+              ❤️ Support NoorBedtime
+            </Link>
+          </div>
+
           {/* Related stories */}
           {relatedStories.length > 0 && (
             <div className="mt-12">

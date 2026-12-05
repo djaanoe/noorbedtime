@@ -34,15 +34,15 @@ export default function DonatePage() {
                 Your support helps us create more illustrated stories for Muslim children around the world.
               </p>
               <a
-                href={DONATE_CONFIG.kofiPageUrl}
+                href={DONATE_CONFIG.paypalUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block bg-gold text-navy font-bold py-4 rounded-xl hover:bg-gold-light transition-colors text-base"
                 style={{ fontFamily: "Outfit, sans-serif" }}
               >
-                ❤️ Donate via Ko-fi
+                ❤️ Donate via PayPal
               </a>
-              <p className="text-gray-600 text-xs mt-3">Powered by Ko-fi · Any amount helps</p>
+              <p className="text-gray-500 text-xs mt-3">No PayPal account needed. You can pay by card as a guest. Any amount helps.</p>
             </div>
           ) : (
             <div className="bg-gradient-to-br from-gold/10 to-navy-lighter rounded-2xl p-10 border border-gold/30 max-w-sm mx-auto mb-8">
