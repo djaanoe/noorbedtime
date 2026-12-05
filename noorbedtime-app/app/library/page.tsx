@@ -1,6 +1,5 @@
 import { Metadata } from "next";
 
-export const dynamic = "force-dynamic";
 import { getAllStories } from "@/lib/stories";
 import LibraryClient from "./LibraryClient";
 

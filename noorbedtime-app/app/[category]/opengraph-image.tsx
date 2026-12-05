@@ -1,6 +1,10 @@
 import { ImageResponse } from "next/og";
 import { CATEGORIES } from "@/lib/stories";
 
+export function generateStaticParams() {
+  return Object.keys(CATEGORIES).map((category) => ({ category }));
+}
+
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -39,7 +43,7 @@ export default function OgImage({ params }: Props) {
             lineHeight: 1.1,
           }}
         >
-          {label} Stories
+          {`${label} Stories`}
         </div>
         <div
           style={{
