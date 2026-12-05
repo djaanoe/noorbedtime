@@ -1,6 +1,10 @@
 import { ImageResponse } from "next/og";
 import { PROPHETS } from "@/lib/prophets";
 
+export function generateStaticParams() {
+  return Object.keys(PROPHETS).map((prophet) => ({ prophet }));
+}
+
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
