@@ -10,6 +10,10 @@ export const HOME_FAQ: HomeFaq[] = [
     a: "Islamic bedtime stories are short, gentle tales inspired by the Quran, Prophet traditions (Hadith), and Islamic history. They help Muslim children learn values like gratitude, patience, and kindness through the lives of prophets and companions.",
   },
   {
+    q: "Where can I find free Islamic bed time stories for kids?",
+    a: "Right here. NoorBedtime has 50+ free, illustrated Islamic bed time stories for kids aged 3–12, from the Quran, authentic hadith and Muslim history. Pick a story by age or by theme, read it on any device, and no sign-up is needed.",
+  },
+  {
     q: "How much does NoorBedtime cost?",
     a: "NoorBedtime is completely free. All 50+ stories are available to every family — no account needed, no payment required.",
   },

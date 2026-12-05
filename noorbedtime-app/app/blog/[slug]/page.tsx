@@ -5,6 +5,8 @@ import { getAllPosts, getPostBySlug, BlogSection } from "@/lib/blog";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import AdSlot from "@/components/AdSlot";
+import StoryCard from "@/components/StoryCard";
+import { getStoriesForPost } from "@/lib/blog-related";
 
 interface Props {
   params: { slug: string };
@@ -125,6 +127,7 @@ export default function BlogPostPage({ params }: Props) {
   if (!post) notFound();
 
   const allPosts = getAllPosts().filter((p) => p.slug !== params.slug);
+  const featuredStories = getStoriesForPost(post.slug);
 
   const faqItems = post.content
     .filter((s) => s.type === "faq")
@@ -229,6 +232,25 @@ export default function BlogPostPage({ params }: Props) {
               );
             })}
           </article>
+
+          {featuredStories.length > 0 && (
+            <section className="mt-10">
+              <h2
+                className="text-xl font-bold text-white mb-2"
+                style={{ fontFamily: "Outfit, sans-serif" }}
+              >
+                Read These Islamic Bedtime Stories Tonight
+              </h2>
+              <p className="text-gray-400 text-sm mb-5">
+                Free illustrated stories mentioned in this guide. Tap one to read it with your child.
+              </p>
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                {featuredStories.map((s) => (
+                  <StoryCard key={s.slug} story={s} />
+                ))}
+              </div>
+            </section>
+          )}
 
           <AdSlot id="blog-after-article" className="my-8" />
 

@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import StoryCard from "@/components/StoryCard";
 import { getAllStories, getStoryBySlug, getStoriesByTheme, AGE_TIER_LABELS, AGE_TIER_RANGES, themeToSlug, themeToLabel, CATEGORIES } from "@/lib/stories";
 import { PROPHETS } from "@/lib/prophets";
+import { getPostsForStory, getProphetsForStory } from "@/lib/blog-related";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -50,6 +51,9 @@ export default async function StoryPage({ params }: Props) {
   const relatedStories = getStoriesByTheme(themeSlug)
     .filter((s) => s.slug !== slug)
     .slice(0, 4);
+
+  const guides = getPostsForStory(slug);
+  const prophetPages = getProphetsForStory(slug);
 
   const prophetLink = story.source_detail
     ? Object.entries(PROPHETS).find(([, p]) =>
@@ -254,6 +258,35 @@ export default async function StoryPage({ params }: Props) {
               ❤️ Support NoorBedtime
             </Link>
           </div>
+
+          {/* Related guides and prophet pages */}
+          {(guides.length > 0 || prophetPages.length > 0) && (
+            <div className="mt-12">
+              <h2 className="text-lg font-bold mb-4" style={{ fontFamily: "Outfit, sans-serif" }}>
+                Go deeper
+              </h2>
+              <div className="space-y-3">
+                {prophetPages.map((p) => (
+                  <Link
+                    key={p.slug}
+                    href={`/prophets/${p.slug}`}
+                    className="block bg-navy-lighter rounded-xl p-4 border border-gray-700/30 hover:border-gold/30 transition-colors text-sm text-gray-200 hover:text-gold"
+                  >
+                    More stories about {p.name} →
+                  </Link>
+                ))}
+                {guides.map((g) => (
+                  <Link
+                    key={g.slug}
+                    href={`/blog/${g.slug}`}
+                    className="block bg-navy-lighter rounded-xl p-4 border border-gray-700/30 hover:border-gold/30 transition-colors text-sm text-gray-200 hover:text-gold"
+                  >
+                    Parent's guide: {g.title} →
+                  </Link>
+                ))}
+              </div>
+            </div>
+          )}
 
           {/* Related stories */}
           {relatedStories.length > 0 && (
