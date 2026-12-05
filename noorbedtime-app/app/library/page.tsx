@@ -4,7 +4,7 @@ import { getAllStories } from "@/lib/stories";
 import LibraryClient from "./LibraryClient";
 
 export const metadata: Metadata = {
-  title: "Story Library — All Islamic Stories",
+  title: "Islamic Bedtime Stories for Kids — Free Story Library",
   description:
     "Browse 50+ Islamic bedtime stories for Muslim children aged 3-12. Filter by age group: Little Stars (3-5), Rising Moons (6-8), Young Explorers (9-12).",
   alternates: { canonical: "https://noorbedtime.com/library" },

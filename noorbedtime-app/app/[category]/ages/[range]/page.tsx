@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!meta || !ageLabel) return {};
   return {
     title: `${meta.label} Stories for Ages ${params.range} — ${ageLabel}`,
-    description: `Islamic ${meta.label.toLowerCase()} stories for Muslim children aged ${params.range}. ${meta.description} Scholar-validated tales from the Quran and Prophet traditions.`,
+    description: `Islamic ${meta.label.toLowerCase()} stories for Muslim children aged ${params.range}. ${meta.description} Tales from the Quran and authentic hadith.`,
     alternates: {
       canonical: `https://noorbedtime.com/${params.category}/ages/${params.range}`,
     },

@@ -33,7 +33,7 @@ export default function PrivacyPage() {
             <section>
               <h2 className="text-lg font-semibold text-white mb-3">1. Who We Are</h2>
               <p>
-                NoorBedtime (<strong className="text-white">noorbedtime.com</strong>) is a free Islamic bedtime story platform for Muslim children aged 3–12, created by Janu Prasetya. We provide scholar-validated stories inspired by the Quran and Prophet traditions, completely free with no account required.
+                NoorBedtime (<strong className="text-white">noorbedtime.com</strong>) is a free Islamic bedtime story platform for Muslim children aged 3–12, created by Janu Prasetya. We provide stories based on the Quran and Prophet traditions, completely free with no account required.
               </p>
             </section>
 

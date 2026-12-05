@@ -8,9 +8,9 @@ import { getAllPosts } from "@/lib/blog";
 import { HOME_FAQ } from "@/lib/home-faq";
 
 export const metadata: Metadata = {
-  title: "NoorBedtime — Islamic Bedtime Stories for Muslim Kids | Quran & Prophet Tales",
+  title: { absolute: "Free Islamic Bedtime Stories for Kids | Quran & Prophet Tales — NoorBedtime" },
   description:
-    "Beautiful bedtime stories for Muslim children aged 3-12. Scholar-validated tales inspired by the Quran and Prophet traditions. All 50+ stories free — start reading tonight.",
+    "Free illustrated Islamic bedtime stories for kids aged 3-12, from the Quran and authentic hadith. Read 50+ Muslim bedtime stories online, no sign-up needed.",
   alternates: { canonical: "https://noorbedtime.com" }
 };
 
@@ -27,7 +27,7 @@ const HOME_JSON_LD = [
         "@type": "WebSite",
         name: "NoorBedtime",
         url: "https://noorbedtime.com",
-        description: "Beautiful Islamic bedtime stories for Muslim children aged 3-12",
+        description: "Free illustrated Islamic bedtime stories for kids aged 3-12",
         potentialAction: {
           "@type": "SearchAction",
           target: "https://noorbedtime.com/library?q={search_term_string}",
@@ -72,8 +72,8 @@ export default function HomePage() {
           </div>
           <div className="relative z-10 max-w-5xl mx-auto text-center">
             <h1 className="text-3xl md:text-5xl font-extrabold leading-tight mb-3" style={{ fontFamily: "Outfit, sans-serif" }}>
-              Islamic Bedtime Stories<br />
-              <span className="text-gold">Your Children Will Love</span>
+              Free Islamic Bedtime Stories<br />
+              <span className="text-gold">for Kids Your Family Will Love</span>
             </h1>
             <p className="text-base md:text-lg text-gray-300 max-w-xl mx-auto mb-5">
               50+ illustrated stories from the Quran &amp; Prophetic traditions. Each story teaches a beautiful Islamic value. All free, always.
@@ -81,7 +81,7 @@ export default function HomePage() {
             <div className="flex flex-wrap justify-center gap-4 text-xs text-gray-400 mb-2">
               <span className="flex items-center gap-1"><span className="text-gold">★</span> 50+ Stories</span>
               <span className="flex items-center gap-1"><span className="text-teal">●</span> Ages 3-12</span>
-              <span className="flex items-center gap-1"><span className="text-gold">✓</span> Scholar Validated</span>
+              <span className="flex items-center gap-1"><span className="text-gold">✓</span> Quran &amp; Sahih Hadith</span>
               <span className="flex items-center gap-1"><span className="text-teal">♥</span> 100% Free</span>
             </div>
           </div>
@@ -282,7 +282,7 @@ export default function HomePage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
               {[
                 { icon: "📖", title: "Quran & Hadith", desc: "Every story cites its source" },
-                { icon: "✅", title: "Scholar Reviewed", desc: "Validated for accuracy" },
+                { icon: "✅", title: "Sahih Sources", desc: "Quran and authentic hadith only" },
                 { icon: "🆓", title: "Always Free", desc: "No account, no payment" },
                 { icon: "✨", title: "Respectful Art", desc: "No face depictions" },
               ].map(({ icon, title, desc }) => (

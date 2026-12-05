@@ -19,7 +19,7 @@ export const HOME_FAQ: HomeFaq[] = [
   },
   {
     q: "Are the stories Islamically accurate?",
-    a: "Every story cites its Quranic or Hadith source and has been reviewed for Islamic accuracy. Illustrations follow respectful Islamic art traditions — no faces of prophets are depicted.",
+    a: "Every story cites its Quranic or Hadith source and is based on the Quran or authentic (sahih) hadith. We keep to the narrated text and do not invent dialogue for the prophets. Illustrations follow respectful Islamic art traditions — no faces of prophets are depicted.",
   },
   {
     q: "What devices can I use NoorBedtime on?",

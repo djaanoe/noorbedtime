@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const story = getStoryBySlug(slug);
   if (!story) return {};
   return {
-    title: story.title,
+    title: `${story.title} — Islamic Bedtime Story for Kids`,
     description: story.description,
     alternates: { canonical: `https://noorbedtime.com/story/${slug}` },
     openGraph: {

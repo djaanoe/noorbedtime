@@ -4,12 +4,14 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "NoorBedtime — Islamic Bedtime Stories for Muslim Kids",
+    default: "Free Islamic Bedtime Stories for Kids | NoorBedtime",
     template: "%s | NoorBedtime",
   },
   description:
-    "Beautiful bedtime stories for Muslim children aged 3-12. Scholar-validated tales inspired by the Quran and Prophet traditions. All 50+ stories free — start reading tonight.",
+    "Free illustrated Islamic bedtime stories for kids aged 3-12, from the Quran and authentic hadith. Read 50+ Muslim bedtime stories online, no sign-up needed.",
   keywords: [
+    "Islamic bedtime stories for kids",
+    "free Islamic bedtime stories",
     "Islamic bedtime stories",
     "Muslim kids stories",
     "Quran stories for kids",

@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const label = AGE_TIER_LABELS[tier];
   return {
     title: `Islamic Bedtime Stories for Ages ${params.range} — ${label}`,
-    description: `Beautiful Islamic bedtime stories for Muslim children aged ${params.range}. The ${label} collection features scholar-validated tales from the Quran and Prophet traditions.`,
+    description: `Beautiful Islamic bedtime stories for Muslim children aged ${params.range}. The ${label} collection features tales from the Quran and authentic hadith, free to read.`,
     alternates: { canonical: `https://noorbedtime.com/ages/${params.range}` },
     openGraph: {
       title: `Islamic Stories for Ages ${params.range} — NoorBedtime`,

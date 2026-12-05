@@ -22,11 +22,11 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const label = themeToLabel(params.theme);
   return {
-    title: `Islamic Stories About ${label} for Kids`,
-    description: `Discover NoorBedtime's Islamic bedtime stories about ${label.toLowerCase()} for Muslim children aged 3-12. Scholar-validated tales from the Quran and Prophet traditions.`,
+    title: `Islamic Bedtime Stories About ${label} for Kids`,
+    description: `Discover NoorBedtime's Islamic bedtime stories about ${label.toLowerCase()} for Muslim children aged 3-12. Tales from the Quran and authentic hadith, free to read.`,
     alternates: { canonical: `https://noorbedtime.com/themes/${params.theme}` },
     openGraph: {
-      title: `Islamic Stories About ${label} for Kids — NoorBedtime`,
+      title: `Islamic Bedtime Stories About ${label} for Kids — NoorBedtime`,
       description: `Beautiful Islamic stories teaching ${label.toLowerCase()} to Muslim children.`,
     },
   };
@@ -87,7 +87,7 @@ export default function ThemePage({ params }: Props) {
             <p className="text-gray-400 max-w-2xl leading-relaxed">
               {stories.length} {stories.length === 1 ? "story" : "stories"} teaching{" "}
               {label.toLowerCase()} — drawn from the Quran and the traditions of the
-              Prophet ﷺ, validated by Islamic scholars. Perfect for Muslim children
+              Prophet ﷺ, with sources cited. Perfect for Muslim children
               aged 3–12.
             </p>
           </div>
