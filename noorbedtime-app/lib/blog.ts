@@ -162,7 +162,7 @@ const POSTS: BlogPost[] = [
           },
           {
             q: "How do I find Islamically accurate children's stories?",
-            a: "Look for stories that cite their Quranic or Hadith source, have been reviewed by Islamic scholars, and avoid invented dialogue attributed to prophets. NoorBedtime includes the source reference for every story and has been scholar-reviewed for Islamic accuracy.",
+            a: "Look for stories that cite their Quranic or Hadith source, have been reviewed by Islamic scholars, and avoid invented dialogue attributed to prophets. NoorBedtime includes the source reference for every story.",
           },
           {
             q: "How many nights a week should we read Islamic stories?",
@@ -268,7 +268,7 @@ const POSTS: BlogPost[] = [
       },
       {
         type: "cta-box",
-        text: "NoorBedtime has illustrated prophet stories for Muslim children aged 3–12 — drawn from the Quran and authenticated hadith, scholar-reviewed for accuracy.",
+        text: "NoorBedtime has illustrated prophet stories for Muslim children aged 3–12 — drawn from the Quran and authenticated hadith, with the source cited in every story.",
         href: "/prophet-stories",
         label: "Read Prophet Stories",
       },
@@ -581,7 +581,7 @@ const POSTS: BlogPost[] = [
       },
       {
         type: "cta-box",
-        text: "NoorBedtime's Quran-inspired stories cite their source verses and are scholar-validated. Start with 3 free stories tonight.",
+        text: "NoorBedtime's Quran-inspired stories cite their source verses. Start with 3 free stories tonight.",
         href: "/quran-stories",
         label: "Browse Quran Stories",
       },
@@ -956,7 +956,7 @@ const POSTS: BlogPost[] = [
       },
       {
         type: "cta-box",
-        text: "Explore Prophet Muhammad stories and other prophet tales in our free library — all scholar-validated and free for every family.",
+        text: "Explore Prophet Muhammad stories and other prophet tales in our free library — all free for every family, each citing its source.",
         href: "/prophets/prophet-muhammad",
         label: "Prophet Muhammad Stories →",
       },
@@ -1064,7 +1064,7 @@ const POSTS: BlogPost[] = [
       },
       {
         type: "cta-box",
-        text: "Explore our Islamic stories about gratitude, patience, and character — all free, all scholar-validated.",
+        text: "Explore our Islamic stories about gratitude, patience, and character — all free, each citing its source.",
         href: "/themes/gratitude",
         label: "Gratitude Stories →",
       },
@@ -1277,7 +1277,7 @@ const POSTS: BlogPost[] = [
           },
           {
             q: "Do Quran stories for toddlers need to be accurate?",
-            a: "The core events and characters should be accurate. It is fine to simplify language and focus on emotional truth rather than every historical detail. NoorBedtime stories cite their Quranic sources and are reviewed for Islamic accuracy.",
+            a: "The core events and characters should be accurate. It is fine to simplify language and focus on emotional truth rather than every historical detail. NoorBedtime stories cite their Quranic sources.",
           },
           {
             q: "Should I read Quran stories in Arabic with a toddler?",

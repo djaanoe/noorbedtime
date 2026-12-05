@@ -5,20 +5,29 @@ import Footer from "@/components/Footer";
 import StoryCard from "@/components/StoryCard";
 import { getAllStories, CATEGORIES } from "@/lib/stories";
 import { getAllPosts } from "@/lib/blog";
+import { HOME_FAQ } from "@/lib/home-faq";
 
 export const metadata: Metadata = {
-  title: "NoorBedtime — Islamic Bedtime Stories for Muslim Kids | Quran & Prophet Tales",
+  title: { absolute: "Free Islamic Bedtime Stories for Kids | Quran & Prophet Tales — NoorBedtime" },
   description:
-    "Beautiful bedtime stories for Muslim children aged 3-12. Scholar-validated tales inspired by the Quran and Prophet traditions. All 50+ stories free — start reading tonight.",
-  alternates: { canonical: "https://noorbedtime.com" },
-  other: {
-    "application/ld+json": JSON.stringify([
+    "Free illustrated Islamic bedtime stories for kids aged 3-12, from the Quran and authentic hadith. Read 50+ Muslim bedtime stories online, no sign-up needed.",
+  alternates: { canonical: "https://noorbedtime.com" }
+};
+
+const HOME_JSON_LD = [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        name: "NoorBedtime",
+        url: "https://noorbedtime.com",
+        description: "Free illustrated Islamic bedtime stories for Muslim children aged 3-12",
+      },
       {
         "@context": "https://schema.org",
         "@type": "WebSite",
         name: "NoorBedtime",
         url: "https://noorbedtime.com",
-        description: "Beautiful Islamic bedtime stories for Muslim children aged 3-12",
+        description: "Free illustrated Islamic bedtime stories for kids aged 3-12",
         potentialAction: {
           "@type": "SearchAction",
           target: "https://noorbedtime.com/library?q={search_term_string}",
@@ -28,52 +37,14 @@ export const metadata: Metadata = {
       {
         "@context": "https://schema.org",
         "@type": "FAQPage",
-        mainEntity: [
-          {
-            "@type": "Question",
-            name: "What are Islamic bedtime stories for kids?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "Islamic bedtime stories are short, gentle tales inspired by the Quran, Prophet traditions (Hadith), and Islamic history. They help Muslim children learn values like gratitude, patience, and kindness through the lives of prophets and companions.",
-            },
-          },
-          {
-            "@type": "Question",
-            name: "How much does NoorBedtime cost?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "NoorBedtime is completely free. All 50+ stories are available to every family — no account needed, no payment required.",
-            },
-          },
-          {
-            "@type": "Question",
-            name: "Are the stories appropriate for young children?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "Yes. Stories are organized by age tier: Little Stars (ages 3–5), Rising Moons (ages 6–8), and Young Explorers (ages 9–12). Each tier uses age-appropriate language, pacing, and themes.",
-            },
-          },
-          {
-            "@type": "Question",
-            name: "Are the stories Islamically accurate?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "Every story cites its Quranic or Hadith source and has been reviewed for Islamic accuracy. Illustrations follow respectful Islamic art traditions — no faces of prophets are depicted.",
-            },
-          },
-          {
-            "@type": "Question",
-            name: "What devices can I use NoorBedtime on?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "NoorBedtime works on any device with a web browser — phones, tablets, and computers. No app download required.",
-            },
-          },
-        ],
+        mainEntity: HOME_FAQ.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
       },
-    ]),
-  },
-};
+];
+
 
 export default function HomePage() {
   const allStories = getAllStories();
@@ -85,6 +56,10 @@ export default function HomePage() {
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(HOME_JSON_LD) }}
+      />
       <Navbar />
       <main>
         {/* Hero */}
@@ -97,8 +72,8 @@ export default function HomePage() {
           </div>
           <div className="relative z-10 max-w-5xl mx-auto text-center">
             <h1 className="text-3xl md:text-5xl font-extrabold leading-tight mb-3" style={{ fontFamily: "Outfit, sans-serif" }}>
-              Islamic Bedtime Stories<br />
-              <span className="text-gold">Your Children Will Love</span>
+              Free Islamic Bedtime Stories<br />
+              <span className="text-gold">for Kids Your Family Will Love</span>
             </h1>
             <p className="text-base md:text-lg text-gray-300 max-w-xl mx-auto mb-5">
               50+ illustrated stories from the Quran &amp; Prophetic traditions. Each story teaches a beautiful Islamic value. All free, always.
@@ -106,7 +81,7 @@ export default function HomePage() {
             <div className="flex flex-wrap justify-center gap-4 text-xs text-gray-400 mb-2">
               <span className="flex items-center gap-1"><span className="text-gold">★</span> 50+ Stories</span>
               <span className="flex items-center gap-1"><span className="text-teal">●</span> Ages 3-12</span>
-              <span className="flex items-center gap-1"><span className="text-gold">✓</span> Scholar Validated</span>
+              <span className="flex items-center gap-1"><span className="text-gold">✓</span> Quran &amp; Sahih Hadith</span>
               <span className="flex items-center gap-1"><span className="text-teal">♥</span> 100% Free</span>
             </div>
           </div>
@@ -307,7 +282,7 @@ export default function HomePage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
               {[
                 { icon: "📖", title: "Quran & Hadith", desc: "Every story cites its source" },
-                { icon: "✅", title: "Scholar Reviewed", desc: "Validated for accuracy" },
+                { icon: "✅", title: "Sahih Sources", desc: "Quran and authentic hadith only" },
                 { icon: "🆓", title: "Always Free", desc: "No account, no payment" },
                 { icon: "✨", title: "Respectful Art", desc: "No face depictions" },
               ].map(({ icon, title, desc }) => (
@@ -337,6 +312,29 @@ export default function HomePage() {
               <p>
                 Unlike generic children&apos;s story apps, NoorBedtime is built exclusively for Muslim families who want their children to hear stories that reflect their values. Our illustrations follow Islamic art traditions — no faces of prophets are depicted — creating a unique, respectful visual experience.
               </p>
+            </div>
+          </div>
+        </section>
+
+        {/* FAQ */}
+        <section className="py-12 md:py-16 px-4" id="faq">
+          <div className="max-w-3xl mx-auto">
+            <h2 className="text-2xl md:text-3xl font-bold mb-6 text-center" style={{ fontFamily: "Outfit, sans-serif" }}>
+              Frequently Asked Questions
+            </h2>
+            <div className="space-y-3">
+              {HOME_FAQ.map((f) => (
+                <details key={f.q} className="group bg-navy-lighter rounded-xl border border-gray-700/30 p-5">
+                  <summary
+                    className="cursor-pointer list-none flex items-center justify-between gap-4 font-semibold text-sm text-white"
+                    style={{ fontFamily: "Outfit, sans-serif" }}
+                  >
+                    <h3 className="text-sm font-semibold">{f.q}</h3>
+                    <span className="text-gold text-lg shrink-0 group-open:rotate-45 transition-transform">+</span>
+                  </summary>
+                  <p className="text-gray-400 text-sm leading-relaxed mt-3">{f.a}</p>
+                </details>
+              ))}
             </div>
           </div>
         </section>

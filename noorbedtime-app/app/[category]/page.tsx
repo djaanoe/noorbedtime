@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const meta = CATEGORIES[params.category];
   if (!meta) return {};
   return {
-    title: `${meta.label} Islamic Stories for Muslim Kids`,
+    title: `${meta.label} — Islamic Bedtime Stories for Kids`,
     description: meta.description,
     alternates: { canonical: `https://noorbedtime.com/${params.category}` },
     openGraph: {

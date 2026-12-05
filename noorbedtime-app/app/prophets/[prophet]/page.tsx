@@ -143,7 +143,7 @@ export default function ProphetPage({ params }: Props) {
               </h2>
               <p className="text-gray-500 text-sm mb-6">
                 {stories.length} {stories.length === 1 ? "story" : "stories"} — age-appropriate
-                and scholar-validated
+                and based on the Quran and authentic hadith
               </p>
               <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
                 {stories.map((story) => (

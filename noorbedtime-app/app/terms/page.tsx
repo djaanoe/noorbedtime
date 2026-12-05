@@ -74,7 +74,7 @@ export default function TermsPage() {
             <section>
               <h2 className="text-lg font-semibold text-white mb-3">5. Islamic Content Disclaimer</h2>
               <p>
-                Our stories are designed to be authentic to Islamic teachings and are reviewed for accuracy. However, NoorBedtime is not a fatwa-issuing authority. For matters of religious rulings or theological questions, please consult a qualified Islamic scholar.
+                Our stories are designed to be authentic to Islamic teachings and are based on the Quran and authentic hadith, with the source cited. However, NoorBedtime is not a fatwa-issuing authority. For matters of religious rulings or theological questions, please consult a qualified Islamic scholar.
               </p>
               <p className="mt-3">
                 We strive to represent the beauty of Islam accurately, but we acknowledge that interpretations may vary across madhabs and scholarly traditions.

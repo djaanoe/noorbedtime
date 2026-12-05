@@ -14,7 +14,7 @@ export const PROPHETS: Record<string, ProphetMeta> = {
     name: "Prophet Yusuf",
     arabicName: "يوسف",
     slug: "prophet-yusuf",
-    title: "Prophet Yusuf (Joseph) — Stories for Muslim Children",
+    title: "Prophet Yusuf (Joseph) Story for Kids — Islamic Bedtime Stories",
     metaDescription:
       "Islamic bedtime stories about Prophet Yusuf (Joseph) for Muslim children. Age-appropriate tales from Surah Yusuf teaching patience, trust in Allah, and forgiveness.",
     bio: `Prophet Yusuf (Joseph), son of Ya'qub (Jacob), is one of the most beloved prophets in all of Islam. His story is told in rich detail in Surah Yusuf — Chapter 12 of the Holy Quran — the only chapter dedicated entirely to the life of a single prophet. Allah Himself called it "the best of stories" (Quran 12:3), and for good reason: it is a story of extraordinary beauty, patience, heartbreak, and ultimate triumph.
@@ -36,7 +36,7 @@ The story of Prophet Yusuf teaches children that true strength lies in patience 
     name: "Prophet Ibrahim",
     arabicName: "إبراهيم",
     slug: "prophet-ibrahim",
-    title: "Prophet Ibrahim (Abraham) — Stories for Muslim Children",
+    title: "Prophet Ibrahim (Abraham) Story for Kids — Islamic Bedtime Stories",
     metaDescription:
       "Islamic bedtime stories about Prophet Ibrahim (Abraham) for Muslim children. Tales of faith, courage, and obedience from the Quran for ages 3-12.",
     bio: `Prophet Ibrahim (Abraham) holds one of the most honoured places in all of Islamic tradition. He is known as Khalilullah — the Friend of Allah — and he is celebrated as the patriarch of the Abrahamic faiths, the builder of the Ka'bah, and a model of complete faith and submission to Allah.
@@ -60,7 +60,7 @@ The life of Prophet Ibrahim teaches children that true faith sometimes means sta
     name: "Prophet Sulayman",
     arabicName: "سليمان",
     slug: "prophet-sulayman",
-    title: "Prophet Sulayman (Solomon) — Stories for Muslim Children",
+    title: "Prophet Sulayman (Solomon) Story for Kids — Islamic Bedtime Stories",
     metaDescription:
       "Islamic bedtime stories about Prophet Sulayman (Solomon) for Muslim children. Tales of wisdom, gratitude, and justice from the Quran — perfect for ages 3-12.",
     bio: `Prophet Sulayman (Solomon), son of Dawud (David), was granted gifts by Allah unlike any given to anyone else in history. He was a prophet and a king — and one of the most powerful rulers the world has ever seen. Yet what made Sulayman truly extraordinary was not his power, but how he used it: with deep gratitude to Allah, complete justice, and a constant awareness that everything he had was a gift from his Creator.
@@ -80,7 +80,7 @@ The story of Prophet Sulayman teaches children that true greatness is not about 
     name: "Prophet Musa",
     arabicName: "موسى",
     slug: "prophet-musa",
-    title: "Prophet Musa (Moses) — Stories for Muslim Children",
+    title: "Prophet Musa (Moses) Story for Kids — Islamic Bedtime Stories",
     metaDescription:
       "Islamic bedtime stories about Prophet Musa (Moses) for Muslim children. Age-appropriate Quran stories about courage, faith, and standing up for justice — ages 3-12.",
     bio: `Prophet Musa (Moses) is the most-mentioned prophet in the entire Quran — a testament to the profound depth of lessons in his extraordinary life. His story spans decades of hardship, faith, confrontation, and liberation, and it speaks to children and adults alike about what it truly means to trust in Allah.
@@ -102,7 +102,7 @@ The story of Prophet Musa teaches children that true courage means doing what is
     name: "Prophet Muhammad ﷺ",
     arabicName: "محمد",
     slug: "prophet-muhammad",
-    title: "Prophet Muhammad ﷺ — Stories for Muslim Children",
+    title: "Prophet Muhammad ﷺ Story for Kids — Islamic Bedtime Stories",
     metaDescription:
       "Islamic bedtime stories about Prophet Muhammad ﷺ for Muslim children. Age-appropriate tales of kindness, bravery, and trust in Allah — perfect for ages 3-12.",
     bio: `Prophet Muhammad ﷺ (peace and blessings be upon him) is the final messenger of Islam, sent by Allah as a mercy to all of humanity. Born in Makkah around 570 CE, he grew up as an orphan — his father passed before his birth, and his mother when he was just six years old. He was raised first by his grandfather Abd al-Muttalib, and then by his uncle Abu Talib, who loved him deeply.

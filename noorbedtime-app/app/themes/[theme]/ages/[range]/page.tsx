@@ -64,7 +64,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!ageLabel) return {};
   return {
     title: `Islamic ${label} Stories for Ages ${params.range}`,
-    description: `Islamic bedtime stories about ${label.toLowerCase()} for Muslim children aged ${params.range}. Scholar-validated tales from the Quran and Prophet traditions — all free.`,
+    description: `Islamic bedtime stories about ${label.toLowerCase()} for Muslim children aged ${params.range}. Tales from the Quran and authentic hadith — all free.`,
     alternates: {
       canonical: `https://noorbedtime.com/themes/${params.theme}/ages/${params.range}`,
     },
@@ -137,8 +137,8 @@ export default function ThemeAgePage({ params }: Props) {
             </h1>
             <p className="text-gray-400 max-w-2xl leading-relaxed mb-5">
               {stories.length} Islamic {label.toLowerCase()}{" "}
-              {stories.length === 1 ? "story" : "stories"} — {ageDesc}. These scholar-validated
-              tales are drawn from the Quran and Prophet traditions, teaching the beautiful value of{" "}
+              {stories.length === 1 ? "story" : "stories"} — {ageDesc}. These tales
+              are drawn from the Quran and authentic hadith, teaching the beautiful value of{" "}
               {label.toLowerCase()} in an age-appropriate way.
             </p>
 
