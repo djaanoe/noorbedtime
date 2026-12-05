@@ -1,5 +1,4 @@
 export const DONATE_CONFIG = {
-  isReady: false,
-  kofiUsername: "",
-  kofiPageUrl: "https://ko-fi.com/noorbedtime",
+  isReady: true,
+  paypalUrl: "https://www.paypal.me/noorbedtime",
 };
