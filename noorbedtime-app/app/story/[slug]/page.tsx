@@ -106,9 +106,11 @@ export default async function StoryPage({ params }: Props) {
       <main className="pt-20 min-h-screen">
         <div className="max-w-4xl mx-auto px-4 py-8">
           {/* Breadcrumb */}
-          <nav className="text-xs text-gray-500 mb-6 flex items-center gap-2">
+          <nav aria-label="Breadcrumb" className="text-xs text-gray-500 mb-6 flex items-center gap-2">
+            <Link href="/" className="hover:text-gold transition-colors">Home</Link>
+            <span>›</span>
             <Link href="/library" className="hover:text-gold transition-colors">Library</Link>
-            <span>/</span>
+            <span>›</span>
             <span className="text-gray-300">{story.title}</span>
           </nav>
 
