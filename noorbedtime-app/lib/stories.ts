@@ -149,6 +149,11 @@ const PROPHET_KEYWORDS: Record<string, string[]> = {
   "prophet-sulayman": ["Sulayman"],
   "prophet-musa": ["Musa"],
   "prophet-muhammad": ["Muhammad"],
+  // No stories yet for these prophets; matches stay empty until a story is added.
+  "prophet-nuh": ["Nuh"],
+  "prophet-yunus": ["Yunus"],
+  "prophet-ayyub": ["Ayyub"],
+  "prophet-adam": ["Prophet Adam"],
 };
 
 export function getStoriesByProphet(prophetSlug: string): Story[] {

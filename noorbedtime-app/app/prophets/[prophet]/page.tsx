@@ -36,8 +36,7 @@ export default function ProphetPage({ params }: Props) {
   const stories = getStoriesByProphet(params.prophet);
 
   const otherProphets = getAllProphets()
-    .filter((p) => p !== params.prophet)
-    .slice(0, 4);
+    .filter((p) => p !== params.prophet);
 
   const jsonLd = [
     {
@@ -150,6 +149,33 @@ export default function ProphetPage({ params }: Props) {
                   <StoryCard key={story.slug} story={story} />
                 ))}
               </div>
+            </div>
+          )}
+
+          {stories.length === 0 && (
+            <div className="mb-12 bg-navy-lighter rounded-2xl border border-gray-700/30 p-6">
+              <h2
+                className="text-lg font-bold text-white mb-2"
+                style={{ fontFamily: "Outfit, sans-serif" }}
+              >
+                Illustrated Bedtime Story Coming Soon
+              </h2>
+              <p className="text-gray-400 text-sm leading-relaxed mb-4">
+                We are preparing an illustrated NoorBedtime story about {meta.name}. In the
+                meantime, you can read these free stories on{" "}
+                {meta.themes.slice(0, 2).map((t, i) => (
+                  <span key={t}>
+                    {i > 0 && " and "}
+                    <Link href={`/themes/${themeToSlug(t)}`} className="text-gold hover:underline">
+                      {themeToLabel(t).toLowerCase()}
+                    </Link>
+                  </span>
+                ))}
+                .
+              </p>
+              <Link href="/library" className="text-gold hover:underline text-sm">
+                Browse all free stories →
+              </Link>
             </div>
           )}
 
