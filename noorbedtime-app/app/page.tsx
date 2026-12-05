@@ -178,6 +178,10 @@ export default function HomePage() {
                   { slug: "prophet-ibrahim", name: "Prophet Ibrahim" },
                   { slug: "prophet-musa", name: "Prophet Musa" },
                   { slug: "prophet-sulayman", name: "Prophet Sulayman" },
+                  { slug: "prophet-nuh", name: "Prophet Nuh" },
+                  { slug: "prophet-yunus", name: "Prophet Yunus" },
+                  { slug: "prophet-ayyub", name: "Prophet Ayyub" },
+                  { slug: "prophet-adam", name: "Prophet Adam" },
                 ].map(({ slug, name }) => (
                   <Link
                     key={slug}
