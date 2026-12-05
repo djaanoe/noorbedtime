@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/blog/muslim-bedtime-routine-for-children",
+      "destination": "/blog/muslim-bedtime-routine-for-kids",
+      "permanent": true
+    },
+    {
+      "source": "/blog/muslim-bedtime-routine-for-children/",
+      "destination": "/blog/muslim-bedtime-routine-for-kids",
+      "permanent": true
+    }
+  ]
+}

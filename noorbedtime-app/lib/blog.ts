@@ -611,7 +611,7 @@ const POSTS: BlogPost[] = [
 
   {
     slug: "muslim-bedtime-routine-for-kids",
-    title: "The Perfect Muslim Bedtime Routine for Kids (5 Steps)",
+    title: "The Perfect Muslim Bedtime Routine for Kids and Children (5 Steps)",
     description:
       "A step-by-step Muslim bedtime routine for children that builds faith, calm, and connection — including Islamic du'a, bedtime stories, and evening practices from the Sunnah.",
     publishedAt: "2026-05-01",
@@ -724,11 +724,55 @@ const POSTS: BlogPost[] = [
       },
       {
         type: "h2",
+        text: "Age-Specific Tips for Each Stage",
+      },
+      {
+        type: "h3",
+        text: "Ages 2–4: Start Simple, Make It Sensory",
+      },
+      {
+        type: "p",
+        text: "Young children love repetition and ritual. Pick one du'a to focus on — the sleep du'a is perfect. Say it the same way every night. Add a physical gesture (hands together, eyes closed). For stories, choose ones with simple moral lessons and warm, familiar characters.",
+      },
+      {
+        type: "h3",
+        text: "Ages 5–8: Add the Three Quls",
+      },
+      {
+        type: "p",
+        text: "This is the age when children's memories are most receptive. The three Quls are short and melodic — most children memorize them naturally within weeks if heard every night. Add brief explanations over time: 'Al-Ikhlas tells us Allah is One and has no partners.' Stories at this age can be longer and involve moral dilemmas.",
+      },
+      {
+        type: "h3",
+        text: "Ages 9–12: Make It Theirs",
+      },
+      {
+        type: "p",
+        text: "Preteens often resist routines they feel imposed upon them. The solution is ownership. Let them choose the story. Let them lead the du'as. Let them pick a new du'a to memorize each month. Stories with complex characters and real moral choices are ideal.",
+      },
+      {
+        type: "h2",
+        text: "What to Do When the Routine Breaks",
+      },
+      {
+        type: "p",
+        text: "It will break. Travel, illness, late nights, tired parents — routines are interrupted. The key is resuming without guilt or fanfare. Don't say 'We haven't done this in a week, we need to get back on track.' Just do it, quietly, as if it never stopped. Children follow your lead.",
+      },
+      {
+        type: "h2",
         text: "Frequently Asked Questions",
       },
       {
         type: "faq",
         questions: [
+          {
+            q: "What du'a should Muslim children say before sleeping?",
+            a: "The primary sleep du'a is: 'Allahumma bismika amutu wa ahya' (O Allah, in Your name I die and I live). Ayat al-Kursi (Quran 2:255) and the three Quls (Al-Ikhlas, Al-Falaq, An-Nas) are also strongly recommended before sleep, based on authentic hadith.",
+          },
+          {
+            q: "How do I get my child to memorize Ayat al-Kursi?",
+            a: "Repetition at bedtime is the most effective method — children memorize through hearing, not drilling. Say it clearly every night for 2–3 months and most children will have it memorized naturally. You can also break it into smaller phrases over several weeks.",
+          },
           {
             q: "What age should I start a Muslim bedtime routine?",
             a: "As early as possible — even infants benefit from the sound of Quran and du'a before sleep. For toddlers (1–3), focus on one or two elements: the sura recitation and a very short story. The routine grows with the child.",
@@ -1084,118 +1128,6 @@ const POSTS: BlogPost[] = [
     ],
   },
   {
-    slug: "muslim-bedtime-routine-for-children",
-    title: "How to Build a Muslim Bedtime Routine That Actually Sticks",
-    description:
-      "A practical guide to building a consistent Islamic bedtime routine for Muslim children — including du'as, stories, and habits that make bedtime peaceful and spiritually meaningful.",
-    publishedAt: "2026-05-15",
-    keyword: "muslim bedtime routine",
-    readingTimeMinutes: 7,
-    content: [
-      {
-        type: "p",
-        text: "Every Muslim parent knows bedtime should include du'a. Most know about Ayat al-Kursi and the three Quls. But knowing it and making it a consistent, joyful habit are two very different things.",
-      },
-      {
-        type: "p",
-        text: "The difference between a routine that sticks and one that fades after three nights comes down to one thing: does your child look forward to it? This guide is about building a Muslim bedtime routine that your child will actually want to follow — night after night.",
-      },
-      {
-        type: "h2",
-        text: "The 5-Element Muslim Bedtime Routine",
-      },
-      {
-        type: "ol",
-        items: [
-          "Wind-Down Signal — Something consistent that tells the body 'bedtime is coming': dim lights, quiet voices, changing into pajamas with Bismillah",
-          "Wudu (for older children) or washing face/hands — the physical act of cleanliness connects to purity before sleep",
-          "Evening Du'as — Ayat al-Kursi, the three Quls (Al-Ikhlas, Al-Falaq, An-Nas), and the sleep du'a (Allahumma bismika amutu wa ahya)",
-          "Islamic Story — one story, 10–20 minutes, that gives the night a meaningful close",
-          "A Family Moment — parent says 'I love you, may Allah protect you tonight' in their own words",
-        ],
-      },
-      {
-        type: "h2",
-        text: "Why the Order Matters",
-      },
-      {
-        type: "p",
-        text: "Putting the story after du'a (not before) is deliberate. The du'as anchor the spiritual foundation, then the story deepens it. If the story comes first, children may fall asleep before the du'as — and you've lost the moment. Story → sleepy child is a one-way door.",
-      },
-      {
-        type: "h2",
-        text: "Age-Specific Tips for Each Stage",
-      },
-      {
-        type: "h3",
-        text: "Ages 2–4: Start Simple, Make It Sensory",
-      },
-      {
-        type: "p",
-        text: "Young children love repetition and ritual. Pick one du'a to focus on — the sleep du'a is perfect. Say it the same way every night. Add a physical gesture (hands together, eyes closed). For stories, choose ones with simple moral lessons and warm, familiar characters.",
-      },
-      {
-        type: "h3",
-        text: "Ages 5–8: Add the Three Quls",
-      },
-      {
-        type: "p",
-        text: "This is the age when children's memories are most receptive. The three Quls are short and melodic — most children memorize them naturally within weeks if heard every night. Add brief explanations over time: 'Al-Ikhlas tells us Allah is One and has no partners.' Stories at this age can be longer and involve moral dilemmas.",
-      },
-      {
-        type: "h3",
-        text: "Ages 9–12: Make It Theirs",
-      },
-      {
-        type: "p",
-        text: "Preteens often resist routines they feel imposed upon them. The solution is ownership. Let them choose the story. Let them lead the du'as. Let them pick a new du'a to memorize each month. Stories with complex characters and real moral choices are ideal.",
-      },
-      {
-        type: "h2",
-        text: "What to Do When the Routine Breaks",
-      },
-      {
-        type: "p",
-        text: "It will break. Travel, illness, late nights, tired parents — routines are interrupted. The key is resuming without guilt or fanfare. Don't say 'We haven't done this in a week, we need to get back on track.' Just do it, quietly, as if it never stopped. Children follow your lead.",
-      },
-      {
-        type: "h2",
-        text: "The Role of Stories in the Routine",
-      },
-      {
-        type: "p",
-        text: "The bedtime story is the centerpiece of the routine — not because it's the most Islamic element, but because it's the element children love most. When they love the story, they want the routine. And when they want the routine, the du'as and the wudu come along for the ride.",
-      },
-      {
-        type: "p",
-        text: "Choose stories that are short enough to finish before sleep, beautiful enough to make children look forward to them, and grounded enough in Islamic values to leave something meaningful behind when the lights go out.",
-      },
-      {
-        type: "cta-box",
-        text: "Browse 50+ illustrated Islamic bedtime stories — sorted by age, theme, and reading time. Perfect for your nightly routine.",
-        href: "/library",
-        label: "Find Tonight's Story →",
-      },
-      {
-        type: "faq",
-        questions: [
-          {
-            q: "What du'a should Muslim children say before sleeping?",
-            a: "The primary sleep du'a is: 'Allahumma bismika amutu wa ahya' (O Allah, in Your name I die and I live). Ayat al-Kursi (Quran 2:255) and the three Quls (Al-Ikhlas, Al-Falaq, An-Nas) are also strongly recommended before sleep, based on authentic hadith.",
-          },
-          {
-            q: "How do I get my child to memorize Ayat al-Kursi?",
-            a: "Repetition at bedtime is the most effective method — children memorize through hearing, not drilling. Say it clearly every night for 2–3 months and most children will have it memorized naturally. You can also break it into smaller phrases over several weeks.",
-          },
-          {
-            q: "How long should a Muslim children's bedtime story be?",
-            a: "For ages 3–5, 10 minutes is ideal. For ages 6–8, 15 minutes. For ages 9–12, up to 20 minutes. The goal is to finish the story while children are still awake — ending a story after they've fallen asleep reduces its impact.",
-          },
-        ],
-      },
-    ],
-  },
-  {
     slug: "quran-stories-for-toddlers",
     title: "Quran Stories for Toddlers — Where to Start (Ages 2–5 Guide)",
     description:
@@ -1282,6 +1214,187 @@ const POSTS: BlogPost[] = [
           {
             q: "Should I read Quran stories in Arabic with a toddler?",
             a: "A short Quranic phrase — like Bismillah or Alhamdulillah — heard regularly builds connection. But the story itself should be in the language your child understands. The goal is meaning and love for the Quran, not rote Arabic at this stage.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "prophet-yusuf-story-for-kids",
+    title: "Prophet Yusuf Story for Kids: A Parent's Guide to Surah Yusuf",
+    description: "The Prophet Yusuf (Joseph) story for kids in seven short parts, with Quran references, lessons on patience and forgiveness, and tips for telling it by age (3–12).",
+    publishedAt: "2026-12-06",
+    keyword: "prophet yusuf story for kids",
+    readingTimeMinutes: 8,
+    content: [
+      {
+        type: "p",
+        text: "Of all the stories in the Quran, Allah calls the story of Prophet Yusuf (Joseph) 'the best of stories' (Surah Yusuf 12:3). It has a dream, a jealous family, a well, a caravan, a palace, a prison, a king, and a reunion that makes grown adults cry. For a child, it is also one of the clearest lessons in patience you will ever find.",
+      },
+      {
+        type: "p",
+        text: "This guide walks you through the Prophet Yusuf story for kids in simple parts, with the Quranic source for each part, so you can tell it at bedtime with confidence. It works for ages 3 to 12 if you adjust how much detail you share.",
+      },
+      {
+        type: "h2",
+        text: "Why Surah Yusuf Is Special",
+      },
+      {
+        type: "p",
+        text: "Most prophet stories in the Quran appear in short pieces across many surahs. Surah Yusuf (Chapter 12) is different: it tells one prophet's story from beginning to end in a single surah. That makes it easy to follow in order, which is exactly what children need.",
+      },
+      {
+        type: "p",
+        text: "The surah keeps returning to one idea: Allah is in control, even when things look dark. Yusuf is thrown into a well, sold, falsely accused, and jailed. At every step, he stays patient and keeps trusting Allah. His father Ya'qub (Jacob) models the same thing when he says 'beautiful patience' (sabrun jamil) in 12:18 and 12:83.",
+      },
+      {
+        type: "h2",
+        text: "The Story of Prophet Yusuf in Seven Short Parts",
+      },
+      {
+        type: "h3",
+        text: "1. The Dream (12:4–6)",
+      },
+      {
+        type: "p",
+        text: "Young Yusuf tells his father about a dream: eleven stars, the sun, and the moon bowing down to him. Ya'qub, a prophet himself, understands that this dream carries good news and a great future. He lovingly tells Yusuf to keep it to himself.",
+      },
+      {
+        type: "h3",
+        text: "2. The Brothers' Jealousy (12:8–10)",
+      },
+      {
+        type: "p",
+        text: "Yusuf's older brothers feel their father loves Yusuf and his younger brother more. Jealousy grows in their hearts. This is a good moment to ask your child: 'Have you ever felt jealous? What can we do with that feeling instead?'",
+      },
+      {
+        type: "h3",
+        text: "3. The Well and the Caravan (12:15–20)",
+      },
+      {
+        type: "p",
+        text: "The brothers throw Yusuf into a well. Allah comforts him and gives him the good news that he will one day remind them of what they did. A travelling caravan finds him and takes him to Egypt, where he is sold.",
+      },
+      {
+        type: "h3",
+        text: "4. A Home in Egypt (12:21–22)",
+      },
+      {
+        type: "p",
+        text: "A noble man in Egypt buys Yusuf and tells his wife to give him a good place to stay. Allah tells us He was establishing Yusuf in the land. Yusuf grows up and receives knowledge and wisdom.",
+      },
+      {
+        type: "h3",
+        text: "5. Standing Firm and the Prison (12:23–35)",
+      },
+      {
+        type: "p",
+        text: "As a young man, Yusuf is pressured to do something wrong. He says, 'I seek refuge in Allah' (12:23) and chooses to do the right thing even though it costs him. He is then wrongly sent to prison. For younger children, you can simply say that Yusuf was treated unfairly even though he did nothing wrong, and kept trusting Allah.",
+      },
+      {
+        type: "h3",
+        text: "6. The King's Dream (12:36–57)",
+      },
+      {
+        type: "p",
+        text: "In prison, Yusuf helps two fellow prisoners understand their dreams and invites them to worship Allah alone. Later, the king of Egypt has a puzzling dream. Yusuf explains it: seven years of plenty followed by seven years of hardship, and a plan to store food. The king is impressed, and Yusuf is placed in charge of the storehouses.",
+      },
+      {
+        type: "h3",
+        text: "7. Forgiveness and Reunion (12:58–100)",
+      },
+      {
+        type: "p",
+        text: "When hunger spreads, Yusuf's brothers travel to Egypt for food. Yusuf recognizes them, but they do not recognize him. After testing their change, he finally tells them who he is. Instead of taking revenge, he says: 'No blame will there be upon you today. May Allah forgive you' (12:92). The family is reunited, Ya'qub's eyesight is restored, and Yusuf's childhood dream comes true (12:100).",
+      },
+      {
+        type: "cta-box",
+        text: "Read the illustrated bedtime version of Yusuf's early life, written for ages 6–8 and based on Surah Yusuf 12:4–6.",
+        href: "/story/light-of-patience-yusuf",
+        label: "Read 'The Light of Patience' Free",
+      },
+      {
+        type: "h2",
+        text: "Lessons Your Child Can Take From the Story",
+      },
+      {
+        type: "ul",
+        items: [
+          "Patience: Yusuf and Ya'qub both say and show 'beautiful patience' when things are hard.",
+          "Trust in Allah: Every hardship in the story ends with something better, because Allah's plan is wiser than ours.",
+          "Forgiveness: Yusuf forgives the people who hurt him the most, with no revenge.",
+          "Honesty and self-control: Yusuf stays firm when it would have been easier to do wrong.",
+          "Family love: Ya'qub's patience and love for his sons hold the family together.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "How to Tell the Story by Age",
+      },
+      {
+        type: "h3",
+        text: "Ages 3–5: Keep It Short",
+      },
+      {
+        type: "p",
+        text: "Tell only the dream, the well, the caravan, and the happy reunion. Use a calm voice and focus on one feeling: Yusuf was sad, but Allah took care of him.",
+      },
+      {
+        type: "h3",
+        text: "Ages 6–8: Add the Lesson",
+      },
+      {
+        type: "p",
+        text: "Include the brothers' jealousy and Yusuf's forgiveness. Ask: 'Why do you think Yusuf forgave his brothers?'",
+      },
+      {
+        type: "h3",
+        text: "Ages 9–12: Go Deeper",
+      },
+      {
+        type: "p",
+        text: "Read verses from the surah together, talk about Yusuf standing firm when he was pressured, and discuss why the Quran calls this 'the best of stories.'",
+      },
+      {
+        type: "h2",
+        text: "Tips for a Peaceful Bedtime Telling",
+      },
+      {
+        type: "p",
+        text: "Stick to what the Quran tells us and do not add made-up dialogue for the prophets. You can describe how things looked and felt, but keep the words of the prophets to what is narrated. End on the forgiveness and reunion so your child goes to sleep with a warm feeling, and finish with a short du'a together.",
+      },
+      {
+        type: "cta-box",
+        text: "Explore every story and lesson about Prophet Yusuf in one place, all free to read.",
+        href: "/prophets/prophet-yusuf",
+        label: "See Prophet Yusuf Stories",
+      },
+      {
+        type: "h2",
+        text: "Frequently Asked Questions",
+      },
+      {
+        type: "faq",
+        questions: [
+          {
+            q: "Where is the story of Prophet Yusuf in the Quran?",
+            a: "The full story is in Surah Yusuf, Chapter 12 of the Quran. It is one of the few places where a prophet's life is told from start to finish in a single surah.",
+          },
+          {
+            q: "What age is the Prophet Yusuf story suitable for?",
+            a: "All ages with the right level of detail. For ages 3 to 5, tell the dream, the well, and the reunion. For older children, add the jealousy, the prison, and the forgiveness.",
+          },
+          {
+            q: "How do I explain the part where Yusuf is pressured to do wrong?",
+            a: "For younger children, you can skip it or say that Yusuf was asked to do something wrong and refused because he feared Allah. For older children, explain that he chose the right thing even when it was hard.",
+          },
+          {
+            q: "What is the main lesson of the Prophet Yusuf story?",
+            a: "Patience and trust in Allah. Yusuf's hardships end in honor, and he forgives his brothers instead of taking revenge, which shows that Allah's plan is always better.",
+          },
+          {
+            q: "Why are prophets not shown with faces in the illustrations?",
+            a: "Many scholars hold that the faces of the prophets should not be depicted out of respect, and NoorBedtime follows this guideline, so prophets appear in the illustrations without their faces shown.",
           },
         ],
       },
