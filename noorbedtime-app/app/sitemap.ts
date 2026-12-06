@@ -8,6 +8,7 @@ import {
   getStoriesByReadingTime,
 } from "@/lib/stories";
 import { getAllProphets } from "@/lib/prophets";
+import { LANG_CODES, getTranslatedSlugs } from "@/lib/translations";
 import { getAllPosts } from "@/lib/blog";
 import { Story } from "@/types";
 
@@ -80,6 +81,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "monthly",
   }));
 
+  const translationPages: MetadataRoute.Sitemap = LANG_CODES.flatMap((lang) => [
+    { url: `https://noorbedtime.com/${lang}`, priority: 0.7, changeFrequency: "monthly" as const },
+    ...getTranslatedSlugs(lang).map((slug) => ({
+      url: `https://noorbedtime.com/${lang}/story/${slug}`,
+      priority: 0.7,
+      changeFrequency: "monthly" as const,
+    })),
+  ]);
+
   const readingTimeAgePages: MetadataRoute.Sitemap = ageRanges.flatMap((range) => {
     const tier = tierMap[range];
     const hasQuick = getStoriesByReadingTime(1, 10).some((s) => s.age_tier === tier);
@@ -126,5 +136,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...themeAgePages,
     ...readingTimeAgePages,
     ...storyPages,
+    ...translationPages,
   ];
 }
