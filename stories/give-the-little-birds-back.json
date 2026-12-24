@@ -1,0 +1,64 @@
+{
+  "title": "Give the Little Birds Back",
+  "slug": "give-the-little-birds-back",
+  "age_tier": "rising_moons",
+  "age_range": "6-8",
+  "reading_time_minutes": 5,
+  "category": "prophet_story",
+  "source_reference": "Sunan Abi Dawud 2675 (sahih)",
+  "source_detail": "Prophet Muhammad ﷺ teaches kindness to animals",
+  "theme": "mercy",
+  "description": "A mother bird is looking for her babies. The Prophet ﷺ teaches his companions to be merciful, even to the smallest creatures.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Listen! Can you hear a little bird flapping and flapping? Something is wrong. Where are her babies?",
+      "illustration_prompt": "A small worried bird flapping its wings above an empty nest."
+    },
+    {
+      "page_number": 2,
+      "text": "Abdullah ibn Mas'ud told this story. He and others were on a journey with the Messenger of Allah, peace be upon him.",
+      "illustration_prompt": "A desert road with resting camels, saddle bags and tents at morning."
+    },
+    {
+      "page_number": 3,
+      "text": "The Prophet, peace be upon him, stepped away for a while.",
+      "illustration_prompt": "A quiet path between rocks and small green shrubs."
+    },
+    {
+      "page_number": 4,
+      "text": "The men saw a bird with her two little ones, and they took the babies.",
+      "illustration_prompt": "Two tiny chicks sitting in an open plain cloth on the desert sand beside old leather saddle bags and a camel saddle."
+    },
+    {
+      "page_number": 5,
+      "text": "The mother bird came, spreading her wings, again and again.",
+      "illustration_prompt": "The mother bird flying low with wings spread wide over the camp."
+    },
+    {
+      "page_number": 6,
+      "text": "When the Prophet, peace be upon him, came back, he saw her.",
+      "illustration_prompt": "The mother bird flying in a soft golden sky above a small desert camp of simple tents, sand dunes and palm trees."
+    },
+    {
+      "page_number": 7,
+      "text": "He asked, \"Who has upset this bird by taking her babies? Give her babies back to her.\"",
+      "illustration_prompt": "The mother bird perched on a desert acacia branch looking down at a small desert camp with simple tents under warm light."
+    },
+    {
+      "page_number": 8,
+      "text": "So the little ones went back to their mother.",
+      "illustration_prompt": "The two chicks snug in their nest with the mother bird beside them, wings over them."
+    },
+    {
+      "page_number": 9,
+      "text": "He also saw an ants' home that had been burnt, and told them that nobody should punish with fire except the Lord of fire.",
+      "illustration_prompt": "A little ant hill with a line of ants walking safely beside a flower."
+    },
+    {
+      "page_number": 10,
+      "text": "Allah made birds and ants too. We can be gentle with every one of them.",
+      "illustration_prompt": "A child's bedroom window at night with a bird nest in a tree outside and a crescent moon; no people."
+    }
+  ]
+}

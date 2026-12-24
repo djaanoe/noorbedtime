@@ -7,7 +7,9 @@ import {
   CATEGORIES,
   AGE_TIER_LABELS,
   AGE_TIER_RANGES,
+  themeToSlug,
 } from "@/lib/stories";
+import { THEME_HUBS } from "@/lib/themes";
 import StoryCard from "@/components/StoryCard";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -51,6 +53,8 @@ export default function CategoryPage({ params }: Props) {
   const relatedCategories = Object.entries(CATEGORIES)
     .filter(([slug]) => slug !== params.category)
     .slice(0, 4);
+
+  const themeHubs = Array.from(new Set(stories.map((s) => themeToSlug(s.theme))));
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -105,7 +109,7 @@ export default function CategoryPage({ params }: Props) {
             <div className="flex flex-wrap gap-2">
               {ageRanges.map((range) => {
                 const count = stories.filter(
-                  (s) => s.age_range === range
+                  (s) => AGE_TIER_RANGES[s.age_tier] === `Ages ${range}`
                 ).length;
                 if (count === 0) return null;
                 return (
@@ -125,6 +129,23 @@ export default function CategoryPage({ params }: Props) {
             {stories.map((story) => (
               <StoryCard key={story.slug} story={story} />
             ))}
+          </div>
+
+          <div className="mt-12">
+            <h2 className="text-sm font-semibold text-gray-500 uppercase tracking-widest mb-4">
+              Themes in This Collection
+            </h2>
+            <div className="flex flex-wrap gap-2">
+              {themeHubs.map((t) => (
+                <Link
+                  key={t}
+                  href={`/themes/${t}`}
+                  className="text-xs px-3 py-1.5 rounded-full border border-gray-600 text-gray-400 hover:border-gold/40 hover:text-gold transition-colors"
+                >
+                  {THEME_HUBS[t].label}
+                </Link>
+              ))}
+            </div>
           </div>
 
           {/* Related categories */}

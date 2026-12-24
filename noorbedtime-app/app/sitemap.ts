@@ -2,9 +2,9 @@ import { MetadataRoute } from "next";
 import {
   getAllStories,
   getAllThemes,
+  getStoriesByCategory,
+  MIN_STORIES_TO_INDEX,
   getAllCategories,
-  themeToSlug,
-  getStoriesByTheme,
   getStoriesByReadingTime,
 } from "@/lib/stories";
 import { getAllProphets } from "@/lib/prophets";
@@ -41,25 +41,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const themePages: MetadataRoute.Sitemap = themes.map((t) => ({
-    url: `https://noorbedtime.com/themes/${themeToSlug(t)}`,
+    url: `https://noorbedtime.com/themes/${t}`,
     priority: 0.75,
     changeFrequency: "weekly",
   }));
-
-  const themeAgePages: MetadataRoute.Sitemap = themes.flatMap((t) => {
-    const themeSlug = themeToSlug(t);
-    const themeStories = getStoriesByTheme(themeSlug);
-    return ageRanges
-      .filter((range) => {
-        const tier = tierMap[range];
-        return themeStories.some((s) => s.age_tier === tier);
-      })
-      .map((range) => ({
-        url: `https://noorbedtime.com/themes/${themeSlug}/ages/${range}`,
-        priority: 0.65,
-        changeFrequency: "weekly" as const,
-      }));
-  });
 
   const categoryPages: MetadataRoute.Sitemap = categories.map((slug) => ({
     url: `https://noorbedtime.com/${slug}`,
@@ -68,11 +53,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const categoryAgePages: MetadataRoute.Sitemap = categories.flatMap((slug) =>
-    ageRanges.map((range) => ({
-      url: `https://noorbedtime.com/${slug}/ages/${range}`,
-      priority: 0.7,
-      changeFrequency: "weekly",
-    }))
+    ageRanges
+      .filter(
+        (range) =>
+          getStoriesByCategory(slug).filter((s) => s.age_tier === tierMap[range]).length >=
+          MIN_STORIES_TO_INDEX
+      )
+      .map((range) => ({
+        url: `https://noorbedtime.com/${slug}/ages/${range}`,
+        priority: 0.7,
+        changeFrequency: "weekly",
+      }))
   );
 
   const prophetPages: MetadataRoute.Sitemap = prophets.map((slug) => ({
@@ -92,8 +83,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const readingTimeAgePages: MetadataRoute.Sitemap = ageRanges.flatMap((range) => {
     const tier = tierMap[range];
-    const hasQuick = getStoriesByReadingTime(1, 10).some((s) => s.age_tier === tier);
-    const hasBedtime = getStoriesByReadingTime(11, 15).some((s) => s.age_tier === tier);
+    const hasQuick = getStoriesByReadingTime(1, 10).filter((s) => s.age_tier === tier).length >= MIN_STORIES_TO_INDEX;
+    const hasBedtime = getStoriesByReadingTime(11, 15).filter((s) => s.age_tier === tier).length >= MIN_STORIES_TO_INDEX;
     const pages: MetadataRoute.Sitemap = [];
     if (hasQuick) pages.push({
       url: `https://noorbedtime.com/quick-reads/ages/${range}`,
@@ -122,7 +113,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `https://noorbedtime.com/story/${s.slug}`,
     priority: 0.85,
     changeFrequency: "weekly",
-    lastModified: new Date(),
   }));
 
   return [
@@ -133,7 +123,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...prophetPages,
     ...blogPages,
     ...categoryAgePages,
-    ...themeAgePages,
     ...readingTimeAgePages,
     ...storyPages,
     ...translationPages,
