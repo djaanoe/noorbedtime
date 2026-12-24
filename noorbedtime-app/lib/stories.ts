@@ -88,6 +88,8 @@ export function themeToLabel(theme: string): string {
 
 export interface CategoryMeta {
   label: string;
+  /** Page title, when the default "<label> — Islamic Bedtime Stories for Kids" is not specific enough. */
+  seoTitle?: string;
   categoryValue: string;
   description: string;
   intro: string;
@@ -119,7 +121,8 @@ export const CATEGORIES: Record<string, CategoryMeta> = {
   "prophet-stories": {
     label: "Prophet Stories",
     categoryValue: "prophet_story",
-    description: "Authentic stories of the Prophets from the Quran and Sunnah for Muslim children.",
+    seoTitle: "Prophet Stories for Kids: All 25 Prophets",
+    description: "Free illustrated prophet stories for kids, from the Quran and authentic hadith, plus all 25 prophets with a simple lesson and verses for each.",
     intro: "The stories of the Prophets ﷺ are the most beloved in Islam — full of courage, patience, and unshakeable trust in Allah. Each tale is drawn directly from the Quran and authentic hadith, making them safe and spiritually enriching for young Muslim readers.",
     icon: "✨",
   },
@@ -148,11 +151,13 @@ const PROPHET_KEYWORDS: Record<string, string[]> = {
   "prophet-sulayman": ["Sulayman"],
   "prophet-musa": ["Musa"],
   "prophet-muhammad": ["Muhammad"],
-  // No stories yet for these prophets; matches stay empty until a story is added.
   "prophet-nuh": ["Nuh"],
   "prophet-yunus": ["Yunus"],
   "prophet-ayyub": ["Ayyub"],
   "prophet-adam": ["Prophet Adam"],
+  // "Hud" alone would also match "Surah Hud", which other prophets' stories cite.
+  "prophet-hud": ["Prophet Hud"],
+  "prophet-salih": ["Prophet Salih"],
 };
 
 export function getStoriesByProphet(prophetSlug: string): Story[] {

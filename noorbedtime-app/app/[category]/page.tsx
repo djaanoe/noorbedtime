@@ -11,6 +11,7 @@ import {
 } from "@/lib/stories";
 import { THEME_HUBS } from "@/lib/themes";
 import StoryCard from "@/components/StoryCard";
+import ProphetList from "@/components/ProphetList";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
@@ -26,7 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const meta = CATEGORIES[params.category];
   if (!meta) return {};
   return {
-    title: `${meta.label} — Islamic Bedtime Stories for Kids`,
+    title: meta.seoTitle ?? `${meta.label} — Islamic Bedtime Stories for Kids`,
     description: meta.description,
     alternates: { canonical: `https://noorbedtime.com/${params.category}` },
     openGraph: {
@@ -130,6 +131,8 @@ export default function CategoryPage({ params }: Props) {
               <StoryCard key={story.slug} story={story} />
             ))}
           </div>
+
+          {params.category === "prophet-stories" && <ProphetList />}
 
           <div className="mt-12">
             <h2 className="text-sm font-semibold text-gray-500 uppercase tracking-widest mb-4">

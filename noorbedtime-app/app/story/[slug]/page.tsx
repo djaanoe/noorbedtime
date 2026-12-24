@@ -6,7 +6,6 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import StoryCard from "@/components/StoryCard";
 import { getAllStories, getStoryBySlug, getStoriesByTheme, AGE_TIER_LABELS, AGE_TIER_RANGES, themeToSlug, themeToLabel, CATEGORIES } from "@/lib/stories";
-import { PROPHETS } from "@/lib/prophets";
 import { getPostsForStory, getProphetsForStory } from "@/lib/blog-related";
 import { LANGS, getLangsForStory, storyAlternates } from "@/lib/translations";
 
@@ -60,11 +59,7 @@ export default async function StoryPage({ params }: Props) {
   const guides = getPostsForStory(slug);
   const prophetPages = getProphetsForStory(slug);
 
-  const prophetLink = story.source_detail
-    ? Object.entries(PROPHETS).find(([, p]) =>
-        story.source_detail!.includes(p.arabicName === "محمد" ? "Muhammad" : p.name.replace("Prophet ", ""))
-      )
-    : null;
+  const prophetLink = prophetPages[0];
   const categoryMeta = story.category ? CATEGORIES[
     Object.keys(CATEGORIES).find((slug) => CATEGORIES[slug].categoryValue === story.category) ?? ""
   ] : null;
@@ -215,8 +210,8 @@ export default async function StoryPage({ params }: Props) {
                 )}
                 {prophetLink && (
                   <>
-                    <Link href={`/prophets/${prophetLink[0]}`} className="text-gold/70 hover:text-gold transition-colors">
-                      ✨ {prophetLink[1].name}
+                    <Link href={`/prophets/${prophetLink.slug}`} className="text-gold/70 hover:text-gold transition-colors">
+                      ✨ {prophetLink.name}
                     </Link>
                     <span>·</span>
                   </>
