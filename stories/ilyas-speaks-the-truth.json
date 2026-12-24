@@ -1,0 +1,74 @@
+{
+  "title": "Ilyas Speaks the Truth",
+  "slug": "ilyas-speaks-the-truth",
+  "age_tier": "rising_moons",
+  "age_range": "6-8",
+  "reading_time_minutes": 5,
+  "category": "prophet_story",
+  "source_reference": "Quran 37:123-132",
+  "source_detail": "Story of Prophet Ilyas, Surah As-Saffat 37:123-132",
+  "theme": "courage",
+  "description": "Everyone around Prophet Ilyas calls on an idol. He tells them the truth, even when they do not want to hear it.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "What would you do if everyone around you was doing something wrong?",
+      "illustration_prompt": "Many paper-thin leaves floating one way down a river while one leaf rests against a rock; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 2,
+      "text": "Ilyas, peace be upon him, was one of the messengers of Allah.",
+      "illustration_prompt": "Ilyas walking along a hill path toward an ancient town. The town has plain flat-roofed mud-brick houses. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 3,
+      "text": "His people did not pray to Allah. They called on an idol named Ba'l.",
+      "illustration_prompt": "Aplain grey blocky stone statue on a stone platform in an ancient town square, in cold shadow; no people."
+    },
+    {
+      "page_number": 4,
+      "text": "\"Will you not be mindful of Allah?\" Ilyas asked them.",
+      "illustration_prompt": "Ilyas speaking to a small crowd of men in ancient robes and head cloths seen only from behind."
+    },
+    {
+      "page_number": 5,
+      "text": "\"Do you call on Ba'l, and leave the best of creators?\"",
+      "illustration_prompt": "Ilyas standing in a town square with one hand pointing up to the wide starry sky."
+    },
+    {
+      "page_number": 6,
+      "text": "\"Allah is your Lord, and the Lord of your fathers who came before you.\"",
+      "illustration_prompt": "Awide valley with mountains, a river and a sky full of stars; no people."
+    },
+    {
+      "page_number": 7,
+      "text": "But they said that Ilyas was not telling the truth.",
+      "illustration_prompt": "Acrowd of men in ancient robes and head cloths, seen only from behind, walking away from Ilyas, who stands alone."
+    },
+    {
+      "page_number": 8,
+      "text": "Not everyone was like that. There were also servants of Allah who were true to Him.",
+      "illustration_prompt": "Asmall group of men in ancient robes and head cloths, seen only from behind, sitting together with hands open in prayer at sunrise."
+    },
+    {
+      "page_number": 9,
+      "text": "And Allah did not let Ilyas be forgotten. People who came later still speak well of him.",
+      "illustration_prompt": "One small oil lantern on a hill with its light spreading across many plain ancient flat-roofed mud-brick houses in the valley at night; no people."
+    },
+    {
+      "page_number": 10,
+      "text": "\"Peace be upon Ilyas,\" says the Quran.",
+      "illustration_prompt": "Ilyas standing calm on a hilltop at golden sunrise."
+    },
+    {
+      "page_number": 11,
+      "text": "\"This is how We reward those who do good.\"",
+      "illustration_prompt": "Abeautiful green garden with flowing water and fruit trees in soft light; no people."
+    },
+    {
+      "page_number": 12,
+      "text": "Sometimes telling the truth is hard. When could you be brave like Ilyas?",
+      "illustration_prompt": "Acosy bedroom at night with a small warm lamp and a crescent moon in the window; no people."
+    }
+  ]
+}

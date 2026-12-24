@@ -1,0 +1,74 @@
+{
+  "title": "Shu'ayb and the Fair Scale",
+  "slug": "shuayb-and-the-fair-scale",
+  "age_tier": "rising_moons",
+  "age_range": "6-8",
+  "reading_time_minutes": 5,
+  "category": "prophet_story",
+  "source_reference": "Quran 11:84-88",
+  "source_detail": "Story of Prophet Shu'ayb and the people of Madyan, Surah Hud 11:84-88",
+  "theme": "justice",
+  "description": "The people of Madyan were cheating when they weighed and measured. Prophet Shu'ayb asks them to be fair.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Have you ever been given less than your fair share? How did it feel?",
+      "illustration_prompt": "Two clay bowls side by side on a mat, one full of dates and one with only three dates; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 2,
+      "text": "Long ago, there were people in a land called Madyan. They had plenty.",
+      "illustration_prompt": "Arich ancient market street with sacks of grain, baskets of fruit and colourful cloth awnings; no people. The town has plain flat-roofed mud-brick houses. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 3,
+      "text": "But when they measured and weighed for others, they did not give the full amount.",
+      "illustration_prompt": "Close view of an old brass balance scale tilting to one side, a hand with a long robe sleeve secretly pressing down one pan."
+    },
+    {
+      "page_number": 4,
+      "text": "So Allah sent them a prophet from their own people, Shu'ayb, peace be upon him.",
+      "illustration_prompt": "Shu'ayb walking into an ancient town in the morning. The town has plain flat-roofed mud-brick houses. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 5,
+      "text": "\"My people, worship Allah,\" he said. \"You have no god but Him.\"",
+      "illustration_prompt": "Shu'ayb speaking with one hand raised toward the sky, a small crowd of men in ancient robes and head cloths seen only from behind in front of him. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 6,
+      "text": "\"Do not give less when you measure and weigh. I am afraid for you.\"",
+      "illustration_prompt": "Shu'ayb standing beside a market stall, pointing gently at a brass balance scale with grain in its pans. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 7,
+      "text": "\"Give full measure, and be fair. Do not keep back what belongs to other people.\"",
+      "illustration_prompt": "Close view of a brass balance scale perfectly level, both pans filled with the same heap of golden grain; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 8,
+      "text": "\"What Allah leaves for you is better for you, if you believe.\"",
+      "illustration_prompt": "One simple loaf of bread and a clay cup of water on a wooden table in warm sunlight from a window; no people."
+    },
+    {
+      "page_number": 9,
+      "text": "The people asked, \"Does your prayer tell you that we cannot do what we like with our own money?\"",
+      "illustration_prompt": "Agroup of merchants in ancient robes and head cloths, seen only from behind, crowding around Shu'ayb in the market."
+    },
+    {
+      "page_number": 10,
+      "text": "Shu'ayb said, \"I do not want to do the very thing I am telling you not to do.\"",
+      "illustration_prompt": "Shu'ayb standing behind a small wooden table with a level brass balance scale, both pans holding equal heaps of grain."
+    },
+    {
+      "page_number": 11,
+      "text": "\"I only want to make things better, as much as I can. My success comes only from Allah.\"",
+      "illustration_prompt": "Shu'ayb standing alone on a hill above the ancient town at sunset, both hands open in prayer. The town has plain flat-roofed mud-brick houses."
+    },
+    {
+      "page_number": 12,
+      "text": "When you share something tomorrow, how can you make it fair?",
+      "illustration_prompt": "Acosy bedroom at night with a small warm lamp and a crescent moon in the window; no people."
+    }
+  ]
+}
