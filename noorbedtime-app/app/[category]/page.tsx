@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: meta.description,
     alternates: { canonical: `https://noorbedtime.com/${params.category}` },
     openGraph: {
-      title: `${meta.label} Islamic Stories — NoorBedtime`,
+      title: `${meta.label.replace(/ Stories$/, "")} Stories for Muslim Kids — NoorBedtime`,
       description: meta.description,
     },
   };
@@ -55,12 +55,15 @@ export default function CategoryPage({ params }: Props) {
     .filter(([slug]) => slug !== params.category)
     .slice(0, 4);
 
+  // Some labels already end in "Stories" ("Prophet Stories").
+  const collectionName = `${meta.label.replace(/ Stories$/, "")} Stories for Muslim Kids`;
+
   const themeHubs = Array.from(new Set(stories.map((s) => themeToSlug(s.theme))));
 
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: `${meta.label} Islamic Stories for Muslim Kids`,
+    name: collectionName,
     description: meta.description,
     url: `https://noorbedtime.com/${params.category}`,
     breadcrumb: {
@@ -103,7 +106,7 @@ export default function CategoryPage({ params }: Props) {
               className="text-3xl md:text-4xl font-bold text-white mb-4"
               style={{ fontFamily: "Outfit, sans-serif" }}
             >
-              {meta.label} Stories for Muslim Kids
+              {collectionName}
             </h1>
             <p className="text-gray-400 max-w-2xl leading-relaxed mb-6">{meta.intro}</p>
 
@@ -126,13 +129,15 @@ export default function CategoryPage({ params }: Props) {
             </div>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-            {stories.map((story) => (
-              <StoryCard key={story.slug} story={story} />
-            ))}
-          </div>
-
-          {params.category === "prophet-stories" && <ProphetList />}
+          {params.category === "prophet-stories" ? (
+            <ProphetList stories={stories} />
+          ) : (
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
+              {stories.map((story) => (
+                <StoryCard key={story.slug} story={story} />
+              ))}
+            </div>
+          )}
 
           <div className="mt-12">
             <h2 className="text-sm font-semibold text-gray-500 uppercase tracking-widest mb-4">

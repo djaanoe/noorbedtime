@@ -49,13 +49,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   ).length;
   return {
     robots: count < MIN_STORIES_TO_INDEX ? { index: false, follow: true } : undefined,
-    title: `${meta.label} Stories for Ages ${params.range} — ${ageLabel}`,
+    title: `${meta.label.replace(/ Stories$/, "")} Stories for Ages ${params.range} — ${ageLabel}`,
     description: `Islamic ${meta.label.toLowerCase()} stories for Muslim children aged ${params.range}. ${meta.description} Tales from the Quran and authentic hadith.`,
     alternates: {
       canonical: `https://noorbedtime.com/${params.category}/ages/${params.range}`,
     },
     openGraph: {
-      title: `${meta.label} Stories for Ages ${params.range} — NoorBedtime`,
+      title: `${meta.label.replace(/ Stories$/, "")} Stories for Ages ${params.range} — NoorBedtime`,
       description: `${meta.label} Islamic stories for Muslim children aged ${params.range}.`,
     },
   };
@@ -78,7 +78,7 @@ export default function CategoryAgePage({ params }: Props) {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: `${meta.label} Stories for Ages ${params.range}`,
+    name: `${meta.label.replace(/ Stories$/, "")} Stories for Ages ${params.range}`,
     description: `Islamic ${meta.label.toLowerCase()} stories for Muslim children aged ${params.range}`,
     url: `https://noorbedtime.com/${params.category}/ages/${params.range}`,
     breadcrumb: {
@@ -131,7 +131,7 @@ export default function CategoryAgePage({ params }: Props) {
               className="text-3xl md:text-4xl font-bold text-white mb-4"
               style={{ fontFamily: "Outfit, sans-serif" }}
             >
-              {meta.label} Stories for Ages {params.range}
+              {meta.label.replace(/ Stories$/, "")} Stories for Ages {params.range}
             </h1>
             <p className="text-gray-400 max-w-2xl leading-relaxed mb-5">
               {stories.length} {meta.label.toLowerCase()}{" "}
