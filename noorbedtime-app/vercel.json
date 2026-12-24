@@ -9,6 +9,241 @@
       "source": "/blog/muslim-bedtime-routine-for-children/",
       "destination": "/blog/muslim-bedtime-routine-for-kids",
       "permanent": true
+    },
+    {
+      "source": "/themes/resilience",
+      "destination": "/themes/patience",
+      "permanent": true
+    },
+    {
+      "source": "/themes/resilience/:path*",
+      "destination": "/themes/patience",
+      "permanent": true
+    },
+    {
+      "source": "/themes/discipline",
+      "destination": "/themes/patience",
+      "permanent": true
+    },
+    {
+      "source": "/themes/discipline/:path*",
+      "destination": "/themes/patience",
+      "permanent": true
+    },
+    {
+      "source": "/themes/dedication",
+      "destination": "/themes/patience",
+      "permanent": true
+    },
+    {
+      "source": "/themes/dedication/:path*",
+      "destination": "/themes/patience",
+      "permanent": true
+    },
+    {
+      "source": "/themes/compassion",
+      "destination": "/themes/kindness",
+      "permanent": true
+    },
+    {
+      "source": "/themes/compassion/:path*",
+      "destination": "/themes/kindness",
+      "permanent": true
+    },
+    {
+      "source": "/themes/mercy",
+      "destination": "/themes/kindness",
+      "permanent": true
+    },
+    {
+      "source": "/themes/mercy/:path*",
+      "destination": "/themes/kindness",
+      "permanent": true
+    },
+    {
+      "source": "/themes/respect",
+      "destination": "/themes/kindness",
+      "permanent": true
+    },
+    {
+      "source": "/themes/respect/:path*",
+      "destination": "/themes/kindness",
+      "permanent": true
+    },
+    {
+      "source": "/themes/trust",
+      "destination": "/themes/trust-in-allah",
+      "permanent": true
+    },
+    {
+      "source": "/themes/trust/:path*",
+      "destination": "/themes/trust-in-allah",
+      "permanent": true
+    },
+    {
+      "source": "/themes/faith",
+      "destination": "/themes/trust-in-allah",
+      "permanent": true
+    },
+    {
+      "source": "/themes/faith/:path*",
+      "destination": "/themes/trust-in-allah",
+      "permanent": true
+    },
+    {
+      "source": "/themes/courage",
+      "destination": "/themes/trust-in-allah",
+      "permanent": true
+    },
+    {
+      "source": "/themes/courage/:path*",
+      "destination": "/themes/trust-in-allah",
+      "permanent": true
+    },
+    {
+      "source": "/themes/guidance",
+      "destination": "/themes/trust-in-allah",
+      "permanent": true
+    },
+    {
+      "source": "/themes/guidance/:path*",
+      "destination": "/themes/trust-in-allah",
+      "permanent": true
+    },
+    {
+      "source": "/themes/repentance",
+      "destination": "/themes/forgiveness",
+      "permanent": true
+    },
+    {
+      "source": "/themes/repentance/:path*",
+      "destination": "/themes/forgiveness",
+      "permanent": true
+    },
+    {
+      "source": "/themes/peace",
+      "destination": "/themes/forgiveness",
+      "permanent": true
+    },
+    {
+      "source": "/themes/peace/:path*",
+      "destination": "/themes/forgiveness",
+      "permanent": true
+    },
+    {
+      "source": "/themes/unity",
+      "destination": "/themes/forgiveness",
+      "permanent": true
+    },
+    {
+      "source": "/themes/unity/:path*",
+      "destination": "/themes/forgiveness",
+      "permanent": true
+    },
+    {
+      "source": "/themes/justice",
+      "destination": "/themes/honesty",
+      "permanent": true
+    },
+    {
+      "source": "/themes/justice/:path*",
+      "destination": "/themes/honesty",
+      "permanent": true
+    },
+    {
+      "source": "/themes/responsibility",
+      "destination": "/themes/honesty",
+      "permanent": true
+    },
+    {
+      "source": "/themes/responsibility/:path*",
+      "destination": "/themes/honesty",
+      "permanent": true
+    },
+    {
+      "source": "/themes/knowledge",
+      "destination": "/themes/wisdom",
+      "permanent": true
+    },
+    {
+      "source": "/themes/knowledge/:path*",
+      "destination": "/themes/wisdom",
+      "permanent": true
+    },
+    {
+      "source": "/themes/reflection",
+      "destination": "/themes/wisdom",
+      "permanent": true
+    },
+    {
+      "source": "/themes/reflection/:path*",
+      "destination": "/themes/wisdom",
+      "permanent": true
+    },
+    {
+      "source": "/themes/self-reflection",
+      "destination": "/themes/wisdom",
+      "permanent": true
+    },
+    {
+      "source": "/themes/self-reflection/:path*",
+      "destination": "/themes/wisdom",
+      "permanent": true
+    },
+    {
+      "source": "/themes/purpose",
+      "destination": "/themes/wisdom",
+      "permanent": true
+    },
+    {
+      "source": "/themes/purpose/:path*",
+      "destination": "/themes/wisdom",
+      "permanent": true
+    },
+    {
+      "source": "/themes/heritage",
+      "destination": "/themes/wisdom",
+      "permanent": true
+    },
+    {
+      "source": "/themes/heritage/:path*",
+      "destination": "/themes/wisdom",
+      "permanent": true
+    },
+    {
+      "source": "/themes/wonder",
+      "destination": "/themes/gratitude",
+      "permanent": true
+    },
+    {
+      "source": "/themes/wonder/:path*",
+      "destination": "/themes/gratitude",
+      "permanent": true
+    },
+    {
+      "source": "/themes/hospitality",
+      "destination": "/themes/generosity",
+      "permanent": true
+    },
+    {
+      "source": "/themes/hospitality/:path*",
+      "destination": "/themes/generosity",
+      "permanent": true
+    },
+    {
+      "source": "/themes/obedience",
+      "destination": "/themes/humility",
+      "permanent": true
+    },
+    {
+      "source": "/themes/obedience/:path*",
+      "destination": "/themes/humility",
+      "permanent": true
+    },
+    {
+      "source": "/themes/:theme/ages/:range",
+      "destination": "/themes/:theme",
+      "permanent": true
     }
   ]
 }

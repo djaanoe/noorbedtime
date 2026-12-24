@@ -6,6 +6,7 @@ import {
   getStoriesByCategory,
   CATEGORIES,
   AGE_TIER_LABELS,
+  MIN_STORIES_TO_INDEX,
 } from "@/lib/stories";
 import { Story } from "@/types";
 import StoryCard from "@/components/StoryCard";
@@ -31,7 +32,11 @@ const RANGE_LABELS: Record<string, string> = {
 export function generateStaticParams() {
   const ages = ["3-5", "6-8", "9-12"];
   return getAllCategories().flatMap((category) =>
-    ages.map((range) => ({ category, range }))
+    ages
+      .filter((range) =>
+        getStoriesByCategory(category).some((s) => s.age_tier === RANGE_TO_TIER[range])
+      )
+      .map((range) => ({ category, range }))
   );
 }
 
@@ -39,7 +44,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const meta = CATEGORIES[params.category];
   const ageLabel = RANGE_LABELS[params.range];
   if (!meta || !ageLabel) return {};
+  const count = getStoriesByCategory(params.category).filter(
+    (s) => s.age_tier === RANGE_TO_TIER[params.range]
+  ).length;
   return {
+    robots: count < MIN_STORIES_TO_INDEX ? { index: false, follow: true } : undefined,
     title: `${meta.label} Stories for Ages ${params.range} — ${ageLabel}`,
     description: `Islamic ${meta.label.toLowerCase()} stories for Muslim children aged ${params.range}. ${meta.description} Tales from the Quran and authentic hadith.`,
     alternates: {
@@ -141,7 +150,7 @@ export default function CategoryAgePage({ params }: Props) {
               </Link>
               {otherAges.map((range) => {
                 const count = allCategoryStories.filter(
-                  (s) => s.age_range === range
+                  (s) => s.age_tier === RANGE_TO_TIER[range]
                 ).length;
                 if (count === 0) return null;
                 return (

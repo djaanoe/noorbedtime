@@ -4,9 +4,10 @@ import { notFound } from "next/navigation";
 import {
   getAllThemes,
   getStoriesByTheme,
-  themeToSlug,
-  themeToLabel,
+  AGE_TIER_LABELS,
+  AGE_TIER_RANGES,
 } from "@/lib/stories";
+import { THEME_HUBS } from "@/lib/themes";
 import StoryCard from "@/components/StoryCard";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -16,11 +17,11 @@ interface Props {
 }
 
 export function generateStaticParams() {
-  return getAllThemes().map((t) => ({ theme: themeToSlug(t) }));
+  return getAllThemes().map((theme) => ({ theme }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const label = themeToLabel(params.theme);
+  const label = THEME_HUBS[params.theme]?.label;
   return {
     title: `Islamic Bedtime Stories About ${label} for Kids`,
     description: `Discover NoorBedtime's Islamic bedtime stories about ${label.toLowerCase()} for Muslim children aged 3-12. Tales from the Quran and authentic hadith, free to read.`,
@@ -36,7 +37,7 @@ export default function ThemePage({ params }: Props) {
   const stories = getStoriesByTheme(params.theme);
   if (stories.length === 0) notFound();
 
-  const label = themeToLabel(params.theme);
+  const label = THEME_HUBS[params.theme].label;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -85,17 +86,46 @@ export default function ThemePage({ params }: Props) {
               Islamic Stories About {label}
             </h1>
             <p className="text-gray-400 max-w-2xl leading-relaxed">
-              {stories.length} {stories.length === 1 ? "story" : "stories"} teaching{" "}
-              {label.toLowerCase()} — drawn from the Quran and the traditions of the
-              Prophet ﷺ, with sources cited. Perfect for Muslim children
-              aged 3–12.
+              {THEME_HUBS[params.theme].intro} {stories.length} stories for Muslim children
+              aged 3–12, drawn from the Quran and the traditions of the Prophet ﷺ,
+              with sources cited.
             </p>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-            {stories.map((story) => (
-              <StoryCard key={story.slug} story={story} />
-            ))}
+          {(["little_stars", "rising_moons", "young_explorers"] as const).map((tier) => {
+            const inTier = stories.filter((s) => s.age_tier === tier);
+            if (inTier.length === 0) return null;
+            return (
+              <section key={tier} className="mb-10">
+                <h2 className="text-lg font-semibold text-gray-200 mb-4">
+                  {AGE_TIER_LABELS[tier]} ({AGE_TIER_RANGES[tier]})
+                </h2>
+                <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
+                  {inTier.map((story) => (
+                    <StoryCard key={story.slug} story={story} />
+                  ))}
+                </div>
+              </section>
+            );
+          })}
+
+          <div className="mt-12">
+            <h2 className="text-sm font-semibold text-gray-500 uppercase tracking-widest mb-4">
+              More Story Themes
+            </h2>
+            <div className="flex flex-wrap gap-2">
+              {getAllThemes()
+                .filter((t) => t !== params.theme)
+                .map((t) => (
+                  <Link
+                    key={t}
+                    href={`/themes/${t}`}
+                    className="text-xs px-3 py-1.5 rounded-full border border-gray-600 text-gray-400 hover:border-gold/40 hover:text-gold transition-colors"
+                  >
+                    {THEME_HUBS[t].label}
+                  </Link>
+                ))}
+            </div>
           </div>
 
           <div className="mt-16 bg-navy-lighter rounded-2xl border border-gray-700/30 p-8 text-center">

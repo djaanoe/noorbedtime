@@ -49,7 +49,7 @@ export default function StoryCard({ story }: Props) {
           {story.title}
         </h3>
         <p className={`text-[10px] mt-1 capitalize ${TIER_COLORS[story.age_tier] ?? "text-gold/60"} opacity-70`}>
-          {story.theme}
+          {story.theme.replace(/_/g, " ")}
         </p>
       </div>
     </Link>

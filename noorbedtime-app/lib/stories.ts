@@ -1,6 +1,7 @@
 import fs from "fs";
 import path from "path";
 import { Story } from "@/types";
+import { THEME_HUBS, themeToSlug } from "@/lib/themes";
 
 const STORIES_DIR = path.join(
   process.cwd(),
@@ -67,19 +68,17 @@ export const AGE_TIER_RANGES: Record<Story["age_tier"], string> = {
 };
 
 export function getAllThemes(): string[] {
-  return Array.from(new Set(getAllStories().map((s) => s.theme))).sort();
+  return Object.keys(THEME_HUBS).filter((hub) => getStoriesByTheme(hub).length > 0);
 }
 
-export function getStoriesByTheme(themeSlug: string): Story[] {
-  const normalized = themeSlug.replace(/-/g, "_");
-  return getAllStories().filter(
-    (s) => s.theme === themeSlug || s.theme === normalized
-  );
+export function getStoriesByTheme(hubSlug: string): Story[] {
+  return getAllStories().filter((s) => themeToSlug(s.theme) === hubSlug);
 }
 
-export function themeToSlug(theme: string): string {
-  return theme.replace(/_/g, "-");
-}
+export { themeToSlug };
+
+/** Category/reading-time pages with fewer stories than this stay out of the index. */
+export const MIN_STORIES_TO_INDEX = 3;
 
 export function themeToLabel(theme: string): string {
   return theme

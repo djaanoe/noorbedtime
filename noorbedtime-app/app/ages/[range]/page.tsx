@@ -114,7 +114,7 @@ export default function AgePage({ params }: Props) {
               Browse {label} Stories by Category
             </h2>
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
-              {Object.entries(CATEGORIES).map(([slug, cat]) => (
+              {Object.entries(CATEGORIES).filter(([, cat]) => stories.some((s) => s.category === cat.categoryValue)).map(([slug, cat]) => (
                 <Link
                   key={slug}
                   href={`/${slug}/ages/${params.range}`}

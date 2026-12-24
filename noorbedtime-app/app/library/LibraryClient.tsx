@@ -5,11 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import StoryCard from "@/components/StoryCard";
 import { Story } from "@/types";
-
-function themeToSlug(theme: string) { return theme.replace(/_/g, "-"); }
-function themeToLabel(theme: string) {
-  return theme.replace(/[_-]/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
-}
+import { THEME_HUBS, themeToSlug } from "@/lib/themes";
 
 interface Props {
   stories: Story[];
@@ -26,7 +22,7 @@ export default function LibraryClient({ stories }: Props) {
   const [activeTier, setActiveTier] = useState("all");
   const [search, setSearch] = useState("");
   const themes = useMemo(
-    () => Array.from(new Set(stories.map((s) => s.theme))).sort(),
+    () => Array.from(new Set(stories.map((s) => themeToSlug(s.theme)))).sort(),
     [stories]
   );
 
@@ -118,10 +114,10 @@ export default function LibraryClient({ stories }: Props) {
               {themes.map((theme) => (
                 <Link
                   key={theme}
-                  href={`/themes/${themeToSlug(theme)}`}
+                  href={`/themes/${theme}`}
                   className="px-3 py-1.5 rounded-full text-xs border border-gray-700 text-gray-400 hover:border-gold/40 hover:text-gold transition-colors capitalize"
                 >
-                  {themeToLabel(theme)}
+                  {THEME_HUBS[theme].label}
                 </Link>
               ))}
             </div>
