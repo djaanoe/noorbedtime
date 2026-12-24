@@ -43,7 +43,7 @@ export default function OgImage({ params }: Props) {
             lineHeight: 1.1,
           }}
         >
-          {`${label} Stories`}
+          {`${label.replace(/ Stories$/, "")} Stories`}
         </div>
         <div
           style={{

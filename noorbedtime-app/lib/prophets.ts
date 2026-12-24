@@ -207,6 +207,50 @@ The story of Prophet Adam teaches children to be humble, to avoid pride, to own 
     quranicReference: "Surah Al-Baqarah 2:30-39 and Surah Al-A'raf 7:11-25",
     themes: ["forgiveness", "humility", "wisdom", "responsibility"],
   },
+
+  "prophet-hud": {
+    name: "Prophet Hud",
+    arabicName: "هود",
+    slug: "prophet-hud",
+    title: "Prophet Hud Story for Kids: The People of 'Aad",
+    metaDescription:
+      "The story of Prophet Hud and the people of 'Aad for Muslim children, from the Quran: a strong nation, a kind warning, and a lesson about gratitude.",
+    bio: `Prophet Hud was sent by Allah to the people of 'Aad, a nation who lived after the time of Prophet Nuh. His story is told in Surah Al-A'raf (7:65-72), Surah Hud (11:50-60), which carries his name, and Surah Al-Ahqaf (46:21-26).
+
+The people of 'Aad were strong and tall, and Allah had given them a great deal (7:69). They built landmarks on the high places and grand buildings, as if they would live in them forever (26:128-129). But they worshipped idols and forgot the One who had given them everything.
+
+Hud was one of their own people, and he spoke to them as a brother. He asked them to worship Allah alone, and he told them he wanted no payment for his advice (11:50-51). He invited them to ask Allah for forgiveness, and promised that Allah would send them plenty of rain and add to their strength (11:52).
+
+The leaders of 'Aad called him foolish. Hud did not insult them back. He answered that there was no foolishness in him, and that he was a messenger and a trustworthy adviser (7:66-68). When they would not listen, he said that he relied on Allah, his Lord and their Lord (11:56).
+
+One day the people saw a cloud coming towards their valleys and were happy, because they thought it was bringing rain. It was a powerful wind (46:24), and it blew for seven nights and eight days (69:7). Allah saved Hud and those who believed with him, by His mercy (11:58).
+
+The story of Prophet Hud teaches children to thank Allah for what they have, to listen when someone gives them good advice, and to stay polite even when others are rude. With younger children, parents can keep the ending short and spend more time on Hud's kindness and on how Allah kept the believers safe.`,
+    quranicReference: "Surah Hud 11:50-60 and Surah Al-A'raf 7:65-72",
+    themes: ["gratitude", "humility", "trust-in-allah", "patience"],
+  },
+
+  "prophet-salih": {
+    name: "Prophet Salih",
+    arabicName: "صالح",
+    slug: "prophet-salih",
+    title: "Prophet Salih Story for Kids: The She-Camel",
+    metaDescription:
+      "The story of Prophet Salih and the she-camel for Muslim children, from the Quran: the people of Thamud, a sign from Allah, and a lesson about sharing water.",
+    bio: `Prophet Salih was sent by Allah to the people of Thamud, who came after the people of 'Aad. His story is told in Surah Al-A'raf (7:73-79), Surah Hud (11:61-68), Surah Ash-Shu'ara (26:141-159) and Surah Al-Qamar (54:23-31).
+
+The people of Thamud were skilled builders. They made palaces on the plains and carved homes out of the mountains (7:74). Salih was one of them, and before he became a messenger they had high hopes for him (11:62). He reminded them that Allah had settled them in the land, and he asked them to worship Allah alone and to seek His forgiveness (11:61).
+
+The people asked Salih for a sign to show that he was telling the truth (26:154). The sign was a she-camel, and the Quran calls her "the she-camel of Allah" (7:73). Salih gave them simple rules. She should be left to eat on Allah's earth, nobody should harm her, and the water would be shared: one day for her to drink, and one day for the people (26:155-156).
+
+Some of the people believed Salih. The proud ones did not, and in the end the she-camel was harmed (7:75-77). Salih told them they had three days left (11:65). The punishment came as he had said, and Allah saved Salih and those who believed with him, by His mercy (11:66).
+
+The Quran does not describe how the she-camel appeared. Some details that are often told, such as how she came out of a rock, are not in these verses, so we leave them out of our stories.
+
+The story of Prophet Salih teaches children to keep a promise, to share fairly, and to be gentle with animals, because every creature belongs to Allah. For young children, the sharing of the water is a good place to stop and talk about taking turns.`,
+    quranicReference: "Surah Al-A'raf 7:73-79 and Surah Hud 11:61-68",
+    themes: ["obedience", "responsibility", "compassion", "trust-in-allah"],
+  },
 };
 
 export function getAllProphets(): string[] {
