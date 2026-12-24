@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getAllProphets, PROPHETS } from "@/lib/prophets";
 import { getStoriesByProphet, themeToSlug, themeToLabel } from "@/lib/stories";
+import { getGuide } from "@/lib/parent-guide";
 import StoryCard from "@/components/StoryCard";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -34,6 +35,11 @@ export default function ProphetPage({ params }: Props) {
   if (!meta) notFound();
 
   const stories = getStoriesByProphet(params.prophet);
+
+  const storiesWithGuide = stories.flatMap((story) => {
+    const guide = getGuide(story.slug);
+    return guide ? [{ story, guide }] : [];
+  });
 
   const otherProphets = getAllProphets()
     .filter((p) => p !== params.prophet);
@@ -147,6 +153,33 @@ export default function ProphetPage({ params }: Props) {
               <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
                 {stories.map((story) => (
                   <StoryCard key={story.slug} story={story} />
+                ))}
+              </div>
+            </div>
+          )}
+
+          {/* Links only: the answers live on the story pages, so they are not repeated here */}
+          {storiesWithGuide.length > 0 && (
+            <div className="mb-12">
+              <h2 className="text-xl font-bold text-white mb-2">When your child asks</h2>
+              <p className="text-gray-400 text-sm mb-5">
+                Short answers you can say out loud, with the verse or hadith behind them.
+              </p>
+              <div className="space-y-6">
+                {storiesWithGuide.map(({ story, guide }) => (
+                  <div key={story.slug}>
+                    <ul className="space-y-1.5 text-gray-300 mb-2">
+                      {guide.questions.slice(0, 4).map((q) => (
+                        <li key={q.question}>{q.question}</li>
+                      ))}
+                    </ul>
+                    <Link
+                      href={`/story/${story.slug}#questions`}
+                      className="inline-block py-1 text-sm text-gold hover:underline"
+                    >
+                      See the answers in {story.title} →
+                    </Link>
+                  </div>
                 ))}
               </div>
             </div>

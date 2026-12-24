@@ -11,6 +11,7 @@ import {
   getTranslation,
   storyAlternates,
 } from "@/lib/translations";
+import { readAloudMinutes } from "@/lib/reading-time";
 import { getStoryBySlug } from "@/lib/stories";
 
 export function landingMetadata(lang: Lang): Metadata {
@@ -96,7 +97,7 @@ export function TranslatedLanding({ lang }: { lang: Lang }) {
                   <h2 className="font-bold text-lg mb-2">{t!.title}</h2>
                   <p className="text-gray-400 text-sm leading-relaxed">{t!.description}</p>
                   <p className="text-gold text-xs mt-3">
-                    {c.ui.ages(story!.age_range)} · {c.ui.minRead(story!.reading_time_minutes)}
+                    {c.ui.ages(story!.age_range)} · {c.ui.minRead(readAloudMinutes(t!.pages))}
                   </p>
                 </div>
               </Link>
@@ -172,7 +173,7 @@ export function TranslatedStory({ lang, slug }: { lang: Lang; slug: string }) {
               <div className="flex flex-wrap gap-2 mb-3 text-xs">
                 <span className="bg-gold/20 text-gold font-bold px-3 py-1 rounded-full">{c.ui.ages(story.age_range)}</span>
                 <span className="bg-navy-lighter text-gray-400 px-3 py-1 rounded-full border border-gray-700">
-                  {c.ui.minRead(story.reading_time_minutes)}
+                  {c.ui.minRead(readAloudMinutes(t.pages))}
                 </span>
               </div>
               <h1 className="text-2xl md:text-3xl font-bold mb-3">{t.title}</h1>

@@ -4,11 +4,13 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import StoryCard from "@/components/StoryCard";
+import TonightPicker, { PickerStory } from "@/components/TonightPicker";
 import { Story } from "@/types";
 import { THEME_HUBS, themeToSlug } from "@/lib/themes";
 
 interface Props {
   stories: Story[];
+  pickerStories: PickerStory[];
 }
 
 const TIERS = [
@@ -18,7 +20,7 @@ const TIERS = [
   { id: "young_explorers", label: "🦋 Young Explorers (9-12)" },
 ];
 
-export default function LibraryClient({ stories }: Props) {
+export default function LibraryClient({ stories, pickerStories }: Props) {
   const [activeTier, setActiveTier] = useState("all");
   const [search, setSearch] = useState("");
   const themes = useMemo(
@@ -52,6 +54,8 @@ export default function LibraryClient({ stories }: Props) {
               {stories.length} illustrated Islamic stories for children aged 3-12
             </p>
           </div>
+
+          <TonightPicker stories={pickerStories} />
 
           {/* Age group links — crawlable, also serve as filters */}
           <div className="flex flex-wrap gap-2 mb-4">
