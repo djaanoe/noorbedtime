@@ -1,0 +1,84 @@
+{
+  "title": "The First Word Was Read",
+  "slug": "the-first-word-was-read",
+  "age_tier": "rising_moons",
+  "age_range": "5-8",
+  "reading_time_minutes": 8,
+  "category": "prophet_story",
+  "source_reference": "Sahih al-Bukhari 3, Quran 96:1-5",
+  "source_detail": "Prophet Muhammad ﷺ and the first revelation in the cave of Hira",
+  "theme": "knowledge",
+  "description": "In a quiet cave on a mountain, the first words of the Quran came down. A gentle story about the very first revelation.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Do you know what the very first word of the Quran to come down was? It happened one night, in a small cave on a mountain.",
+      "illustration_prompt": "A small cave opening high on a rocky mountain under countless stars."
+    },
+    {
+      "page_number": 2,
+      "text": "Before this, Prophet Muhammad, peace be upon him, had good dreams that came true as clear as daylight.",
+      "illustration_prompt": "A soft dawn breaking over desert mountains, pale golden light."
+    },
+    {
+      "page_number": 3,
+      "text": "He loved to be alone, worshipping Allah in the cave of Hira.",
+      "illustration_prompt": "Inside a quiet small rock cave, looking out of the opening at the starry night sky and a tiny ancient town of low flat-roofed mud houses far below; no towers, no water, no people."
+    },
+    {
+      "page_number": 4,
+      "text": "He took food with him, stayed many days, then went home to his wife Khadijah for more.",
+      "illustration_prompt": "A cloth bundle of bread and dates and a water skin resting on a rock at the cave entrance."
+    },
+    {
+      "page_number": 5,
+      "text": "Then one day, while he was in the cave, the truth came to him. The angel said, \"Read!\"",
+      "illustration_prompt": "The small cave filled with a great gentle golden light."
+    },
+    {
+      "page_number": 6,
+      "text": "He answered, \"I do not know how to read.\" The angel held him tightly, and it happened three times.",
+      "illustration_prompt": "Brilliant soft light pouring over the rocky mountain at night."
+    },
+    {
+      "page_number": 7,
+      "text": "Then came the words: \"Read in the name of your Lord who created.\"",
+      "illustration_prompt": "A night sky over the mountain with waves of golden light spreading across the stars."
+    },
+    {
+      "page_number": 8,
+      "text": "\"He created man from a clinging clot. Read, and your Lord is the Most Generous.\"",
+      "illustration_prompt": "A wide view of the earth waking at sunrise, rivers, palms and birds."
+    },
+    {
+      "page_number": 9,
+      "text": "He went home with his heart beating fast. \"Cover me! Cover me!\" he said.",
+      "illustration_prompt": "A warm lamp-lit room in an old stone house with a folded soft blanket on a mat."
+    },
+    {
+      "page_number": 10,
+      "text": "Khadijah covered him until he felt calm, and he told her everything.",
+      "illustration_prompt": "A soft woollen blanket and a small glowing oil lamp beside a window in an old stone house."
+    },
+    {
+      "page_number": 11,
+      "text": "She said, \"Never! By Allah, Allah will never let you down.\"",
+      "illustration_prompt": "The old stone town at night with one window glowing warmly."
+    },
+    {
+      "page_number": 12,
+      "text": "\"You care for your family, you help the poor, you welcome guests, and you help people in hardship.\"",
+      "illustration_prompt": "A doorway with a bowl of dates, a jug of water and bread set out for guests."
+    },
+    {
+      "page_number": 13,
+      "text": "That was the beginning of the Quran, the book Muslims still read today.",
+      "illustration_prompt": "An open book glowing softly on a wooden stand, its pages with no letters, beside a window at dawn."
+    },
+    {
+      "page_number": 14,
+      "text": "Tonight, you can thank Allah for teaching us, and ask to learn something good tomorrow.",
+      "illustration_prompt": "A cosy bedroom at night with a small warm lamp and a crescent moon in the window; no people."
+    }
+  ]
+}
