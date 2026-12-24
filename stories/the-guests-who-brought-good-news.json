@@ -1,0 +1,74 @@
+{
+  "title": "The Guests Who Brought Good News",
+  "slug": "the-guests-who-brought-good-news",
+  "age_tier": "little_stars",
+  "age_range": "3-5",
+  "reading_time_minutes": 5,
+  "category": "prophet_story",
+  "source_reference": "Quran 11:69-73, 51:24-30, 37:112",
+  "source_detail": "Prophet Ibrahim and the good news of Prophet Ishaq",
+  "theme": "hospitality",
+  "description": "Visitors come to Prophet Ibrahim's home. He welcomes them with food, and they bring him wonderful news.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "What do you do when visitors come to your home?",
+      "illustration_prompt": "An open tent entrance with a clean rug, cushions and a jug of water ready; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 2,
+      "text": "One day, guests came to Prophet Ibrahim, peace be upon him. \"Peace,\" they said. \"Peace,\" he answered.",
+      "illustration_prompt": "Ibrahim standing alone at his tent entrance with one hand raised in greeting, looking toward the empty bright desert path. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 3,
+      "text": "He did not know them. But he went to his family and came back with a roasted calf.",
+      "illustration_prompt": "Ibrahim walking alone, carrying a large round tray piled with roasted meat and bread."
+    },
+    {
+      "page_number": 4,
+      "text": "He put the food close to them. \"Will you not eat?\" he asked.",
+      "illustration_prompt": "Close view of a big tray of roasted meat and bread on a rug with several empty cushions around it inside a tent; no people."
+    },
+    {
+      "page_number": 5,
+      "text": "But the guests did not reach for it, and Ibrahim began to feel afraid.",
+      "illustration_prompt": "Ibrahim alone in the tent, one hand on his chest, looking at a big round tray piled with roasted brown meat and flat bread on the rug, completely untouched."
+    },
+    {
+      "page_number": 6,
+      "text": "\"Do not be afraid,\" they said. They were angels, sent by Allah!",
+      "illustration_prompt": "The inside of a tent filled with gentle golden light coming through the open entrance, a big round tray piled with roasted brown meat and flat bread on the rug; no people."
+    },
+    {
+      "page_number": 7,
+      "text": "Ibrahim's wife was standing there, and she laughed.",
+      "illustration_prompt": "One woman in a long modest robe and full head cover, seen only from behind, standing beside a tent curtain in warm light."
+    },
+    {
+      "page_number": 8,
+      "text": "Then she heard the good news. She would have a son called Ishaq. And after Ishaq, there would be Yaqub.",
+      "illustration_prompt": "Asmall empty wooden cradle with a soft blanket and two bright stars shining above it through a tent opening; no people."
+    },
+    {
+      "page_number": 9,
+      "text": "\"How can I have a baby?\" she said. \"I am old, and my husband is old too. This is amazing!\"",
+      "illustration_prompt": "One old woman in a long modest robe and full head cover, seen only from behind, standing next to Ibrahim under the evening sky."
+    },
+    {
+      "page_number": 10,
+      "text": "\"Are you amazed at what Allah decides?\" they asked. \"May Allah's mercy and blessings be upon you.\"",
+      "illustration_prompt": "Awide low ancient nomad tent of dark woven goat hair cloth with wooden poles, glowing warmly from inside, on a hill under a sky full of stars; no people."
+    },
+    {
+      "page_number": 11,
+      "text": "And Ishaq, peace be upon him, was a prophet, one of the good people.",
+      "illustration_prompt": "Ibrahim holding a tiny baby fully wrapped in a white cloth against his shoulder; only the back of the wrapped bundle is visible; sunrise."
+    },
+    {
+      "page_number": 12,
+      "text": "Nothing is too hard for Allah. What good news would you like to share?",
+      "illustration_prompt": "Acosy bedroom at night with a small warm lamp and a crescent moon in the window; no people."
+    }
+  ]
+}

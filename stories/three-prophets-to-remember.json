@@ -1,0 +1,74 @@
+{
+  "title": "Three Prophets to Remember",
+  "slug": "three-prophets-to-remember",
+  "age_tier": "little_stars",
+  "age_range": "3-5",
+  "reading_time_minutes": 5,
+  "category": "prophet_story",
+  "source_reference": "Quran 19:56-57, 21:85-86, 38:48, 6:86",
+  "source_detail": "Prophet Idris, Prophet Dhul-Kifl and Prophet Al-Yasa, with Sahih al-Bukhari 3207",
+  "theme": "patience",
+  "description": "Idris, Dhul-Kifl and Al-Yasa are only mentioned briefly in the Quran. Meet three prophets Allah tells us to remember.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "The Quran tells long stories about some prophets. For others, it has only a few words.",
+      "illustration_prompt": "Aclosed ornate book resting on a wooden stand beside a window with stars; no people."
+    },
+    {
+      "page_number": 2,
+      "text": "But Allah tells us to remember them too. Shall we meet three of them?",
+      "illustration_prompt": "Three small oil lamps glowing in a row on a stone ledge at night; no people."
+    },
+    {
+      "page_number": 3,
+      "text": "This is Idris, peace be upon him.",
+      "illustration_prompt": "Idris is a grown man in a long flowing cream robe with a indigo sash and a cream head cloth draped over his shoulders. His face is one smooth solid patch of glowing golden light: completely blank, with no eyes, no eyebrows, no nose, no mouth, no beard. A soft golden aura surrounds him. He stands alone on a green hill at sunrise."
+    },
+    {
+      "page_number": 4,
+      "text": "He was a man of truth, and a prophet.",
+      "illustration_prompt": "Idris is a grown man in a long flowing cream robe with a indigo sash and a cream head cloth draped over his shoulders. His face is one smooth solid patch of glowing golden light: completely blank, with no eyes, no eyebrows, no nose, no mouth, no beard. A soft golden aura surrounds him. He is alone, sitting on a rock beside a calm river, one hand on his chest."
+    },
+    {
+      "page_number": 5,
+      "text": "Allah raised him to a high place.",
+      "illustration_prompt": "Avery high mountain peak above a sea of clouds with golden light on top; no people."
+    },
+    {
+      "page_number": 6,
+      "text": "On the night the Prophet ﷺ was taken up through the heavens, he met Idris in the fourth heaven. Idris welcomed him.",
+      "illustration_prompt": "Avast night sky with layers of glowing clouds and stars rising higher and higher; empty sky."
+    },
+    {
+      "page_number": 7,
+      "text": "This is Dhul-Kifl, peace be upon him.",
+      "illustration_prompt": "Dhul-Kifl is a grown man in a long flowing cream robe with a warm orange sash and a cream head cloth draped over his shoulders. His face is one smooth solid patch of glowing golden light: completely blank, with no eyes, no eyebrows, no nose, no mouth, no beard. A soft golden aura surrounds him. He stands alone among palm trees. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 8,
+      "text": "Allah tells us that he was patient. Idris was patient too.",
+      "illustration_prompt": "Dhul-Kifl is a grown man in a long flowing cream robe with a warm orange sash and a cream head cloth draped over his shoulders. His face is one smooth solid patch of glowing golden light: completely blank, with no eyes, no eyebrows, no nose, no mouth, no beard. A soft golden aura surrounds him. He is alone, watering a tiny young tree in a dry field with a clay jug."
+    },
+    {
+      "page_number": 9,
+      "text": "This is Al-Yasa, peace be upon him.",
+      "illustration_prompt": "Al-Yasa is a grown man in a long flowing cream robe with a dark green sash and a cream head cloth draped over his shoulders. His face is one smooth solid patch of glowing golden light: completely blank, with no eyes, no eyebrows, no nose, no mouth, no beard. A soft golden aura surrounds him. He stands alone on a stony path between hills in the evening."
+    },
+    {
+      "page_number": 10,
+      "text": "Allah tells us that he was one of the very best.",
+      "illustration_prompt": "Al-Yasa is a grown man in a long flowing cream robe with a dark green sash and a cream head cloth draped over his shoulders. His face is one smooth solid patch of glowing golden light: completely blank, with no eyes, no eyebrows, no nose, no mouth, no beard. A soft golden aura surrounds him. He is alone, kneeling with both hands open in prayer under a starry sky."
+    },
+    {
+      "page_number": 11,
+      "text": "We do not know much more about them. But Allah knows everything they did.",
+      "illustration_prompt": "Awide night sky with countless stars above quiet hills; no people."
+    },
+    {
+      "page_number": 12,
+      "text": "Allah knows the good things you do too, even the small ones. What good thing did you do today?",
+      "illustration_prompt": "Acosy bedroom at night with a small warm lamp and a crescent moon in the window; no people."
+    }
+  ]
+}

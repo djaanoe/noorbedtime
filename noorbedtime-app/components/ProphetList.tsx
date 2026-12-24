@@ -12,7 +12,10 @@ export default function ProphetList({ stories }: { stories: Story[] }) {
     ...p,
     id: p.name.replace(/[^A-Za-z-]/g, "").toLowerCase(),
     label: `Prophet ${p.name}${p.english ? ` (${p.english})` : ""}`,
-    stories: p.page ? getStoriesByProphet(p.page) : [],
+    // Prophets without their own page are matched by "Prophet <name>" in the story's source line.
+    stories: p.page
+      ? getStoriesByProphet(p.page)
+      : stories.filter((s) => s.source_detail?.includes(`Prophet ${p.name}`)),
   }));
   const grouped = new Set(groups.flatMap((g) => g.stories.map((s) => s.slug)));
   const others = stories.filter((s) => !grouped.has(s.slug));
