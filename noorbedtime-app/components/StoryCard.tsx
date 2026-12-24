@@ -22,10 +22,12 @@ const TIER_BORDER_HOVER: Record<string, string> = {
 
 interface Props {
   story: Story;
+  /** Smaller cover image, when the page has one. */
+  cover?: string;
 }
 
-export default function StoryCard({ story }: Props) {
-  const illustrationUrl = `/illustrations/${story.slug}/page-00.webp`;
+export default function StoryCard({ story, cover }: Props) {
+  const illustrationUrl = cover ?? `/illustrations/${story.slug}/page-00.webp`;
   const borderHover = TIER_BORDER_HOVER[story.age_tier] ?? "hover:border-gold/40";
 
   return (
@@ -45,7 +47,7 @@ export default function StoryCard({ story }: Props) {
         <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${TIER_BG[story.age_tier]}`}>
           Ages {story.age_range}
         </span>
-        <h3 className="font-bold text-xs mt-2 leading-tight" style={{ fontFamily: "Outfit, sans-serif" }}>
+        <h3 className="font-bold text-sm mt-2 leading-tight" style={{ fontFamily: "Outfit, sans-serif" }}>
           {story.title}
         </h3>
         <p className={`text-[10px] mt-1 capitalize ${TIER_COLORS[story.age_tier] ?? "text-gold/60"} opacity-70`}>

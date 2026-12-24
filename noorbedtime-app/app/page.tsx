@@ -1,9 +1,12 @@
 import { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import StoryCard from "@/components/StoryCard";
-import { getAllStories, CATEGORIES } from "@/lib/stories";
+import StoryShelf from "@/components/StoryShelf";
+import TrackedLink from "@/components/TrackedLink";
+import { getAllStories, getStoryBySlug, CATEGORIES } from "@/lib/stories";
+import { TONIGHT, getNewProphetStories } from "@/lib/home";
 import { getAllPosts } from "@/lib/blog";
 import { HOME_FAQ } from "@/lib/home-faq";
 
@@ -20,6 +23,7 @@ const HOME_JSON_LD = [
         "@type": "Organization",
         name: "NoorBedtime",
         url: "https://noorbedtime.com",
+        logo: "https://noorbedtime.com/icon.png",
         description: "Free illustrated Islamic bedtime stories for Muslim children aged 3-12",
       },
       {
@@ -48,6 +52,8 @@ const HOME_JSON_LD = [
 
 export default function HomePage() {
   const allStories = getAllStories();
+  const newProphetStories = getNewProphetStories();
+  const tonight = getStoryBySlug(TONIGHT.slug);
   const blogPosts = getAllPosts().slice(0, 3);
 
   const littleStars = allStories.filter((s) => s.age_tier === "little_stars").slice(0, 5);
@@ -63,22 +69,49 @@ export default function HomePage() {
       <Navbar />
       <main>
         {/* Hero */}
-        <header className="relative pt-20 pb-10 px-4 overflow-hidden geo-pattern">
-          <div className="absolute top-16 right-10 md:right-20 opacity-50 animate-float">
-            <svg width="40" height="40" viewBox="0 0 100 100" fill="none">
-              <circle cx="50" cy="50" r="40" fill="#D4A853" opacity=".9" />
-              <circle cx="65" cy="40" r="35" fill="#0F1B2D" />
-            </svg>
-          </div>
-          <div className="relative z-10 max-w-5xl mx-auto text-center">
-            <h1 className="text-3xl md:text-5xl font-extrabold leading-tight mb-3" style={{ fontFamily: "Outfit, sans-serif" }}>
-              Free Islamic Bedtime Stories<br />
-              <span className="text-gold">for Kids Your Family Will Love</span>
-            </h1>
-            <p className="text-base md:text-lg text-gray-300 max-w-xl mx-auto mb-5">
-              50+ illustrated stories from the Quran &amp; Prophetic traditions. Each story teaches a beautiful Islamic value. All free, always.
-            </p>
-            <div className="flex flex-wrap justify-center gap-4 text-xs text-gray-400 mb-2">
+        <header className="relative pt-20 md:pt-14 overflow-hidden geo-pattern">
+          <div className="relative max-w-6xl mx-auto px-4 flex flex-col md:min-h-[540px] md:justify-center md:py-10">
+            <div className="relative z-10 md:max-w-[560px]">
+              <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold leading-tight mb-3 [text-wrap:balance]">
+                Free Islamic Bedtime Stories<br />
+                <span className="text-gold block [text-wrap:balance]">for Kids Your Family Will Love</span>
+              </h1>
+              <p className="text-base md:text-lg text-gray-300 max-w-md">
+                50+ illustrated stories from the Quran &amp; Prophetic traditions. Each story teaches a beautiful Islamic value. All free, always.
+              </p>
+            </div>
+
+            <div className="hero-scene relative -mx-4 -mt-4 h-[290px] md:absolute md:m-0 md:h-auto md:inset-y-0 md:left-[42%] md:right-[calc(50%-50vw)]">
+              <Image src={TONIGHT.image} alt={TONIGHT.alt} fill priority className="object-cover object-[50%_48%]" />
+            </div>
+
+            {tonight && (
+              <div className="relative z-10 -mt-3 md:mt-7">
+                <p className="text-gold-light text-sm font-semibold">Tonight&apos;s story</p>
+                <Link href={`/story/${tonight.slug}`} className="inline-block text-2xl font-bold mt-0.5 mb-3 hover:text-gold transition-colors" style={{ fontFamily: "Outfit, sans-serif" }}>
+                  {tonight.title}
+                </Link>
+                <div className="flex flex-wrap gap-3">
+                  <TrackedLink
+                    event="home_read_tonight"
+                    href={`/read/${tonight.slug}`}
+                    className="flex-1 md:flex-none text-center bg-gold text-navy font-bold px-7 py-3 rounded-xl hover:bg-gold-light transition-colors"
+                    style={{ fontFamily: "Outfit, sans-serif" }}
+                  >
+                    Read it now
+                  </TrackedLink>
+                  <TrackedLink
+                    event="home_browse_all"
+                    href="/library"
+                    className="flex-1 md:flex-none text-center border-2 border-gold/60 bg-navy/70 text-gold-light font-bold px-6 py-2.5 rounded-xl hover:bg-gold/10 transition-colors"
+                    style={{ fontFamily: "Outfit, sans-serif" }}
+                  >
+                    All stories
+                  </TrackedLink>
+                </div>
+              </div>
+            )}
+            <div className="relative z-10 flex flex-wrap gap-x-4 gap-y-1 text-xs text-gray-400 mt-6">
               <span className="flex items-center gap-1"><span className="text-gold">★</span> 50+ Stories</span>
               <span className="flex items-center gap-1"><span className="text-teal">●</span> Ages 3-12</span>
               <span className="flex items-center gap-1"><span className="text-gold">✓</span> Quran &amp; Sahih Hadith</span>
@@ -88,62 +121,57 @@ export default function HomePage() {
         </header>
 
         {/* Story Library */}
-        <section className="py-8 md:py-12 px-4" id="library">
-          <div className="max-w-6xl mx-auto">
+        <section className="pt-10 pb-8 md:pb-12" id="library">
+          <div className="max-w-6xl mx-auto px-4">
 
-            {/* Little Stars */}
-            <div className="mb-8">
-              <h2 className="text-lg md:text-xl font-bold mb-4 flex items-center gap-2" style={{ fontFamily: "Outfit, sans-serif" }}>
-                <span className="text-amber-300">⭐</span> Little Stars{" "}
-                <span className="text-gray-500 text-sm font-normal">Ages 3-5</span>
-              </h2>
-              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
-                {littleStars.map((story) => (
-                  <StoryCard key={story.slug} story={story} />
-                ))}
-              </div>
-              <div className="mt-3 text-right">
-                <Link href="/ages/3-5" className="text-gold/70 text-xs hover:text-gold transition-colors">
-                  See all Little Stars stories →
-                </Link>
-              </div>
-            </div>
-
-            {/* Rising Moons */}
-            <div className="mb-8">
-              <h2 className="text-lg md:text-xl font-bold mb-4 flex items-center gap-2" style={{ fontFamily: "Outfit, sans-serif" }}>
-                <span className="text-teal">🌙</span> Rising Moons{" "}
-                <span className="text-gray-500 text-sm font-normal">Ages 6-8</span>
-              </h2>
-              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
-                {risingMoons.map((story) => (
-                  <StoryCard key={story.slug} story={story} />
-                ))}
-              </div>
-              <div className="mt-3 text-right">
-                <Link href="/ages/6-8" className="text-teal/70 text-xs hover:text-teal transition-colors">
-                  See all Rising Moons stories →
-                </Link>
-              </div>
-            </div>
-
-            {/* Young Explorers */}
-            <div className="mb-8">
-              <h2 className="text-lg md:text-xl font-bold mb-4 flex items-center gap-2" style={{ fontFamily: "Outfit, sans-serif" }}>
-                <span className="text-lavender">🦋</span> Young Explorers{" "}
-                <span className="text-gray-500 text-sm font-normal">Ages 9-12</span>
-              </h2>
-              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
-                {youngExplorers.map((story) => (
-                  <StoryCard key={story.slug} story={story} />
-                ))}
-              </div>
-              <div className="mt-3 text-right">
-                <Link href="/ages/9-12" className="text-lavender/70 text-xs hover:text-lavender transition-colors">
-                  See all Young Explorers stories →
-                </Link>
-              </div>
-            </div>
+            <StoryShelf
+              title={
+                <>
+                  <span className="text-gold">✨</span> New Prophet Stories
+                </>
+              }
+              stories={newProphetStories}
+              seeAllHref="/prophet-stories"
+              seeAllLabel="See all prophet stories →"
+              linkClass="text-gold/80 hover:text-gold"
+              scroll
+            />
+            <StoryShelf
+              title={
+                <>
+                  <span className="text-amber-300">⭐</span> Little Stars{" "}
+                  <span className="text-gray-400 text-base font-normal">Ages 3-5</span>
+                </>
+              }
+              stories={littleStars}
+              seeAllHref="/ages/3-5"
+              seeAllLabel="See all Little Stars stories →"
+              linkClass="text-gold/80 hover:text-gold"
+            />
+            <StoryShelf
+              title={
+                <>
+                  <span className="text-teal">🌙</span> Rising Moons{" "}
+                  <span className="text-gray-400 text-base font-normal">Ages 6-8</span>
+                </>
+              }
+              stories={risingMoons}
+              seeAllHref="/ages/6-8"
+              seeAllLabel="See all Rising Moons stories →"
+              linkClass="text-teal hover:text-gold"
+            />
+            <StoryShelf
+              title={
+                <>
+                  <span className="text-lavender">🦋</span> Young Explorers{" "}
+                  <span className="text-gray-400 text-base font-normal">Ages 9-12</span>
+                </>
+              }
+              stories={youngExplorers}
+              seeAllHref="/ages/9-12"
+              seeAllLabel="See all Young Explorers stories →"
+              linkClass="text-lavender/80 hover:text-lavender"
+            />
 
             {/* Browse by Category */}
             <div className="mt-10 mb-4">
