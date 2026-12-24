@@ -23,6 +23,7 @@ const HOME_JSON_LD = [
         "@type": "Organization",
         name: "NoorBedtime",
         url: "https://noorbedtime.com",
+        logo: "https://noorbedtime.com/icon.png",
         description: "Free illustrated Islamic bedtime stories for Muslim children aged 3-12",
       },
       {

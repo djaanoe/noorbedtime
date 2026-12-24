@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useState } from "react";
+import Logo from "@/components/Logo";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -8,8 +9,8 @@ export default function Navbar() {
   return (
     <nav className="fixed top-0 w-full z-50 bg-navy/90 backdrop-blur-md border-b border-gray-800/50">
       <div className="max-w-6xl mx-auto px-4 h-14 flex items-center justify-between">
-        <Link href="/" className="text-lg font-bold text-gold tracking-wide" style={{ fontFamily: "Outfit, sans-serif" }}>
-          NoorBedtime
+        <Link href="/" className="flex items-center py-2">
+          <Logo className="text-xl" />
         </Link>
         <div className="flex items-center gap-3">
           <div className="hidden sm:flex items-center gap-1 text-sm">

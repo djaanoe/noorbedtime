@@ -38,7 +38,7 @@ export default function AdSlot({ id, slotId, className = "", format = "rectangle
   }
 
   return (
-    <div id={id} className={className}>
+    <div id={id} className={`ad-slot ${className}`}>
       <ins
         className="adsbygoogle"
         style={{ display: "block" }}

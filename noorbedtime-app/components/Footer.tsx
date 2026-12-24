@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Logo from "@/components/Logo";
 
 export default function Footer() {
   return (
@@ -8,7 +9,7 @@ export default function Footer() {
 
           {/* Brand */}
           <div>
-            <div className="text-xl font-bold text-gold mb-1" style={{ fontFamily: "Outfit, sans-serif" }}>NoorBedtime</div>
+            <Logo className="text-2xl mb-2" />
             <p className="text-gray-500 text-xs">Stories of Light, Before Goodnight</p>
           </div>
 

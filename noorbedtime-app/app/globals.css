@@ -37,6 +37,12 @@
   .geo-pattern {
     background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 0L40 20L20 40L0 20Z' fill='none' stroke='%23D4A853' stroke-width='.3' opacity='.06'/%3E%3C/svg%3E");
   }
+  /* Google marks a slot "unfilled" when it has no ad to show; without this it keeps its blank height.
+     Do not hide slots before that mark appears, or AdSense may skip the request. */
+  ins.adsbygoogle[data-ad-status="unfilled"],
+  .ad-slot:has(> ins.adsbygoogle[data-ad-status="unfilled"]) {
+    display: none !important;
+  }
   /* Row of covers: swipes sideways, and bleeds to the screen edge on phones */
   .shelf {
     @apply flex gap-3 overflow-x-auto snap-x snap-mandatory -mx-4 px-4 pt-2 pb-3 sm:gap-4;
