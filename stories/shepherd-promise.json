@@ -3,92 +3,72 @@
   "slug": "shepherd-promise",
   "age_tier": "little_stars",
   "age_range": "3-5",
-  "reading_time_minutes": 10,
+  "reading_time_minutes": 5,
   "category": "prophet_story",
-  "source_reference": "Quran 26:32-34",
-  "source_detail": "Prophet Musa's early life tending sheep",
+  "source_reference": "Quran 28:22-28, Sahih al-Bukhari 2684",
+  "source_detail": "Story of Prophet Musa in Madyan",
   "theme": "responsibility",
-  "description": "A young shepherd makes a promise to protect his flock. Through kindness and care, he learns what it means to be trustworthy.",
+  "description": "Musa helps two women at a well, makes a promise, and keeps it. A short story about helping and keeping your word.",
   "pages": [
     {
       "page_number": 1,
-      "text": "Once upon a time, young Musa was a shepherd. He walked with his sheep every day.",
-      "illustration_prompt": "A lush green meadow with a young boy surrounded by fluffy sheep, under a bright blue sky."
+      "text": "Have you ever made a promise? Prophet Musa, peace be upon him, made a big one.",
+      "illustration_prompt": "Musa standing on a green hill at sunrise with a few sheep around him."
     },
     {
       "page_number": 2,
-      "text": "He promised to care for them, to keep them safe and happy.",
-      "illustration_prompt": "Musa kneeling down, gently petting a lamb, with warm sunlight casting golden hues around."
+      "text": "Musa had come to a place called Madyan.",
+      "illustration_prompt": "Musa seen from the side walking along a dusty path toward a distant green valley."
     },
     {
       "page_number": 3,
-      "text": "The sheep loved him. They felt safe with Musa by their side.",
-      "illustration_prompt": "Sheep huddled closely around Musa, showing affection in a sprawling green field."
+      "text": "At the well, a crowd of people were giving water to their animals.",
+      "illustration_prompt": "Acrowd of shepherds seen only from behind around a stone well with many sheep and goats."
     },
     {
       "page_number": 4,
-      "text": "Musa knew every sheep by name. He watched over them with love.",
-      "illustration_prompt": "Musa pointing out a sheep by name, surrounded by a vibrant landscape of flowers and hills."
+      "text": "Two women stood to one side, holding back their flock. \"What is the matter?\" asked Musa.",
+      "illustration_prompt": "Two women in long modest robes and full head covers, seen only from behind, standing with a small flock of sheep; Musa stands at a respectful distance facing them."
     },
     {
       "page_number": 5,
-      "text": "One day, a little lamb wandered away. Musa looked for him everywhere.",
-      "illustration_prompt": "Musa searching with concern in a colorful meadow, while other sheep graze calmly."
+      "text": "\"We cannot give them water until the shepherds leave,\" they said. \"And our father is very old.\"",
+      "illustration_prompt": "Asmall thirsty flock of sheep waiting under a tree, the busy stone well far away; no people."
     },
     {
       "page_number": 6,
-      "text": "He found the lamb stuck in a bush. Musa gently freed him.",
-      "illustration_prompt": "Musa carefully untangling a lamb from a bush, rays of sunlight peeking through."
+      "text": "So Musa gave water to their flock for them.",
+      "illustration_prompt": "Musa pouring water from a leather bucket into a stone trough while sheep drink."
     },
     {
       "page_number": 7,
-      "text": "The lamb bleated happily, grateful to be safe again.",
-      "illustration_prompt": "The lamb jumping joyfully beside Musa, with a clear blue sky and golden light."
+      "text": "Then he sat in the shade and asked Allah for something good.",
+      "illustration_prompt": "Musa sitting in the shade under a big tree making dua: both hands held apart in front of his chest with open palms facing up to the sky, like holding water."
     },
     {
       "page_number": 8,
-      "text": "Musa smiled and promised to always watch over them.",
-      "illustration_prompt": "Musa sitting in a field, sheep around him, with a serene sunset creating a warm glow."
+      "text": "Soon one of the women came back. \"My father invites you,\" she said.",
+      "illustration_prompt": "One woman in a long modest robe and full head cover, seen only from behind, standing at a distance; Musa standing in the shade of a tree facing her."
     },
     {
       "page_number": 9,
-      "text": "Every day, Musa led his sheep with care. He was their friend and protector.",
-      "illustration_prompt": "Musa leading a flock of sheep across a bridge over a gentle stream, bathed in soft twilight colors."
+      "text": "\"Father, hire him,\" she said. \"He is strong, and we can trust him.\"",
+      "illustration_prompt": "Asimple old stone house with a small sheep pen among green hills; no people."
     },
     {
       "page_number": 10,
-      "text": "He learned that being responsible meant being kind and gentle.",
-      "illustration_prompt": "Musa and sheep resting under a tree with falling leaves, painted in soft pinks and oranges."
+      "text": "The father asked Musa to work for eight years. Ten would be an extra kindness. Musa agreed.",
+      "illustration_prompt": "Musa and an old man in a brown robe seen only from behind standing together, looking over a flock of sheep in a wide valley."
     },
     {
       "page_number": 11,
-      "text": "Musa loved his sheep. They were a part of his family.",
-      "illustration_prompt": "Musa surrounded by sheep lying down, the evening sky filled with stars twinkling above."
+      "text": "And Musa stayed for the longer time. He kept his word, and more.",
+      "illustration_prompt": "Musa leading a large flock of sheep over hills at golden sunset."
     },
     {
       "page_number": 12,
-      "text": "The sheep loved Musa too. They trusted him completely.",
-      "illustration_prompt": "The sheep nuzzling against Musa, while a gentle breeze sways the grass under a moonlit sky."
-    },
-    {
-      "page_number": 13,
-      "text": "A shepherd must always keep his promise, Musa learned with joy.",
-      "illustration_prompt": "Musa standing tall, looking over his flock, with a horizon painted in soft blues and oranges."
-    },
-    {
-      "page_number": 14,
-      "text": "He thanked Allah for his sheep and for teaching him responsibility.",
-      "illustration_prompt": "Musa in prayer, with sheep peacefully grazing, surrounded by lush greenery."
-    },
-    {
-      "page_number": 15,
-      "text": "Musa felt a warm happiness in his heart, knowing he was doing good.",
-      "illustration_prompt": "Musa with a content smile, watching the sunset with sheep around, embraced by golden light."
-    },
-    {
-      "page_number": 16,
-      "text": "As the stars twinkled, Musa whispered, 'Goodnight, dear sheep.'",
-      "illustration_prompt": "A night scene with Musa and sheep dozing under a sparkling starry sky, soft moonlight illuminating the scene."
+      "text": "What promise can you keep tomorrow?",
+      "illustration_prompt": "Acosy bedroom at night with a small warm lamp and a crescent moon in the window; no people."
     }
   ]
 }

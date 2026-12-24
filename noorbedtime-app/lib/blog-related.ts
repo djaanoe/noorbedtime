@@ -36,10 +36,10 @@ const BLOG_STORIES: Record<string, string[]> = {
     "rainbow-after-rain",
   ],
   "islamic-stories-for-ramadan": [
+    "from-suhoor-to-iftar",
+    "the-woollen-toys",
+    "night-better-than-a-thousand-months",
     "boy-shared-last-date",
-    "dawn-prayer-promise",
-    "grateful-hearts",
-    "tent-of-welcome",
   ],
   "prophet-muhammad-stories-for-children": [
     "cave-of-courage",
