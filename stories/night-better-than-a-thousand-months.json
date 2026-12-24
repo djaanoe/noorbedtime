@@ -1,0 +1,74 @@
+{
+  "title": "The Night Better Than a Thousand Months",
+  "slug": "night-better-than-a-thousand-months",
+  "age_tier": "rising_moons",
+  "age_range": "6-8",
+  "reading_time_minutes": 5,
+  "category": "quran_inspired",
+  "source_reference": "Quran 97:1-5, 2:185-186",
+  "source_detail": "Laylat al-Qadr, the Night of Decree in Ramadan",
+  "theme": "wonder",
+  "description": "One night in Ramadan is better than a thousand months. A gentle story about Laylat al-Qadr, from Surah Al-Qadr.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Do you know which night is better than a thousand months?",
+      "illustration_prompt": "Awide deep blue night sky full of stars above a sleeping little town; no people."
+    },
+    {
+      "page_number": 2,
+      "text": "It is hidden in Ramadan, the month when the Quran was sent down.",
+      "illustration_prompt": "Avery thin new crescent moon above desert hills and palm trees at dusk; no people."
+    },
+    {
+      "page_number": 3,
+      "text": "The Quran came as guidance, to show people the way.",
+      "illustration_prompt": "Awinding path across dark hills lit by a warm golden glow leading to the horizon; no people."
+    },
+    {
+      "page_number": 4,
+      "text": "Allah calls this night Laylat al-Qadr, the Night of Decree.",
+      "illustration_prompt": "Soft golden light spreading across a starry sky over a rocky mountain; no people."
+    },
+    {
+      "page_number": 5,
+      "text": "He asks, \"What can make you know what the Night of Decree is?\"",
+      "illustration_prompt": "Aquiet window with a wooden frame open to a sky of bright stars, seen from inside a dark room; no people."
+    },
+    {
+      "page_number": 6,
+      "text": "Then He tells us. It is better than a thousand months.",
+      "illustration_prompt": "Many moons in different phases arcing across a deep blue sky, from thin crescent to full, over calm hills; no people."
+    },
+    {
+      "page_number": 7,
+      "text": "A thousand months is more than eighty-three years. That is longer than many people live!",
+      "illustration_prompt": "One huge old olive tree with a thick twisted trunk on a hill, golden autumn leaves on one side and spring leaves on the other; no people."
+    },
+    {
+      "page_number": 8,
+      "text": "On that night the angels come down, by their Lord's permission.",
+      "illustration_prompt": "An empty quiet valley of dark hills seen from high above at night, wide soft golden light and tiny golden sparks falling gently all across the starry sky; a pure landscape of hills and sky, completely deserted."
+    },
+    {
+      "page_number": 9,
+      "text": "We cannot see them. But the night is full of peace.",
+      "illustration_prompt": "Acalm lake reflecting stars and small sleeping houses on the shore; no people."
+    },
+    {
+      "page_number": 10,
+      "text": "Peace, peace, until the dawn comes.",
+      "illustration_prompt": "The first pink and gold light of dawn over sleeping rooftops, last stars fading; no people."
+    },
+    {
+      "page_number": 11,
+      "text": "And Allah tells us that He is near. When someone calls Him, He answers.",
+      "illustration_prompt": "An empty prayer rug on the floor beside a window, moonlight falling softly on it; no people."
+    },
+    {
+      "page_number": 12,
+      "text": "What would you like to ask Allah tonight?",
+      "illustration_prompt": "Acosy bedroom at night with a small warm lamp and a crescent moon in the window; no people."
+    }
+  ]
+}

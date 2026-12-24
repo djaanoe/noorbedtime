@@ -1,0 +1,74 @@
+{
+  "title": "From Suhoor to Iftar",
+  "slug": "from-suhoor-to-iftar",
+  "age_tier": "little_stars",
+  "age_range": "3-5",
+  "reading_time_minutes": 5,
+  "category": "daily_life",
+  "source_reference": "Quran 2:183-187, Sahih al-Bukhari 1923",
+  "source_detail": "One day of fasting, with Jami at-Tirmidhi 696 and 807",
+  "theme": "gratitude",
+  "description": "Wake up before dawn, wait all day, and share the dates at sunset. A first story about one day of fasting for ages 3 to 5.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Shh! It is still dark. Who is awake?",
+      "illustration_prompt": "One house with a single warm yellow window glowing in a dark quiet street before dawn; no people."
+    },
+    {
+      "page_number": 2,
+      "text": "It is suhoor, the meal before the fast. The Prophet ﷺ said there is blessing in it.",
+      "illustration_prompt": "The family sitting sleepy and happy around a low table with bread, eggs and fruit, dark blue window behind."
+    },
+    {
+      "page_number": 3,
+      "text": "We eat and drink until the light of dawn appears.",
+      "illustration_prompt": "The boy and the girl drinking water by the window, a first thin line of light on the horizon outside."
+    },
+    {
+      "page_number": 4,
+      "text": "Now the fast begins.",
+      "illustration_prompt": "Aclean empty table with cups turned over, soft blue dawn light in the kitchen; no people."
+    },
+    {
+      "page_number": 5,
+      "text": "People fasted long ago too, before us.",
+      "illustration_prompt": "An old caravan path with camels far away crossing golden dunes under a morning sky."
+    },
+    {
+      "page_number": 6,
+      "text": "Fasting helps us remember Allah and do what is right.",
+      "illustration_prompt": "The girl watering a small plant in a sunny garden while the boy helps the father carry a basket. It is bright daytime: light blue sky, strong sunshine, sunlit ground, short shadows."
+    },
+    {
+      "page_number": 7,
+      "text": "If someone is ill or travelling, they can fast on other days. Allah wants ease for us.",
+      "illustration_prompt": "The mother bringing a glass of water to the boy, who is resting in bed under a blanket, bright sunlight through the window. It is bright daytime: light blue sky, strong sunshine, sunlit ground, short shadows."
+    },
+    {
+      "page_number": 8,
+      "text": "The sun goes down, down, down. The fast lasts until the night.",
+      "illustration_prompt": "Abig orange sun sinking behind rooftops and palm trees; no people."
+    },
+    {
+      "page_number": 9,
+      "text": "Here come the dates! The Prophet ﷺ broke his fast with fresh dates.",
+      "illustration_prompt": "Close view of a pretty bowl of fresh golden and brown dates on a cloth; no people."
+    },
+    {
+      "page_number": 10,
+      "text": "If there were none, he had dried dates. And if there were none, a few sips of water.",
+      "illustration_prompt": "Asmall plate of dark dried dates next to a simple clay cup of water; no people."
+    },
+    {
+      "page_number": 11,
+      "text": "We share our food too. Whoever feeds a fasting person gets a reward like theirs.",
+      "illustration_prompt": "The boy and the girl at an open front door at dusk, holding out a covered plate of food to a neighbour seen only from behind."
+    },
+    {
+      "page_number": 12,
+      "text": "Alhamdulillah. Who would you like to share a date with?",
+      "illustration_prompt": "The family sitting close together on a rug after eating, smiling, crescent moon in the window."
+    }
+  ]
+}

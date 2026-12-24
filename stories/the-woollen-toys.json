@@ -1,0 +1,74 @@
+{
+  "title": "The Woollen Toys",
+  "slug": "the-woollen-toys",
+  "age_tier": "rising_moons",
+  "age_range": "6-8",
+  "reading_time_minutes": 5,
+  "category": "islamic_history",
+  "source_reference": "Sahih al-Bukhari 1960",
+  "source_detail": "Children in Madinah learning to fast on the day of Ashura",
+  "theme": "patience",
+  "description": "Long ago in Madinah, families made toys from wool to help their children wait until it was time to break the fast.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Is it hard to wait when your tummy is rumbling? Long ago, children in Madinah felt that too.",
+      "illustration_prompt": "An empty clay bowl on a woven mat in a humble mud-brick room in morning light; no people."
+    },
+    {
+      "page_number": 2,
+      "text": "It was the morning of Ashura, a special day of fasting.",
+      "illustration_prompt": "Sunrise over an ancient oasis village of plain mud-brick houses with flat roofs and date palms; no people."
+    },
+    {
+      "page_number": 3,
+      "text": "The Prophet ﷺ sent a message to the villages of the Ansar.",
+      "illustration_prompt": "One messenger seen only from far behind riding a camel on a path toward a palm oasis village."
+    },
+    {
+      "page_number": 4,
+      "text": "Whoever was fasting should carry on.",
+      "illustration_prompt": "Aclay water jar and a cup standing untouched in a shady doorway; no people."
+    },
+    {
+      "page_number": 5,
+      "text": "And whoever had already eaten should not eat for the rest of the day.",
+      "illustration_prompt": "Aloaf of flat bread and dates covered with a cloth on a low shelf in a mud-brick room; no people."
+    },
+    {
+      "page_number": 6,
+      "text": "A woman named Ar-Rubayyi remembered what the families did after that.",
+      "illustration_prompt": "Awoman in a long modest robe and full head cover, seen only from behind, sitting at the door of a mud-brick house looking at the palm trees."
+    },
+    {
+      "page_number": 7,
+      "text": "They fasted on that day, and their children fasted with them.",
+      "illustration_prompt": "Two small children in long tunics with covered heads and one grown woman in a robe and full head cover, all seen only from behind, sitting together in the shade of a date palm beside a mud-brick house. It is bright daytime: light blue sky, strong sunshine, sunlit ground, short shadows."
+    },
+    {
+      "page_number": 8,
+      "text": "The grown-ups took some wool and made toys from it.",
+      "illustration_prompt": "Close view of exactly two hands, one left and one right, of a single person with long robe sleeves, holding a small cream woollen toy sheep on their lap, a basket of raw wool beside; sunny room. It is bright daytime: light blue sky, strong sunshine, sunlit ground, short shadows."
+    },
+    {
+      "page_number": 9,
+      "text": "When a child cried for food, they gave the child a woollen toy.",
+      "illustration_prompt": "Asmall child in a simple tunic and cap, seen only from behind, holding up a little cream woollen toy camel with one hump toward the sun, in the courtyard of a mud-brick house. It is bright daytime: light blue sky, strong sunshine, sunlit ground, short shadows."
+    },
+    {
+      "page_number": 10,
+      "text": "The children played, and the hours went by.",
+      "illustration_prompt": "Three very simple handmade toys of plain undyed cream and brown wool, a one-humped camel, a sheep and a bird, standing on sand in the long warm afternoon shadows of palm trees; no people."
+    },
+    {
+      "page_number": 11,
+      "text": "Then it was time to break the fast.",
+      "illustration_prompt": "Aclay plate of dates and a cup of water on a mat at sunset, orange sky over plain flat-roofed houses; no people."
+    },
+    {
+      "page_number": 12,
+      "text": "Learning to fast takes time, and the people who love you will help. What helps you wait?",
+      "illustration_prompt": "Alittle woollen toy sheep resting on a pillow beside a small lamp in a cosy bedroom at night; no people."
+    }
+  ]
+}
