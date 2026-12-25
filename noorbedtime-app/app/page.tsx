@@ -9,11 +9,12 @@ import { getAllStories, getStoryBySlug, CATEGORIES } from "@/lib/stories";
 import { TONIGHT, getNewProphetStories } from "@/lib/home";
 import { getAllPosts } from "@/lib/blog";
 import { HOME_FAQ } from "@/lib/home-faq";
+import { STORY_COUNT } from "@/lib/story-count";
 
 export const metadata: Metadata = {
   title: { absolute: "Free Islamic Bedtime Stories for Kids | Quran & Prophet Tales — NoorBedtime" },
   description:
-    "Free illustrated Islamic bedtime stories for kids aged 3-12, from the Quran and authentic hadith. Read 50+ Muslim bedtime stories online, no sign-up needed.",
+    `Free illustrated Islamic bedtime stories for kids aged 3-12, from the Quran and authentic hadith. Read ${STORY_COUNT} Muslim bedtime stories online, no sign-up needed.`,
   alternates: { canonical: "https://noorbedtime.com" }
 };
 
@@ -77,7 +78,7 @@ export default function HomePage() {
                 <span className="text-gold block [text-wrap:balance]">for Kids Your Family Will Love</span>
               </h1>
               <p className="text-base md:text-lg text-gray-300 max-w-md">
-                50+ illustrated stories from the Quran &amp; Prophetic traditions. Each story teaches a beautiful Islamic value. All free, always.
+                {STORY_COUNT} illustrated stories from the Quran &amp; Prophetic traditions. Each story teaches a beautiful Islamic value. All free, always.
               </p>
             </div>
 
@@ -112,7 +113,7 @@ export default function HomePage() {
               </div>
             )}
             <div className="relative z-10 flex flex-wrap gap-x-4 gap-y-1 text-xs text-gray-400 mt-6">
-              <span className="flex items-center gap-1"><span className="text-gold">★</span> 50+ Stories</span>
+              <span className="flex items-center gap-1"><span className="text-gold">★</span> {STORY_COUNT} Stories</span>
               <span className="flex items-center gap-1"><span className="text-teal">●</span> Ages 3-12</span>
               <span className="flex items-center gap-1"><span className="text-gold">✓</span> Quran &amp; Sahih Hadith</span>
               <span className="flex items-center gap-1"><span className="text-teal">♥</span> 100% Free</span>
@@ -224,7 +225,7 @@ export default function HomePage() {
 
             <div className="text-center mt-4">
               <Link href="/library" className="inline-block border-2 border-gold/50 text-gold font-semibold px-8 py-3 rounded-xl hover:bg-gold/10 transition-colors" style={{ fontFamily: "Outfit, sans-serif" }}>
-                Browse All 50+ Stories →
+                Browse All {STORY_COUNT} Stories →
               </Link>
             </div>
 
@@ -278,7 +279,7 @@ export default function HomePage() {
                 ❤️ Support NoorBedtime
               </Link>
             </div>
-            <p className="text-teal text-xs">All 50+ stories are always free. No account needed.</p>
+            <p className="text-teal text-xs">All {STORY_COUNT} stories are always free. No account needed.</p>
           </div>
         </section>
 
@@ -292,7 +293,7 @@ export default function HomePage() {
               <div>
                 <div className="text-3xl mb-3">📖</div>
                 <h3 className="text-base font-bold mb-2" style={{ fontFamily: "Outfit, sans-serif" }}>1. Pick a Story</h3>
-                <p className="text-gray-400 text-sm">Browse by age, theme, or prophet. All 50+ stories are free — no signup needed.</p>
+                <p className="text-gray-400 text-sm">Browse by age, theme, or prophet. All {STORY_COUNT} stories are free — no signup needed.</p>
               </div>
               <div>
                 <div className="text-3xl mb-3">🌙</div>

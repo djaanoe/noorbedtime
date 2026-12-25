@@ -1,3 +1,5 @@
+import { STORY_COUNT } from "@/lib/story-count";
+
 export interface HomeFaq {
   q: string;
   a: string;
@@ -11,11 +13,11 @@ export const HOME_FAQ: HomeFaq[] = [
   },
   {
     q: "Where can I find free Islamic bed time stories for kids?",
-    a: "Right here. NoorBedtime has 50+ free, illustrated Islamic bed time stories for kids aged 3–12, from the Quran, authentic hadith and Muslim history. Pick a story by age or by theme, read it on any device, and no sign-up is needed.",
+    a: `Right here. NoorBedtime has ${STORY_COUNT} free, illustrated Islamic bed time stories for kids aged 3–12, from the Quran, authentic hadith and Muslim history. Pick a story by age or by theme, read it on any device, and no sign-up is needed.`,
   },
   {
     q: "How much does NoorBedtime cost?",
-    a: "NoorBedtime is completely free. All 50+ stories are available to every family — no account needed, no payment required.",
+    a: `NoorBedtime is completely free. All ${STORY_COUNT} stories are available to every family — no account needed, no payment required.`,
   },
   {
     q: "Are the stories appropriate for young children?",

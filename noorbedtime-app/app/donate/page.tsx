@@ -3,6 +3,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { DONATE_CONFIG } from "@/lib/donate";
+import { STORY_COUNT } from "@/lib/story-count";
 
 export const metadata: Metadata = {
   title: "Support NoorBedtime — Keep Islamic Stories Free Forever",
@@ -56,7 +57,7 @@ export default function DonatePage() {
                 In the meantime, you can support us by sharing NoorBedtime with other Muslim parents.
               </p>
               <a
-                href="https://twitter.com/intent/tweet?text=NoorBedtime+has+50%2B+free+Islamic+bedtime+stories+for+Muslim+children%21+noorbedtime.com"
+                href={`https://twitter.com/intent/tweet?text=NoorBedtime+has+${encodeURIComponent(STORY_COUNT)}+free+Islamic+bedtime+stories+for+Muslim+children%21+noorbedtime.com`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block bg-navy border border-gold/30 text-gold font-bold py-3 rounded-xl hover:bg-gold/10 transition-colors text-sm"

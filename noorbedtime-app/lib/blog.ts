@@ -1,3 +1,5 @@
+import { STORY_COUNT } from "@/lib/story-count";
+
 export interface BlogSection {
   type: "h2" | "h3" | "p" | "ul" | "ol" | "faq" | "cta-box";
   text?: string;
@@ -129,7 +131,7 @@ const POSTS: BlogPost[] = [
       },
       {
         type: "cta-box",
-        text: "NoorBedtime has 50+ illustrated Islamic bedtime stories organised by theme, age, and Islamic value — with 3 completely free stories to start tonight.",
+        text: `NoorBedtime has ${STORY_COUNT} illustrated Islamic bedtime stories organised by theme, age, and Islamic value — with 3 completely free stories to start tonight.`,
         href: "/library",
         label: "Browse All Stories Free",
       },
@@ -696,7 +698,7 @@ const POSTS: BlogPost[] = [
       },
       {
         type: "cta-box",
-        text: "NoorBedtime has 50+ illustrated Islamic bedtime stories for Muslim children aged 3–12, organised by age and Islamic value. 3 stories are completely free.",
+        text: `NoorBedtime has ${STORY_COUNT} illustrated Islamic bedtime stories for Muslim children aged 3–12, organised by age and Islamic value. 3 stories are completely free.`,
         href: "/library",
         label: "Find Tonight's Story",
       },
