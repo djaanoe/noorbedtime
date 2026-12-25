@@ -20,6 +20,17 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Adding a story
+
+A story is a package of three parts. Ship them together:
+
+1. **Text:** `../stories/<slug>.json`
+2. **Pictures:** `public/illustrations/<slug>/page-00.webp` (cover) onwards, then `python ../scripts/make-cover-thumbs.py`
+3. **Audio in both voices:** `python scripts/make-story-audio.py --missing`. Setup is explained at the top of that file. Add new Arabic names to `SOUNDS` there first, or the voice will misread them.
+
+Prophet stories also get an entry in `lib/parent-guide.ts`. Record a story again whenever its text changes.
+The build prints a warning for every story without up-to-date audio, and the reader hides the Listen button for it.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

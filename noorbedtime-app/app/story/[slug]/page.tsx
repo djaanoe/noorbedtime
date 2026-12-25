@@ -9,6 +9,7 @@ import { getAllStories, getStoryBySlug, getStoriesByTheme, AGE_TIER_LABELS, AGE_
 import { getPostsForStory, getProphetsForStory } from "@/lib/blog-related";
 import { getGuide } from "@/lib/parent-guide";
 import { readAloudMinutes } from "@/lib/reading-time";
+import { getStoryAudio } from "@/lib/story-audio";
 import ParentGuide from "@/components/ParentGuide";
 import { LANGS, getLangsForStory, storyAlternates } from "@/lib/translations";
 
@@ -193,7 +194,7 @@ export default async function StoryPage({ params }: Props) {
                   className="flex-1 bg-gold text-navy font-bold text-center py-3 rounded-xl hover:bg-gold-light transition-colors"
                   style={{ fontFamily: "Outfit, sans-serif" }}
                 >
-                  Read Story →
+                  {getStoryAudio(story) ? "Read or listen →" : "Read Story →"}
                 </Link>
               </div>
 
