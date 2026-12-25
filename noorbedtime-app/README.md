@@ -25,7 +25,7 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 A story is a package of three parts. Ship them together:
 
 1. **Text:** `../stories/<slug>.json`
-2. **Pictures:** `public/illustrations/<slug>/page-00.webp` (cover) onwards, then `python scripts/make-cover-thumbs.py`
+2. **Pictures:** `public/illustrations/<slug>/page-00.webp` (cover) onwards, then `python ../scripts/make-cover-thumbs.py`
 3. **Audio in both voices:** `python scripts/make-story-audio.py --missing`. Setup is explained at the top of that file. Add new Arabic names to `SOUNDS` there first, or the voice will misread them.
 
 Prophet stories also get an entry in `lib/parent-guide.ts`. Record a story again whenever its text changes.
