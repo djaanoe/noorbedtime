@@ -143,7 +143,7 @@ export default function ReadClient({
           <button
             type="button"
             onClick={listen.toggle}
-            className="flex min-h-[44px] min-w-[112px] items-center justify-center gap-2 rounded-xl border border-gold px-5 text-sm font-semibold text-gold hover:bg-gold/10 transition-colors"
+            className="flex min-h-[44px] min-w-[112px] items-center justify-center gap-2 rounded-xl border border-gray-500 px-5 text-sm font-semibold text-white hover:border-gold hover:text-gold transition-colors"
           >
             <svg aria-hidden="true" viewBox="0 0 16 16" className="h-4 w-4 fill-current">
               <path d={listen.playing ? "M3 2h4v12H3zM9 2h4v12H9z" : "M3 1.5v13l11-6.5z"} />

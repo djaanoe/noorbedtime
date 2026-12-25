@@ -119,7 +119,7 @@ export default function ProphetPage({ params }: Props) {
                 <Link
                   key={theme}
                   href={`/themes/${themeToSlug(theme)}`}
-                  className="text-xs px-3 py-1 rounded-full bg-gold/10 text-gold/80 border border-gold/20 hover:bg-gold/20 transition-colors"
+                  className="text-xs px-3 py-1 rounded-full border border-gray-600 text-gray-300 hover:border-gold hover:text-gold transition-colors"
                 >
                   {themeToLabel(theme)}
                 </Link>

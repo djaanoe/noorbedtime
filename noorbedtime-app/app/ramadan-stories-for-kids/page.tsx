@@ -100,7 +100,7 @@ export default function RamadanPage() {
               <a
                 key={part.id}
                 href={`#${part.id}`}
-                className="text-sm px-4 py-2 rounded-full border border-gold/40 text-gold hover:bg-gold/10 transition-colors"
+                className="text-sm px-4 py-2 rounded-full border border-gray-600 text-gray-300 hover:border-gold hover:text-gold transition-colors"
               >
                 {part.title}
               </a>

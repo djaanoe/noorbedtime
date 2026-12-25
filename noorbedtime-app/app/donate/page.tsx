@@ -60,7 +60,7 @@ export default function DonatePage() {
                 href={`https://twitter.com/intent/tweet?text=NoorBedtime+has+${encodeURIComponent(STORY_COUNT)}+free+Islamic+bedtime+stories+for+Muslim+children%21+noorbedtime.com`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block bg-navy border border-gold/30 text-gold font-bold py-3 rounded-xl hover:bg-gold/10 transition-colors text-sm"
+                className="block bg-navy border border-gray-500 text-white font-bold py-3 rounded-xl hover:border-gold hover:text-gold transition-colors text-sm"
                 style={{ fontFamily: "Outfit, sans-serif" }}
               >
                 Share on X (Twitter) →
@@ -94,7 +94,7 @@ export default function DonatePage() {
             </p>
             <Link
               href="/library"
-              className="inline-block border border-gold/40 text-gold text-sm font-semibold px-6 py-2.5 rounded-xl hover:bg-gold/10 transition-colors"
+              className="inline-block border border-gray-500 text-white text-sm font-semibold px-6 py-2.5 rounded-xl hover:border-gold hover:text-gold transition-colors"
               style={{ fontFamily: "Outfit, sans-serif" }}
             >
               Browse All Stories →

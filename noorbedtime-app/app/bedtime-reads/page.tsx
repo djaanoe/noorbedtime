@@ -66,7 +66,7 @@ export default function BedtimeReadsPage() {
                 <Link
                   key={range}
                   href={`/bedtime-reads/ages/${range}`}
-                  className="text-xs px-3 py-1.5 rounded-full border border-gold/40 text-gold/80 hover:bg-gold/10 hover:text-gold transition-colors"
+                  className="text-xs px-3 py-1.5 rounded-full border border-gray-600 text-gray-300 hover:border-gold hover:text-gold transition-colors"
                 >
                   Ages {range}
                 </Link>
