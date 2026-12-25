@@ -185,7 +185,7 @@ export default function HomePage() {
                   <Link
                     key={slug}
                     href={`/prophets/${slug}`}
-                    className="text-sm px-4 py-2 rounded-full border border-gold/30 text-gold/80 hover:bg-gold/10 hover:text-gold transition-colors"
+                    className="text-sm px-4 py-2 rounded-full border border-gray-600 text-gray-300 hover:border-gold hover:text-gold transition-colors"
                   >
                     {name}
                   </Link>
@@ -194,7 +194,7 @@ export default function HomePage() {
             </div>
 
             <div className="text-center mt-4">
-              <Link href="/library" className="inline-block border-2 border-gold/50 text-gold font-semibold px-8 py-3 rounded-xl hover:bg-gold/10 transition-colors" style={{ fontFamily: "Outfit, sans-serif" }}>
+              <Link href="/library" className="inline-block border border-gray-500 text-white font-semibold px-8 py-3 rounded-xl hover:border-gold hover:text-gold transition-colors" style={{ fontFamily: "Outfit, sans-serif" }}>
                 Browse All {STORY_COUNT} Stories →
               </Link>
             </div>

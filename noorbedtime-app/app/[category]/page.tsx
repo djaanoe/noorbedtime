@@ -121,7 +121,7 @@ export default function CategoryPage({ params }: Props) {
                   <Link
                     key={range}
                     href={`/${params.category}/ages/${range}`}
-                    className="text-xs px-3 py-1.5 rounded-full border border-gold/40 text-gold/80 hover:bg-gold/10 hover:text-gold transition-colors"
+                    className="text-xs px-3 py-1.5 rounded-full border border-gray-600 text-gray-300 hover:border-gold hover:text-gold transition-colors"
                   >
                     {ageLabels[range]} (Ages {range}) — {count} {count === 1 ? "story" : "stories"}
                   </Link>

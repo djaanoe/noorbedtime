@@ -20,7 +20,7 @@ export default function Navbar() {
               {l.label}
             </Link>
           ))}
-          <Link href="/donate" className="ml-2 text-gold text-sm font-semibold border border-gold/40 px-4 py-1.5 rounded-full hover:bg-gold/10 transition-colors">
+          <Link href="/donate" className="ml-2 text-gray-200 text-sm font-semibold border border-gray-600 px-4 py-1.5 rounded-full hover:border-gold hover:text-gold transition-colors">
             ❤️ Donate
           </Link>
         </div>

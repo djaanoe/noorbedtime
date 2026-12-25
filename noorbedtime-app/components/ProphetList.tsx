@@ -34,7 +34,7 @@ export default function ProphetList({ stories }: { stories: Story[] }) {
             key={g.id}
             href={`#${g.id}`}
             className={`text-sm px-3 py-1.5 rounded-full border transition-colors hover:border-gold hover:text-gold ${
-              g.stories.length > 0 ? "border-gold/40 text-gold" : "border-gray-600 text-gray-400"
+              g.stories.length > 0 ? "border-gray-500 text-white" : "border-gray-700 text-gray-400"
             }`}
           >
             {g.name}

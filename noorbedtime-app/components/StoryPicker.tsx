@@ -67,8 +67,6 @@ type Picker = ReturnType<typeof useStoryPicker>;
 /** Links to the age pages, so they work before the script loads and search engines can follow them. */
 export function AgeButtons({ picker, primary }: { picker: Picker; primary?: boolean }) {
   const { tier, short, pick, place } = picker;
-  // Before a choice, the homepage buttons are the main call to action. After it, "Start reading" is.
-  const solid = primary && !tier;
   return (
     <div className="flex gap-2 sm:gap-3" role="group" aria-label="Your child's age">
       {AGES.map((a) => (
@@ -85,9 +83,9 @@ export function AgeButtons({ picker, primary }: { picker: Picker; primary?: bool
           className={`flex items-center justify-center rounded-xl border font-bold transition-colors ${
             primary ? "min-h-[52px] flex-1 px-3 text-base md:flex-none md:px-7" : "min-h-[44px] min-w-[64px] px-4 text-sm"
           } ${
-            solid || tier === a.tier
+            tier === a.tier
               ? "border-gold bg-gold text-navy hover:bg-gold-light"
-              : "border-gray-600 text-gray-200 hover:border-gold hover:text-gold"
+              : "border-gray-500 bg-navy-lighter text-white hover:border-gold hover:text-gold"
           }`}
         >
           {primary && <span className="mr-1">Ages</span>}
@@ -131,7 +129,7 @@ export function PickedStory({ picker }: { picker: Picker }) {
           <button
             type="button"
             onClick={next}
-            className="min-h-[44px] rounded-xl border border-gray-600 px-5 text-sm text-gray-200 hover:border-gold hover:text-gold transition-colors"
+            className="min-h-[44px] rounded-xl border border-gray-500 px-5 text-sm text-gray-200 hover:border-gold hover:text-gold transition-colors"
           >
             Pick another
           </button>

@@ -67,7 +67,7 @@ export default function HomeHero({ heroStories, pickerStories, children, facts }
                 <Link
                   href={`/read/${s.slug}`}
                   onClick={() => trackEvent("home_read_tonight", { story: s.slug })}
-                  className="flex-1 md:flex-none text-center border-2 border-gold/60 bg-navy/70 text-gold-light font-bold px-7 py-2.5 rounded-xl hover:bg-gold/10 transition-colors"
+                  className="flex-1 md:flex-none text-center border border-gray-500 bg-navy/70 text-white font-bold px-7 py-[11px] rounded-xl hover:border-gold hover:text-gold transition-colors"
                   style={{ fontFamily: "Outfit, sans-serif" }}
                 >
                   Read it now
@@ -75,7 +75,7 @@ export default function HomeHero({ heroStories, pickerStories, children, facts }
                 <Link
                   href="/library"
                   onClick={() => trackEvent("home_browse_all")}
-                  className="flex-1 md:flex-none text-center text-gold-light font-bold px-4 py-3 rounded-xl hover:text-gold transition-colors"
+                  className="flex-1 md:flex-none text-center text-gray-200 font-bold px-4 py-3 rounded-xl hover:text-gold transition-colors"
                   style={{ fontFamily: "Outfit, sans-serif" }}
                 >
                   All stories
