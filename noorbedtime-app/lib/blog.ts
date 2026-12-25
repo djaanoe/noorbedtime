@@ -13,6 +13,8 @@ export interface BlogPost {
   title: string;
   description: string;
   publishedAt: string;
+  /** Set when the text gets a real update. */
+  updatedAt?: string;
   keyword: string;
   readingTimeMinutes: number;
   content: BlogSection[];
@@ -799,6 +801,7 @@ const POSTS: BlogPost[] = [
     description:
       "The best Islamic stories for Ramadan to read with your Muslim children. Curated picks for ages 3–5, 6–8, and 9–12 to make Ramadan nights meaningful and memorable.",
     publishedAt: "2026-05-05",
+    updatedAt: "2026-12-25",
     keyword: "islamic stories for ramadan",
     readingTimeMinutes: 6,
     content: [
@@ -809,6 +812,12 @@ const POSTS: BlogPost[] = [
       {
         type: "p",
         text: "The right Ramadan story does more than entertain. It answers your child's questions about fasting, teaches the connection between Ramadan and the Quran, and helps them feel the beauty of this blessed month rather than just its rules.",
+      },
+      {
+        type: "cta-box",
+        text: "Want a story ready for every night? Our Ramadan plan has 30 illustrated stories, one per night, each with a question to talk about.",
+        href: "/ramadan-stories-for-kids",
+        label: "See the 30-night plan",
       },
       {
         type: "h2",
@@ -837,9 +846,9 @@ const POSTS: BlogPost[] = [
       {
         type: "ul",
         items: [
-          "The Little Ant's Big Thank You — teaches gratitude (core Ramadan virtue)",
-          "Stories about Prophet Muhammad's ﷺ generosity during Ramadan",
-          "Any story featuring du'a, bismillah, or saying 'Alhamdulillah' after eating",
+          "From Suhoor to Iftar: one day of fasting, from waking before dawn to sharing dates at sunset",
+          "The Little Ant's Big Thank You: a small story about gratitude",
+          "The Boy Who Shared His Last Date: a story about giving when you have little",
         ],
       },
       {
@@ -853,9 +862,9 @@ const POSTS: BlogPost[] = [
       {
         type: "ul",
         items: [
-          "The Light of Patience — Prophet Yusuf's story (patience is a central Ramadan theme)",
-          "Stories about the first revelation and why Ramadan is the month of the Quran",
-          "Tales of Islamic scholars and their devotion to Quran in Ramadan",
+          "The Woollen Toys: how families in Madinah helped their children learn to fast (Sahih al-Bukhari 1960)",
+          "The First Word Was Read: the first revelation in the Cave of Hira",
+          "The Night Better Than a Thousand Months: Laylat al-Qadr, from Surah Al-Qadr",
         ],
       },
       {
@@ -869,16 +878,16 @@ const POSTS: BlogPost[] = [
       {
         type: "ul",
         items: [
-          "Stories about the Prophet's ﷺ practice of Quran recitation and night prayer in Ramadan",
-          "The Battle of Badr — faith and trust in Allah during difficulty",
-          "Stories of Laylat al-Qadr and what it means for a Muslim",
+          "The Cave of Courage: the Prophet ﷺ and Abu Bakr, and trusting Allah when you are afraid",
+          "Yunus and the Big Fish: turning back to Allah, with more to discuss for older children",
+          "Surah Al-Qadr itself: read it together, then talk about why one night can be worth so much",
         ],
       },
       {
         type: "cta-box",
-        text: "Browse our full library of Islamic stories — many featuring themes of gratitude, patience, and devotion that are perfect for Ramadan nights.",
-        href: "/library",
-        label: "Browse All Stories →",
+        text: "All 30 stories in the Ramadan plan are free to read, with no sign-up.",
+        href: "/ramadan-stories-for-kids",
+        label: "Start with night 1",
       },
       {
         type: "h2",
@@ -907,7 +916,7 @@ const POSTS: BlogPost[] = [
           },
           {
             q: "How long should Ramadan bedtime stories be?",
-            a: "After a day of fasting, keep bedtime stories to 10–20 minutes. Children (and parents) are often tired, so shorter stories with rich meaning are better than long ones. The NoorBedtime library has stories from 10 to 20 minutes.",
+            a: "After a day of fasting, keep bedtime stories to 10–20 minutes. Children (and parents) are often tired, so shorter stories with rich meaning are better than long ones. Many NoorBedtime stories take 5 to 10 minutes, and each one shows its reading time.",
           },
         ],
       },

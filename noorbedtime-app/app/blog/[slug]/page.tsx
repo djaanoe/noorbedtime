@@ -140,7 +140,7 @@ export default function BlogPostPage({ params }: Props) {
       headline: post.title,
       description: post.description,
       datePublished: post.publishedAt,
-      dateModified: post.publishedAt,
+      dateModified: post.updatedAt ?? post.publishedAt,
       mainEntityOfPage: { "@type": "WebPage", "@id": `https://noorbedtime.com/blog/${post.slug}` },
       inLanguage: "en",
       url: `https://noorbedtime.com/blog/${post.slug}`,
