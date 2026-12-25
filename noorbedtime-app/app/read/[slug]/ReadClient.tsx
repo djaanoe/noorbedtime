@@ -7,14 +7,18 @@ import AdSlot from "@/components/AdSlot";
 import ParentGuide from "@/components/ParentGuide";
 import { StoryGuide } from "@/lib/parent-guide";
 import { markAsRead } from "@/lib/read-history";
+import { StoryAudio, VOICES } from "@/lib/voices";
+import { useStoryAudio } from "@/lib/use-story-audio";
 import { trackEvent } from "@/lib/analytics";
 
 export default function ReadClient({
   story,
   guide,
+  audio,
 }: {
   story: Story;
   guide: StoryGuide | null;
+  audio: StoryAudio | null;
 }) {
   const slug = story.slug;
   const [currentPage, setCurrentPage] = useState(0);
@@ -26,6 +30,23 @@ export default function ReadClient({
   const totalPages = story.pages.length;
   const isFirst = currentPage === 0;
   const isLast = currentPage === totalPages - 1;
+
+  const listen = useStoryAudio({
+    slug,
+    title: story.title,
+    audio,
+    page: currentPage,
+    onPage: setCurrentPage,
+    onEnd: () => {
+      if (guide) setEnding("talk");
+    },
+  });
+
+  function goToPage(target: number) {
+    setEnding(null);
+    setCurrentPage(target);
+    listen.follow(target);
+  }
 
   useEffect(() => {
     if (isLast) markAsRead(slug);
@@ -114,6 +135,41 @@ export default function ReadClient({
           style={{ width: `${((currentPage + 1) / totalPages) * 100}%` }}
         />
       </div>
+
+      {audio && <audio {...listen.audioProps} />}
+
+      {audio && !ending && (
+        <div className="mx-auto flex w-full max-w-5xl flex-wrap items-center gap-x-4 gap-y-2 px-4 pt-4">
+          <button
+            type="button"
+            onClick={listen.toggle}
+            className="flex min-h-[44px] min-w-[112px] items-center justify-center gap-2 rounded-xl border border-gold px-5 text-sm font-semibold text-gold hover:bg-gold/10 transition-colors"
+          >
+            <svg aria-hidden="true" viewBox="0 0 16 16" className="h-4 w-4 fill-current">
+              <path d={listen.playing ? "M3 2h4v12H3zM9 2h4v12H9z" : "M3 1.5v13l11-6.5z"} />
+            </svg>
+            {listen.playing ? "Pause" : "Listen"}
+          </button>
+          <div role="group" aria-label="Voice" className="flex rounded-xl border border-gray-700">
+            {VOICES.map((v) => (
+              <button
+                key={v.id}
+                type="button"
+                aria-pressed={listen.voice === v.id}
+                onClick={() => listen.changeVoice(v.id)}
+                className={`min-h-[44px] rounded-xl px-4 text-sm transition-colors ${
+                  listen.voice === v.id ? "bg-navy-lighter text-gray-100" : "text-gray-400 hover:text-gray-200"
+                }`}
+              >
+                {v.label}
+              </button>
+            ))}
+          </div>
+          <p role="status" className="text-xs text-gray-400">
+            {listen.failed ? "The audio didn't load. Check your connection and try again." : "AI voice"}
+          </p>
+        </div>
+      )}
 
       {guide && ending === "talk" ? (
         <main className="flex-1 flex flex-col justify-center max-w-xl mx-auto w-full px-5 py-10 gap-7">
@@ -204,7 +260,7 @@ export default function ReadClient({
       <footer className="border-t border-gray-800/60 px-4 py-4">
         <div className="max-w-5xl mx-auto flex items-center justify-between gap-4">
           <button
-            onClick={() => (ending ? setEnding(null) : setCurrentPage((p) => Math.max(0, p - 1)))}
+            onClick={() => (ending ? setEnding(null) : goToPage(currentPage - 1))}
             disabled={isFirst}
             className="flex items-center gap-2 px-5 py-2.5 rounded-xl border border-gray-700 text-gray-300 text-sm hover:border-gold hover:text-gold transition-colors disabled:opacity-30 disabled:cursor-not-allowed"
           >
@@ -216,10 +272,7 @@ export default function ReadClient({
             {story.pages.map((_, i) => (
               <button
                 key={i}
-                onClick={() => {
-                  setEnding(null);
-                  setCurrentPage(i);
-                }}
+                onClick={() => goToPage(i)}
                 className={`w-2 h-2 rounded-full transition-all ${
                   i === currentPage ? "bg-gold scale-125" : "bg-gray-700 hover:bg-gray-500"
                 }`}
@@ -234,9 +287,10 @@ export default function ReadClient({
                 setEnding("goodnight");
                 trackEvent("goodnight", { story: slug });
               } else if (isLast) {
+                listen.pause();
                 setEnding("talk");
               } else {
-                setCurrentPage((p) => p + 1);
+                goToPage(currentPage + 1);
               }
             }}
             disabled={isLast && !guide}
