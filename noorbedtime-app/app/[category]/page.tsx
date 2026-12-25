@@ -14,6 +14,7 @@ import StoryCard from "@/components/StoryCard";
 import ProphetList from "@/components/ProphetList";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { STORY_COUNT } from "@/lib/story-count";
 
 interface Props {
   params: { category: string };
@@ -178,7 +179,7 @@ export default function CategoryPage({ params }: Props) {
 
           <div className="mt-10 bg-navy-lighter rounded-2xl border border-gray-700/30 p-8 text-center">
             <p className="text-gray-400 text-sm mb-4">
-              All 50+ Islamic bedtime stories are free — no account needed. If they bring light to your home, consider supporting us.
+              All {STORY_COUNT} Islamic bedtime stories are free — no account needed. If they bring light to your home, consider supporting us.
             </p>
             <Link
               href="/library"

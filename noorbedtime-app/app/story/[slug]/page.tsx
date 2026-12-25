@@ -7,6 +7,9 @@ import Footer from "@/components/Footer";
 import StoryCard from "@/components/StoryCard";
 import { getAllStories, getStoryBySlug, getStoriesByTheme, AGE_TIER_LABELS, AGE_TIER_RANGES, themeToSlug, themeToLabel, CATEGORIES } from "@/lib/stories";
 import { getPostsForStory, getProphetsForStory } from "@/lib/blog-related";
+import { getGuide } from "@/lib/parent-guide";
+import { readAloudMinutes } from "@/lib/reading-time";
+import ParentGuide from "@/components/ParentGuide";
 import { LANGS, getLangsForStory, storyAlternates } from "@/lib/translations";
 
 interface Props {
@@ -57,6 +60,7 @@ export default async function StoryPage({ params }: Props) {
 
   const translatedLangs = getLangsForStory(slug);
   const guides = getPostsForStory(slug);
+  const parentGuide = getGuide(slug);
   const prophetPages = getProphetsForStory(slug);
 
   const prophetLink = prophetPages[0];
@@ -142,7 +146,7 @@ export default async function StoryPage({ params }: Props) {
                   {AGE_TIER_RANGES[story.age_tier]}
                 </Link>
                 <span className="bg-navy-lighter text-gray-400 text-xs px-3 py-1 rounded-full border border-gray-700">
-                  {story.reading_time_minutes} min read
+                  {readAloudMinutes(story.pages.map((p) => p.text))} min read aloud
                 </span>
               </div>
 
@@ -260,6 +264,16 @@ export default async function StoryPage({ params }: Props) {
               </Link>
             </div>
           </article>
+
+          {parentGuide && (
+            <section id="questions" className="mt-12 scroll-mt-24">
+              <h2 className="text-xl font-bold mb-1">Questions your child might ask</h2>
+              <p className="text-sm text-gray-400 mb-5">
+                Short answers you can say out loud, with where each one comes from.
+              </p>
+              <ParentGuide questions={parentGuide.questions} />
+            </section>
+          )}
 
           {/* Donate */}
           <div className="mt-8 bg-gradient-to-br from-gold/10 to-navy-lighter rounded-xl p-5 border border-gold/20 text-center">
