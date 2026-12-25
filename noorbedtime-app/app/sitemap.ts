@@ -10,6 +10,7 @@ import {
 import { getAllProphets } from "@/lib/prophets";
 import { LANG_CODES, getTranslatedSlugs } from "@/lib/translations";
 import { getAllPosts } from "@/lib/blog";
+import { RAMADAN_PATH } from "@/lib/ramadan";
 import { Story } from "@/types";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -29,6 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
     { url: "https://noorbedtime.com", priority: 1.0, changeFrequency: "daily" },
     { url: "https://noorbedtime.com/library", priority: 0.9, changeFrequency: "daily" },
+    { url: `https://noorbedtime.com${RAMADAN_PATH}`, priority: 0.85, changeFrequency: "monthly" },
     { url: "https://noorbedtime.com/donate", priority: 0.7, changeFrequency: "monthly" },
     { url: "https://noorbedtime.com/quick-reads", priority: 0.8, changeFrequency: "weekly" },
     { url: "https://noorbedtime.com/bedtime-reads", priority: 0.8, changeFrequency: "weekly" },
@@ -105,7 +107,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `https://noorbedtime.com/blog/${p.slug}`,
       priority: 0.75,
       changeFrequency: "monthly" as const,
-      lastModified: new Date(p.publishedAt),
+      lastModified: new Date(p.updatedAt ?? p.publishedAt),
     })),
   ];
 

@@ -16,6 +16,7 @@ export default function Footer() {
           {/* Nav links */}
           <nav className="flex flex-wrap gap-5 text-xs text-gray-400">
             <Link href="/library" className="hover:text-gold transition-colors">Library</Link>
+            <Link href="/ramadan-stories-for-kids" className="hover:text-gold transition-colors">Ramadan Stories</Link>
             <Link href="/blog" className="hover:text-gold transition-colors">Blog</Link>
             <Link href="/donate" className="hover:text-gold transition-colors">Donate</Link>
             <Link href="/privacy" className="hover:text-gold transition-colors">Privacy Policy</Link>
