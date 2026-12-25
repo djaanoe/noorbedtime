@@ -7,6 +7,7 @@ import { getGuide } from "@/lib/parent-guide";
 import StoryCard from "@/components/StoryCard";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { STORY_COUNT } from "@/lib/story-count";
 
 interface Props {
   params: { prophet: string };
@@ -239,7 +240,7 @@ export default function ProphetPage({ params }: Props) {
 
           <div className="bg-navy-lighter rounded-2xl border border-gray-700/30 p-8 text-center">
             <p className="text-gray-400 text-sm mb-4">
-              All 50+ Islamic bedtime stories are completely free — prophet tales, Quran stories, and more.
+              All {STORY_COUNT} Islamic bedtime stories are completely free — prophet tales, Quran stories, and more.
             </p>
             <Link
               href="/prophet-stories"

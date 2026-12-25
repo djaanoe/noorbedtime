@@ -13,6 +13,7 @@ import {
 } from "@/lib/translations";
 import { readAloudMinutes } from "@/lib/reading-time";
 import { getStoryBySlug } from "@/lib/stories";
+import { STORY_COUNT } from "@/lib/story-count";
 
 export function landingMetadata(lang: Lang): Metadata {
   const c = LANGS[lang];
@@ -105,7 +106,7 @@ export function TranslatedLanding({ lang }: { lang: Lang }) {
           </div>
           <p className="mt-12 text-center text-sm" dir="ltr">
             <Link href="/library" className="text-gold hover:underline">
-              Browse all 50+ stories in English →
+              Browse all {STORY_COUNT} stories in English →
             </Link>
           </p>
         </div>

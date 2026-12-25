@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import "./globals.css";
+import { STORY_COUNT } from "@/lib/story-count";
 
 export const metadata: Metadata = {
   title: {
@@ -8,7 +9,7 @@ export const metadata: Metadata = {
     template: "%s | NoorBedtime",
   },
   description:
-    "Free illustrated Islamic bedtime stories for kids aged 3-12, from the Quran and authentic hadith. Read 50+ Muslim bedtime stories online, no sign-up needed.",
+    `Free illustrated Islamic bedtime stories for kids aged 3-12, from the Quran and authentic hadith. Read ${STORY_COUNT} Muslim bedtime stories online, no sign-up needed.`,
   keywords: [
     "Islamic bedtime stories for kids",
     "free Islamic bedtime stories",

@@ -11,6 +11,7 @@ import { THEME_HUBS } from "@/lib/themes";
 import StoryCard from "@/components/StoryCard";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { STORY_COUNT } from "@/lib/story-count";
 
 interface Props {
   params: { theme: string };
@@ -130,7 +131,7 @@ export default function ThemePage({ params }: Props) {
 
           <div className="mt-16 bg-navy-lighter rounded-2xl border border-gray-700/30 p-8 text-center">
             <p className="text-gray-400 text-sm mb-4">
-              All 50+ Islamic bedtime stories are free — explore every value and theme with no account needed.
+              All {STORY_COUNT} Islamic bedtime stories are free — explore every value and theme with no account needed.
             </p>
             <Link
               href="/library"

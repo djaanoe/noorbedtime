@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getAllPosts } from "@/lib/blog";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { STORY_COUNT } from "@/lib/story-count";
 
 export const metadata: Metadata = {
   title: "Islamic Parenting Blog — NoorBedtime",
@@ -97,7 +98,7 @@ export default function BlogPage() {
 
           <div className="mt-16 bg-navy-lighter rounded-2xl border border-gray-700/30 p-8 text-center">
             <p className="text-gray-400 text-sm mb-4">
-              Ready to start? Browse 50+ illustrated Islamic bedtime stories for Muslim children aged 3–12.
+              Ready to start? Browse {STORY_COUNT} illustrated Islamic bedtime stories for Muslim children aged 3–12.
             </p>
             <Link
               href="/library"
