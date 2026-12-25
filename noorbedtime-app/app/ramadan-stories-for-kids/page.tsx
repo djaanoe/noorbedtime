@@ -4,7 +4,9 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { getCoverThumb } from "@/lib/home";
+import { getGuide } from "@/lib/parent-guide";
 import { RAMADAN_FAQ, RAMADAN_PARTS, RAMADAN_PATH } from "@/lib/ramadan";
+import { readAloudMinutes } from "@/lib/reading-time";
 import { getStoryBySlug } from "@/lib/stories";
 
 const URL = `https://noorbedtime.com${RAMADAN_PATH}`;
@@ -27,7 +29,7 @@ const parts = RAMADAN_PARTS.map((part, p) => ({
     const story = getStoryBySlug(night.slug);
     // Fail the build rather than publish a plan with a missing night.
     if (!story) throw new Error(`Ramadan plan: no story "${night.slug}"`);
-    return { ...night, story, number: p * 10 + i + 1 };
+    return { slug: night.slug, ask: getGuide(night.slug)?.talk.question ?? night.ask, story, number: p * 10 + i + 1 };
   }),
 }));
 
@@ -125,7 +127,7 @@ export default function RamadanPage() {
                           {n.story.title}
                         </span>
                         <span className="block text-gray-400 text-xs mt-1">
-                          Ages {n.story.age_range}, {n.story.reading_time_minutes} min
+                          Ages {n.story.age_range}, {readAloudMinutes(n.story.pages.map((s) => s.text))} min
                         </span>
                         <span className="block text-gray-300 text-sm leading-relaxed mt-2">Ask: {n.ask}</span>
                       </span>

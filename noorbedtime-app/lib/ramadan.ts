@@ -2,7 +2,7 @@ export const RAMADAN_PATH = "/ramadan-stories-for-kids";
 
 export interface RamadanNight {
   slug: string;
-  /** One question to ask after the story. */
+  /** One question to ask after the story. Stories with a parent guide use the question from there. */
   ask: string;
 }
 

@@ -918,7 +918,7 @@ const POSTS: BlogPost[] = [
           },
           {
             q: "How long should Ramadan bedtime stories be?",
-            a: "After a day of fasting, keep bedtime stories to 10–20 minutes. Children (and parents) are often tired, so shorter stories with rich meaning are better than long ones. Many NoorBedtime stories take 5 to 10 minutes, and each one shows its reading time.",
+            a: "After a day of fasting, keep story time under 10 minutes. Children (and parents) are often tired, so shorter stories with rich meaning are better than long ones. Every story in our Ramadan plan takes only a few minutes to read aloud, which leaves time to talk about it.",
           },
         ],
       },
