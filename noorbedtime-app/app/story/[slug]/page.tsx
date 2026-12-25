@@ -126,7 +126,7 @@ export default async function StoryPage({ params }: Props) {
           <div className="grid md:grid-cols-[280px_1fr] gap-8">
             {/* Cover */}
             <div>
-              <div className="relative aspect-[3/4] rounded-2xl overflow-hidden bg-navy-lighter border border-gray-700/30">
+              <div className="relative aspect-[2/3] rounded-2xl overflow-hidden bg-navy-lighter border border-gray-700/30">
                 <Image
                   src={`/illustrations/${slug}/page-00.webp`}
                   alt={story.title}

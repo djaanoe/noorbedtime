@@ -91,7 +91,7 @@ export function TranslatedLanding({ lang }: { lang: Lang }) {
                     alt={t!.title}
                     fill
                     sizes="(min-width: 640px) 400px, 100vw"
-                    className="object-cover"
+                    className="object-cover object-top"
                   />
                 </div>
                 <div className="p-5">
@@ -167,7 +167,7 @@ export function TranslatedStory({ lang, slug }: { lang: Lang; slug: string }) {
           </nav>
 
           <div className="grid md:grid-cols-[280px_1fr] gap-8">
-            <div className="relative aspect-[3/4] rounded-2xl overflow-hidden bg-navy-lighter border border-gray-700/30">
+            <div className="relative aspect-[2/3] rounded-2xl overflow-hidden bg-navy-lighter border border-gray-700/30">
               <Image src={`/illustrations/${slug}/page-00.webp`} alt={t.title} fill className="object-cover" priority />
             </div>
             <div>
