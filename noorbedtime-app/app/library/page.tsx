@@ -1,8 +1,9 @@
 import { Metadata } from "next";
 
 import { getAllStories } from "@/lib/stories";
-import { getCoverThumb } from "@/lib/home";
-import { readAloudMinutes } from "@/lib/reading-time";
+import { getPickerStories } from "@/lib/home";
+import Footer from "@/components/Footer";
+import Navbar from "@/components/Navbar";
 import LibraryClient from "./LibraryClient";
 import { STORY_COUNT } from "@/lib/story-count";
 
@@ -15,12 +16,11 @@ export const metadata: Metadata = {
 
 export default function LibraryPage() {
   const stories = getAllStories();
-  const pickerStories = stories.map((s) => ({
-    slug: s.slug,
-    title: s.title,
-    tier: s.age_tier,
-    minutes: readAloudMinutes(s.pages.map((p) => p.text)),
-    cover: getCoverThumb(s.slug),
-  }));
-  return <LibraryClient stories={stories} pickerStories={pickerStories} />;
+  return (
+    <>
+      <Navbar />
+      <LibraryClient stories={stories} pickerStories={getPickerStories()} />
+      <Footer />
+    </>
+  );
 }
