@@ -1,0 +1,74 @@
+{
+  "title": "The Gate Called Ar-Rayyan",
+  "slug": "the-gate-called-ar-rayyan",
+  "age_tier": "rising_moons",
+  "age_range": "6-8",
+  "reading_time_minutes": 5,
+  "category": "islamic_history",
+  "source_reference": "Sahih al-Bukhari 1896, 3257 and 1904",
+  "source_detail": "With Sahih al-Bukhari 1897",
+  "theme": "patience",
+  "description": "Paradise has eight gates, and one of them is only for people who fasted. A Ramadan story about waiting for something wonderful.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Imagine a gate so special that it has its own name.",
+      "illustration_prompt": "Awinding path through a green garden leading to a far-off golden glow; no people."
+    },
+    {
+      "page_number": 2,
+      "text": "The Prophet ﷺ told us that Paradise has eight gates.",
+      "illustration_prompt": "Eight tall arched gates of light side by side among soft clouds and green trees; no people."
+    },
+    {
+      "page_number": 3,
+      "text": "There is a gate for people who loved to pray. There is a gate for people who gave to others.",
+      "illustration_prompt": "Two tall arched gates in a flowering garden, one glowing blue and one glowing warm amber; no people."
+    },
+    {
+      "page_number": 4,
+      "text": "And one gate is called Ar-Rayyan. It is for people who fasted.",
+      "illustration_prompt": "One tall golden gate with a clear stream flowing beside it and green trees around; no people."
+    },
+    {
+      "page_number": 5,
+      "text": "Fasting can feel long. Your tummy rumbles. The sun moves so slowly.",
+      "illustration_prompt": "Abright midday sun above a quiet street, a clay water jar standing untouched in the shade; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 6,
+      "text": "If someone is unkind while you are fasting, the Prophet ﷺ taught us what to say: \"I am fasting.\"",
+      "illustration_prompt": "Two boys in long tunics facing each other in a sunny courtyard, one frowning, the other calm with his hand on his heart. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 7,
+      "text": "There are two happy moments for a person who fasts.",
+      "illustration_prompt": "Two small oil lamps glowing side by side on a window ledge at dusk; no people."
+    },
+    {
+      "page_number": 8,
+      "text": "One is at sunset, when it is time to eat.",
+      "illustration_prompt": "Aplate of dates and a cup of water on a woven mat in front of a glowing orange sunset; no people."
+    },
+    {
+      "page_number": 9,
+      "text": "The other is still to come, when they meet their Lord.",
+      "illustration_prompt": "Apeaceful starry sky over calm hills with soft golden light on the horizon; no people."
+    },
+    {
+      "page_number": 10,
+      "text": "On the Last Day, a call will be heard: \"Where are the people who fasted?\"",
+      "illustration_prompt": "Atall golden gate slowly opening, bright light streaming out over a green garden; no people."
+    },
+    {
+      "page_number": 11,
+      "text": "They will stand up and go in through Ar-Rayyan. Then the gate will close behind them.",
+      "illustration_prompt": "Many people in long white robes, seen only from behind, the face not visible, walking together toward a tall golden gate full of light."
+    },
+    {
+      "page_number": 12,
+      "text": "Allah sees every little bit of waiting we do for Him. When was it hard for you to wait today?",
+      "illustration_prompt": "Acosy bedroom at night with a small warm lamp and a crescent moon in the window; no people."
+    }
+  ]
+}

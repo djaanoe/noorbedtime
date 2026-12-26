@@ -1,0 +1,74 @@
+{
+  "title": "One Date for Two Girls",
+  "slug": "one-date-for-two-girls",
+  "age_tier": "little_stars",
+  "age_range": "3-5",
+  "reading_time_minutes": 5,
+  "category": "islamic_history",
+  "source_reference": "Sahih al-Bukhari 1418 and 5995",
+  "source_detail": "A mother, her two daughters and Aisha",
+  "theme": "kindness",
+  "description": "Aisha has just one date to give. A mother breaks it in two for her daughters. A tiny true story for ages 3 to 5.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Look, one little date! Is it enough for two?",
+      "illustration_prompt": "One single brown date on a small clay plate; no people."
+    },
+    {
+      "page_number": 2,
+      "text": "Knock, knock! Someone was at the door.",
+      "illustration_prompt": "Awooden door of a small mud-brick house, sunlight on the step; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 3,
+      "text": "It was a mother with her two little girls. They were hungry.",
+      "illustration_prompt": "Awoman in a long robe and full head cover holding the hands of two small girls in long dresses and head covers, all seen only from behind, standing at a wooden door. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 4,
+      "text": "Aisha looked for something to give them.",
+      "illustration_prompt": "An empty wooden shelf and an empty basket in a simple mud-brick room; no people."
+    },
+    {
+      "page_number": 5,
+      "text": "There was only one date in the house. She gave it to them.",
+      "illustration_prompt": "Close view of an open hand with a long sleeve holding out one brown date; no face."
+    },
+    {
+      "page_number": 6,
+      "text": "What did the mother do? Did she eat it?",
+      "illustration_prompt": "One brown date resting in the middle of an open palm; no face."
+    },
+    {
+      "page_number": 7,
+      "text": "No! She broke it in two.",
+      "illustration_prompt": "Close view of two hands with long sleeves breaking one brown date into two halves; no face."
+    },
+    {
+      "page_number": 8,
+      "text": "Half for one girl, and half for the other. She kept none for herself.",
+      "illustration_prompt": "Two small open child hands side by side, each holding half a date; no faces."
+    },
+    {
+      "page_number": 9,
+      "text": "Then they got up and went on their way.",
+      "illustration_prompt": "Awoman in a long robe and full head cover walking with two small girls in long dresses and head covers, all seen only from behind, down a sunny lane. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 10,
+      "text": "When the Prophet ﷺ came home, Aisha told him about them.",
+      "illustration_prompt": "An open wooden door with warm golden evening light coming into a simple room; no people."
+    },
+    {
+      "page_number": 11,
+      "text": "He said that being good to our daughters brings a great reward from Allah.",
+      "illustration_prompt": "Two small yellow flowers growing side by side in soft golden sunlight; no people."
+    },
+    {
+      "page_number": 12,
+      "text": "Who takes care of you like that? Give them a big hug!",
+      "illustration_prompt": "Acosy bedroom at night with a small warm lamp and a crescent moon in the window; no people."
+    }
+  ]
+}

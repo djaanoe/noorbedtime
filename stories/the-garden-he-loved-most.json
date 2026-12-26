@@ -1,0 +1,74 @@
+{
+  "title": "The Garden He Loved Most",
+  "slug": "the-garden-he-loved-most",
+  "age_tier": "rising_moons",
+  "age_range": "6-8",
+  "reading_time_minutes": 5,
+  "category": "islamic_history",
+  "source_reference": "Sahih al-Bukhari 1461, Quran 3:92",
+  "source_detail": "Abu Talha and his garden in Madinah",
+  "theme": "generosity",
+  "description": "Abu Talha has many gardens, but one is his favourite. Then he hears a verse of the Quran.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "What is your favourite thing in the whole world?",
+      "illustration_prompt": "Asmall wooden toy horse on a soft blanket in warm light; no people."
+    },
+    {
+      "page_number": 2,
+      "text": "In Madinah there lived a man called Abu Talha. He had many gardens of date palms.",
+      "illustration_prompt": "Many green gardens of date palms seen from a hill beside an ancient town; no people. All the houses are plain flat-roofed mud-brick houses. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 3,
+      "text": "One of them he loved the most. It was called Bayruha.",
+      "illustration_prompt": "Aman in a long dark blue robe and a cream head cloth, seen only from behind, the face not visible, standing happily in a lush garden of tall date palms. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 4,
+      "text": "It was right across from the mosque. The Prophet ﷺ used to go there and drink its sweet water.",
+      "illustration_prompt": "Aclear cool spring in the shade of palm trees with a clay cup beside it; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 5,
+      "text": "Then a verse of the Quran came down.",
+      "illustration_prompt": "Soft golden light coming down through the leaves of tall palm trees; no people."
+    },
+    {
+      "page_number": 6,
+      "text": "\"You will not reach true goodness until you give from what you love.\"",
+      "illustration_prompt": "Two open hands holding a heap of the best golden dates; no face."
+    },
+    {
+      "page_number": 7,
+      "text": "Abu Talha thought about it. What did he love most? Bayruha!",
+      "illustration_prompt": "Aman in a long dark blue robe and a cream head cloth, seen only from behind, the face not visible, sitting beside a clear spring in a palm garden, thinking."
+    },
+    {
+      "page_number": 8,
+      "text": "He went to the Prophet ﷺ. \"I love Bayruha more than anything I own,\" he said. \"I want to give it away for Allah.\"",
+      "illustration_prompt": "Aman in a long dark blue robe and a cream head cloth, seen only from behind, the face not visible, walking out through a garden gate toward a simple ancient mosque of mud brick with a flat palm roof. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 9,
+      "text": "The Prophet ﷺ was very pleased. \"I think you should give it to your family,\" he said.",
+      "illustration_prompt": "Warm golden sunlight over a garden gate standing wide open; no people."
+    },
+    {
+      "page_number": 10,
+      "text": "So Abu Talha shared the garden among his relatives and his cousins.",
+      "illustration_prompt": "Several people in colourful long robes and covered heads, seen only from behind, the face not visible, walking together into a green garden of date palms with baskets. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 11,
+      "text": "It is easy to give away what we do not want. It takes a big heart to give what we love.",
+      "illustration_prompt": "Abasket full of the finest dates with a small flower on top; no people."
+    },
+    {
+      "page_number": 12,
+      "text": "Is there something you love that you could share with someone?",
+      "illustration_prompt": "Acosy bedroom at night with a small warm lamp and a crescent moon in the window; no people."
+    }
+  ]
+}

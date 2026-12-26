@@ -1,0 +1,74 @@
+{
+  "title": "Uthman and the Well",
+  "slug": "uthman-and-the-well",
+  "age_tier": "rising_moons",
+  "age_range": "6-8",
+  "reading_time_minutes": 5,
+  "category": "islamic_history",
+  "source_reference": "Jami at-Tirmidhi 3699 and 3703",
+  "source_detail": "The well of Rumah in Madinah",
+  "theme": "generosity",
+  "description": "The only sweet water in town costs money. Uthman buys the whole well, and then he gives it to everyone.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "What would you do if you had to pay for every sip of water?",
+      "illustration_prompt": "One clay cup of clear water on a wall in bright sunlight; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 2,
+      "text": "When the Prophet ﷺ came to Madinah, there was one well with sweet, good water.",
+      "illustration_prompt": "Around stone well under date palms outside an ancient town; no people. It is bright daytime: light blue sky, strong sunshine, short shadows. All the houses are plain flat-roofed mud-brick houses."
+    },
+    {
+      "page_number": 3,
+      "text": "It was called the well of Rumah.",
+      "illustration_prompt": "Looking down into a deep stone well with shining clear blue water at the bottom; no people."
+    },
+    {
+      "page_number": 4,
+      "text": "But nobody could drink from it without paying.",
+      "illustration_prompt": "Ahand with a long sleeve dropping a silver coin into another open hand beside a wooden bucket of water; no faces."
+    },
+    {
+      "page_number": 5,
+      "text": "If you had no money, that was very hard.",
+      "illustration_prompt": "An empty clay water jar lying on dry cracked ground; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 6,
+      "text": "The Prophet ﷺ asked, \"Who will buy this well and share it with everyone? He will have something better in Paradise.\"",
+      "illustration_prompt": "Soft golden morning light over a green garden with flowing water; no people."
+    },
+    {
+      "page_number": 7,
+      "text": "Uthman heard those words.",
+      "illustration_prompt": "Aman in a long cream robe and a blue head cloth, seen only from behind, the face not visible, standing in the shade of a date palm."
+    },
+    {
+      "page_number": 8,
+      "text": "He paid for the well with his own money.",
+      "illustration_prompt": "Aleather bag of silver and gold coins open on the stone edge of a well; no people."
+    },
+    {
+      "page_number": 9,
+      "text": "He could have kept it. He could have asked people to pay him.",
+      "illustration_prompt": "Aman in a long cream robe and a blue head cloth, seen only from behind, the face not visible, standing beside a stone well with a rope and bucket. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 10,
+      "text": "Instead, he gave it to everyone: rich people, poor people and travellers.",
+      "illustration_prompt": "Many people in colourful long robes and covered heads, seen only from behind, the face not visible, gathered around a stone well with jars and buckets. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 11,
+      "text": "His own bucket went into the well next to everyone else's.",
+      "illustration_prompt": "Several wooden buckets side by side on the edge of a stone well, all full of clear water; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 12,
+      "text": "What do you have that could be for everyone to enjoy?",
+      "illustration_prompt": "Acup of water on a bedside table at night, moonlight shining through it; no people."
+    }
+  ]
+}

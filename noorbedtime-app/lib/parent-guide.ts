@@ -627,6 +627,439 @@ const GUIDES: Record<string, StoryGuide> = {
       takeaway: "The Prophet, peace be upon him, noticed when even a little bird was sad.",
     },
   },
+
+  "hajar-and-the-water-of-zamzam": {
+    questions: [
+      {
+        question: "Why did Ibrahim leave them there?",
+        say: "Because Allah told him to. When Hajar heard that, she said Allah would not forget them. And He didn't.",
+        origin: "hadith",
+        sources: [hadith("bukhari", "3364")],
+      },
+      {
+        question: "Didn't Ibrahim love them?",
+        say: "He loved them very much. As he walked away he prayed for them, and asked Allah to fill people's hearts with love for them.",
+        origin: "quran",
+        sources: [quran("14:37"), hadith("bukhari", "3364")],
+      },
+      {
+        question: "Who made the water come out?",
+        say: "Allah sent an angel, and the water came up from the ground.",
+        origin: "hadith",
+        sources: [hadith("bukhari", "3364")],
+      },
+      {
+        question: "Why do people walk between Safa and Marwah?",
+        say: "Hajar went back and forth between those two hills seven times, looking for help. Muslims walk there too, when they go for Hajj or Umrah.",
+        origin: "hadith",
+        sources: [hadith("bukhari", "3364"), quran("2:158")],
+      },
+      {
+        question: "Did Ibrahim ever come back?",
+        say: "Yes. When Ismail was grown up, the two of them raised the walls of the Kaaba together.",
+        origin: "quran",
+        sources: [quran("2:127"), hadith("bukhari", "3364")],
+      },
+      goldFace,
+    ],
+    talk: {
+      question: "What do you do when something is hard and you want to give up?",
+      starter: "I'll go first. I ask Allah for help, and then I try one more time.",
+      takeaway: "Hajar trusted Allah, and she kept on trying.",
+    },
+  },
+
+  "ibrahim-and-the-cool-fire": {
+    questions: [
+      {
+        question: "Did the fire hurt Ibrahim?",
+        say: "No. Allah told the fire to be cool and safe for him, and it was.",
+        origin: "quran",
+        sources: [quran("21:69")],
+      },
+      {
+        question: "Was he scared?",
+        say: "The Quran does not tell us how he felt. A companion of the Prophet told us what he said: \"Allah is enough for us, and He is the best to look after us.\"",
+        origin: "hadith",
+        sources: [hadith("bukhari", "4563")],
+      },
+      {
+        question: "Why did he break the statues?",
+        say: "He wanted his people to think. The statues could not speak, and they could not even look after themselves. So why pray to them?",
+        origin: "quran",
+        sources: [quran("21:57-67")],
+      },
+      {
+        question: "Can I break things that other people pray to?",
+        say: "No. Ibrahim was a prophet, and that was his own people. Allah tells us not even to insult what other people pray to.",
+        origin: "quran",
+        sources: [quran("6:108")],
+      },
+      {
+        question: "What happened to him after that?",
+        say: "Allah saved him and took him to a blessed land. Prophet Lut went with him.",
+        origin: "quran",
+        sources: [quran("21:71")],
+      },
+      goldFace,
+    ],
+    talk: {
+      question: "When is it hard to say what is right?",
+      starter: "I'll go first. It is hard for me when everyone else says something different.",
+      takeaway: "Ibrahim was alone, but Allah was with him.",
+    },
+  },
+
+  "yusuf-and-the-seven-years": {
+    questions: [
+      {
+        question: "Why was Yusuf in prison?",
+        say: "People told a lie about him, and he was locked up for something he did not do. Later, the truth came out.",
+        origin: "quran",
+        sources: [quran("12:35"), quran("12:51")],
+      },
+      {
+        question: "How did he know what the dream meant?",
+        say: "Allah taught him. Yusuf said so himself.",
+        origin: "quran",
+        sources: [quran("12:37")],
+      },
+      {
+        question: "Do my dreams mean something too?",
+        say: "A good dream is from Allah, so thank Him and tell someone. If you have a bad dream, ask Allah to keep you safe. It cannot hurt you.",
+        origin: "hadith",
+        sources: [hadith("bukhari", "6985")],
+      },
+      {
+        question: "Who was the king?",
+        say: "The Quran only calls him the king. It does not tell us his name.",
+        origin: "not_told",
+        sources: [quran("12:43")],
+      },
+      {
+        question: "Did Yusuf see his family again?",
+        say: "Yes. He forgave his brothers, and he welcomed his parents to Egypt.",
+        origin: "quran",
+        sources: [quran("12:92"), quran("12:99")],
+      },
+      goldFace,
+    ],
+    talk: {
+      question: "What could we save now, so we can share it later?",
+      starter: "I'll go first. We could keep a little jar for people who need help.",
+      takeaway: "Yusuf planned ahead so that everyone would have something to eat.",
+    },
+  },
+
+  "maryam-and-the-gift-in-her-room": {
+    questions: [
+      {
+        question: "Is Maryam the same as Mary?",
+        say: "Yes. Maryam is her name in Arabic. She is the mother of Prophet Isa, who is called Jesus in English.",
+        origin: "quran",
+        sources: [quran("3:45")],
+      },
+      {
+        question: "What food did she get?",
+        say: "The Quran does not say what it was. It says that it came from Allah.",
+        more: "Some scholars said it was summer fruit in winter and winter fruit in summer. Our picture is only an idea of it.",
+        origin: "not_told",
+        sources: [quran("3:37"), ibnKathir("3:37")],
+      },
+      {
+        question: "Who was Zakariya?",
+        say: "He was a prophet, and he took care of Maryam. When he heard her answer, he asked Allah for a child of his own.",
+        origin: "quran",
+        sources: [quran("3:37-38")],
+      },
+      {
+        question: "Was Maryam special?",
+        say: "Yes. The angels told her that Allah had chosen her, and the Quran calls her a woman of truth.",
+        origin: "quran",
+        sources: [quran("3:42"), quran("5:75")],
+      },
+      goldFace,
+    ],
+    talk: {
+      question: "What did you eat today that you want to thank Allah for?",
+      starter: "I'll go first. I'm thankful for our dinner tonight.",
+      takeaway: "Maryam knew that everything she had came from Allah.",
+    },
+  },
+
+  "talut-and-the-river": {
+    questions: [
+      {
+        question: "Is Talut in the Bible too?",
+        say: "Yes. In English he is called Saul.",
+        origin: "quran",
+        sources: [quran("2:247")],
+      },
+      {
+        question: "Why couldn't they drink the water?",
+        say: "It was a test from Allah, to see who would listen even when they were very thirsty. One scoop with the hand was allowed.",
+        origin: "quran",
+        sources: [quran("2:249")],
+      },
+      {
+        question: "How many people passed the test?",
+        say: "A little more than three hundred and ten. The companions of the Prophet used to talk about that number.",
+        origin: "hadith",
+        sources: [hadith("bukhari", "3958")],
+      },
+      {
+        question: "What did Dawud do?",
+        say: "He beat Goliath, with Allah's permission. Later, Allah made him a king and a prophet.",
+        origin: "quran",
+        sources: [quran("2:251")],
+      },
+      {
+        question: "What was the prophet's name?",
+        say: "The Quran does not tell us. It only says he was a prophet who came after Musa.",
+        origin: "not_told",
+        sources: [quran("2:246")],
+      },
+    ],
+    talk: {
+      question: "When was it hard for you to wait?",
+      starter: "I'll go first. It is hard for me to wait when I am hungry.",
+      takeaway: "The people who could wait were the ones who stood firm.",
+    },
+  },
+
+  "dhul-qarnayn-and-the-great-wall": {
+    questions: [
+      {
+        question: "Was Dhul-Qarnayn a prophet?",
+        say: "The Quran does not say. It tells us that Allah made him strong, and that he was fair.",
+        origin: "not_told",
+        sources: [quran("18:83-88")],
+      },
+      {
+        question: "Where is the wall now?",
+        say: "The Quran does not tell us where it is, so nobody can say for sure.",
+        origin: "not_told",
+        sources: [quran("18:93-98")],
+      },
+      {
+        question: "Who are Gog and Magog?",
+        say: "They were people who did a lot of harm. The wall kept them out.",
+        more: "In Arabic they are called Yajuj and Majuj. The Quran says that one day they will be let out. You can leave that part for when your child is older.",
+        origin: "quran",
+        sources: [quran("18:94"), quran("21:96")],
+      },
+      {
+        question: "Did the sun really go into the water?",
+        say: "No, it only looked that way to him, just like when we watch the sun go down over the sea.",
+        origin: "scholars",
+        sources: [quran("18:86"), ibnKathir("18:86")],
+      },
+      {
+        question: "Why didn't he take their money?",
+        say: "He said that what Allah had given him was better. He asked them to help him with the work instead.",
+        origin: "quran",
+        sources: [quran("18:95")],
+      },
+    ],
+    talk: {
+      question: "What are you good at, and who could you help with it?",
+      starter: "I'll go first. I'm good at cooking, so I could cook for a neighbour.",
+      takeaway: "Dhul-Qarnayn did something great, and he said it was a mercy from Allah.",
+    },
+  },
+
+  "looking-for-the-new-moon": {
+    questions: [
+      {
+        question: "Why do we look for the moon?",
+        say: "The new moon tells us that a new month has started. Allah made it to help people count time.",
+        origin: "quran",
+        sources: [quran("2:189")],
+      },
+      {
+        question: "What if there are clouds?",
+        say: "Then we finish thirty days of the month before, and after that Ramadan starts.",
+        origin: "hadith",
+        sources: [hadith("bukhari", "1909")],
+      },
+      {
+        question: "Why does the moon change shape?",
+        say: "Allah gave the moon its stages. It grows round, and then it gets thin again.",
+        origin: "quran",
+        sources: [quran("36:39")],
+      },
+      {
+        question: "Why do we fast?",
+        say: "Allah asked us to, and He asked people long before us too. It helps us remember Him.",
+        origin: "quran",
+        sources: [quran("2:183")],
+      },
+      {
+        question: "Do I have to fast too?",
+        say: "Not yet, but you can practise. In Madinah, children practised too, and they played with woollen toys while they waited.",
+        more: "If your child is close to growing up, or is unwell, ask your local imam or your doctor.",
+        origin: "hadith",
+        sources: [hadith("bukhari", "1960")],
+      },
+    ],
+    talk: {
+      question: "What are you looking forward to in Ramadan?",
+      starter: "I'll go first. I'm looking forward to eating iftar together.",
+      takeaway: "One small moon in the sky starts the whole month.",
+    },
+  },
+
+  "the-gate-called-ar-rayyan": {
+    questions: [
+      {
+        question: "Who can go through the gate?",
+        say: "The people who fasted. When they have all gone in, the gate is closed.",
+        origin: "hadith",
+        sources: [hadith("bukhari", "1896")],
+      },
+      {
+        question: "What are the other gates?",
+        say: "There are eight gates. One is for people who prayed, and one is for people who gave to others.",
+        origin: "hadith",
+        sources: [hadith("bukhari", "3257"), hadith("bukhari", "1897")],
+      },
+      {
+        question: "Can children fast?",
+        say: "You can practise a little. The children of Madinah did, and they had woollen toys to help them wait.",
+        more: "If you want to know from what age fasting is a duty, ask your local imam.",
+        origin: "hadith",
+        sources: [hadith("bukhari", "1960")],
+      },
+      {
+        question: "Is Allah happy when we fast?",
+        say: "Yes. Allah said that fasting is for Him, and that He will give the reward for it.",
+        origin: "hadith",
+        sources: [hadith("bukhari", "1904")],
+      },
+    ],
+    talk: {
+      question: "What is something wonderful you once had to wait for?",
+      starter: "I'll go first. I waited a long time to meet you!",
+      takeaway: "Someone who fasts is happy twice: at iftar, and when they meet Allah.",
+    },
+  },
+
+  "more-generous-than-the-wind": {
+    questions: [
+      {
+        question: "Who is Jibril?",
+        say: "Jibril is an angel. He brought the Quran down to the Prophet, peace be upon him.",
+        origin: "quran",
+        sources: [quran("2:97")],
+      },
+      {
+        question: "Did he really come every night?",
+        say: "Yes. He came every night of Ramadan until the end of the month, and the Prophet recited the Quran to him.",
+        origin: "hadith",
+        sources: [hadith("bukhari", "1902")],
+      },
+      {
+        question: "Why do we read the Quran more in Ramadan?",
+        say: "Because Ramadan is the month when the Quran was sent down.",
+        origin: "quran",
+        sources: [quran("2:185")],
+      },
+      {
+        question: "Was the Prophet generous in other months too?",
+        say: "Yes. He was the most generous of all people, and in Ramadan he gave even more.",
+        origin: "hadith",
+        sources: [hadith("bukhari", "1902")],
+      },
+      prophetNotDrawn,
+    ],
+    talk: {
+      question: "What could you give someone this week?",
+      starter: "I'll go first. I could bring our neighbour some food.",
+      takeaway: "The more he read the Quran, the more he gave.",
+    },
+  },
+
+  "the-guard-of-the-ramadan-food": {
+    questions: [
+      {
+        question: "Who was the thief?",
+        say: "It was Shaytan. Abu Hurayrah did not know that until the Prophet told him.",
+        origin: "hadith",
+        sources: [hadith("bukhari", "2311")],
+      },
+      {
+        question: "Can Shaytan come into my room?",
+        say: "When we read Ayat al-Kursi before we sleep, Allah looks after us, and Shaytan cannot come near us until morning.",
+        origin: "hadith",
+        sources: [hadith("bukhari", "2311")],
+      },
+      {
+        question: "What is Ayat al-Kursi?",
+        say: "It is a verse of the Quran about how great Allah is. He never gets tired and He never sleeps.",
+        origin: "quran",
+        sources: [quran("2:255")],
+      },
+      {
+        question: "Why did Abu Hurayrah let him go?",
+        say: "The thief said he was poor and had a family to feed, and Abu Hurayrah felt sorry for him.",
+        origin: "hadith",
+        sources: [hadith("bukhari", "2311")],
+      },
+      {
+        question: "What else can we read at bedtime?",
+        say: "Every night the Prophet read the last three surahs of the Quran, blew into his hands, and wiped them over himself.",
+        origin: "hadith",
+        sources: [hadith("bukhari", "5017")],
+      },
+      prophetNotDrawn,
+    ],
+    talk: {
+      question: "What would you like to read before you sleep tonight?",
+      starter: "I'll go first. I'll read Ayat al-Kursi with you.",
+      takeaway: "Allah never sleeps, so we can sleep without being afraid.",
+    },
+  },
+
+  "the-one-who-cleaned-the-mosque": {
+    questions: [
+      {
+        question: "Was it a man or a woman?",
+        say: "The people who passed the story on were not sure. One of them said it was most probably a woman, so we tell it that way.",
+        origin: "hadith",
+        sources: [hadith("bukhari", "458"), hadith("bukhari", "460")],
+      },
+      {
+        question: "What was her name?",
+        say: "This hadith does not tell us. But the Prophet remembered her, and Allah knows her name.",
+        origin: "hadith",
+        sources: [hadith("bukhari", "458")],
+      },
+      {
+        question: "What happens when someone dies?",
+        say: "We all belong to Allah, and we all go back to Him. When we miss someone, we can pray for them.",
+        origin: "quran",
+        sources: [quran("2:156")],
+      },
+      {
+        question: "Why didn't they tell the Prophet?",
+        say: "They thought it was not important enough. He showed them that every person is important.",
+        origin: "hadith",
+        sources: [hadith("bukhari", "1337")],
+      },
+      {
+        question: "Does cleaning up count as a good deed?",
+        say: "Yes. The Prophet said that moving something harmful out of the way is charity.",
+        origin: "hadith",
+        sources: [hadith("bukhari", "2989")],
+      },
+      prophetNotDrawn,
+    ],
+    talk: {
+      question: "Who does quiet work for you, and how could you thank them?",
+      starter: "I'll go first. I want to thank the person who collects our rubbish.",
+      takeaway: "The Prophet noticed the person nobody else talked about.",
+    },
+  },
 };
 
 export function getGuide(slug: string): StoryGuide | null {

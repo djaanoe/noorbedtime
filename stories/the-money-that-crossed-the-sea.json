@@ -1,0 +1,74 @@
+{
+  "title": "The Money That Crossed the Sea",
+  "slug": "the-money-that-crossed-the-sea",
+  "age_tier": "rising_moons",
+  "age_range": "6-8",
+  "reading_time_minutes": 5,
+  "category": "character_building",
+  "source_reference": "Sahih al-Bukhari 2291",
+  "source_detail": "A promise, a piece of wood and the sea",
+  "theme": "trust_in_allah",
+  "description": "He promised to pay the money back on time, but there is no boat. So he asks Allah for help, and puts the money in a piece of wood.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Have you ever promised something, and then it was very hard to do?",
+      "illustration_prompt": "Aquiet harbour at sunrise with a small wooden jetty; no people."
+    },
+    {
+      "page_number": 2,
+      "text": "The Prophet ﷺ told a story about a man who asked to borrow a thousand gold coins.",
+      "illustration_prompt": "Aleather pouch full of gold coins on a wooden table; no people."
+    },
+    {
+      "page_number": 3,
+      "text": "\"Who will be your witness?\" asked the lender. \"Allah is enough as a witness,\" said the man.",
+      "illustration_prompt": "The man in the orange tunic with one hand on his heart, speaking with an older man in a purple robe and white turban across a wooden table."
+    },
+    {
+      "page_number": 4,
+      "text": "\"You are right,\" said the lender, and he gave him the money. They agreed on a day to pay it back.",
+      "illustration_prompt": "Close view of one hand placing a leather pouch into another open hand; no faces."
+    },
+    {
+      "page_number": 5,
+      "text": "The man sailed across the sea and did his work.",
+      "illustration_prompt": "Asmall wooden sailing ship with one plain cream sail on a bright blue sea; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 6,
+      "text": "Then the day came close. He looked for a boat to take him back. There was no boat anywhere.",
+      "illustration_prompt": "The man in the orange tunic standing on an empty wooden jetty, looking out at an empty sea."
+    },
+    {
+      "page_number": 7,
+      "text": "So he took a piece of wood and made a hole in it. He put the money and a letter inside, and closed it tight.",
+      "illustration_prompt": "Ashort wooden log with a carved hole, gold coins and a rolled letter beside it on a workbench; no people."
+    },
+    {
+      "page_number": 8,
+      "text": "\"O Allah,\" he said, \"I tried to find a boat, and I could not. I leave this money with You.\"",
+      "illustration_prompt": "The man in the orange tunic kneeling at the edge of the sea at dusk with both hands open in prayer, a wooden log beside him."
+    },
+    {
+      "page_number": 9,
+      "text": "He put the wood into the sea, and the waves carried it away. And he kept on looking for a boat.",
+      "illustration_prompt": "Awooden log floating far out on dark blue waves under stars; no people."
+    },
+    {
+      "page_number": 10,
+      "text": "On the other side, the lender went to look for a ship. He found only a piece of wood, so he took it home for the fire.",
+      "illustration_prompt": "An older man in a purple robe and white turban picking up a wooden log on a sandy beach. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 11,
+      "text": "When he cut it open, there was the money, and the letter! Later the man came by boat with a thousand more coins. \"Keep them,\" said the lender. \"Allah has already brought me what you sent.\"",
+      "illustration_prompt": "Awooden log split open on a table with gold coins spilling out and a rolled letter, warm light; no people."
+    },
+    {
+      "page_number": 12,
+      "text": "He did all he could, and he trusted Allah with the rest. Is there something you would like to leave with Allah tonight?",
+      "illustration_prompt": "Calm sea at night with a path of moonlight on the water; no people."
+    }
+  ]
+}

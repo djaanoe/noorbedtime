@@ -1,0 +1,74 @@
+{
+  "title": "Abu Umayr and His Little Bird",
+  "slug": "abu-umayr-and-his-little-bird",
+  "age_tier": "little_stars",
+  "age_range": "3-5",
+  "reading_time_minutes": 5,
+  "category": "islamic_history",
+  "source_reference": "Sahih al-Bukhari 6203 and 6129",
+  "source_detail": "Prophet Muhammad ﷺ and a small boy in Madinah",
+  "theme": "kindness",
+  "description": "A little boy has a little bird, and the Prophet always remembers to ask about it. For ages 3 to 5.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Tweet, tweet! Who is that?",
+      "illustration_prompt": "One small round brown and red bird on a branch, singing; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 2,
+      "text": "Long ago in Madinah, there was a very little boy.",
+      "illustration_prompt": "Atiny boy in a yellow tunic and a small white cap, seen only from behind, the face not visible, standing in the doorway of a mud-brick house. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 3,
+      "text": "People called him Abu Umayr. That is a big name for a small boy!",
+      "illustration_prompt": "Atiny boy in a yellow tunic and a small white cap, seen only from behind, the face not visible, wearing big grown-up sandals in a sunny courtyard. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 4,
+      "text": "Abu Umayr had a little bird, and he loved to play with it.",
+      "illustration_prompt": "Atiny boy in a yellow tunic and a small white cap, seen only from behind, the face not visible, crouching beside a small brown and red bird on the ground. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 5,
+      "text": "Hop, hop, hop, went the little bird.",
+      "illustration_prompt": "Asmall brown and red bird hopping across a woven mat, tiny footprints in the sand; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 6,
+      "text": "The Prophet Muhammad ﷺ used to visit the family.",
+      "illustration_prompt": "An open wooden door in a mud-brick wall with warm sunlight streaming in onto a clean mat; no people."
+    },
+    {
+      "page_number": 7,
+      "text": "He was the kindest of all people.",
+      "illustration_prompt": "Asunny courtyard with a date palm, flowers and a clay jar, soft golden light; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 8,
+      "text": "Was he too busy for a little boy? No! He talked and joked with the children too.",
+      "illustration_prompt": "Three small children in bright long tunics, seen only from behind, the face not visible, sitting in a row on a mat in a sunny courtyard. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 9,
+      "text": "\"O Abu Umayr!\" he would say. \"What did the little bird do?\"",
+      "illustration_prompt": "Asmall brown and red bird tilting its head, sitting on the edge of a clay bowl; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 10,
+      "text": "He knew the boy's name. He knew about the bird. He remembered.",
+      "illustration_prompt": "Atiny boy in a yellow tunic and a small white cap, seen only from behind, the face not visible, holding a small brown and red bird gently in both hands at sunset."
+    },
+    {
+      "page_number": 11,
+      "text": "Then it was time to pray, and the family stood in a row behind him.",
+      "illustration_prompt": "Aclean woven mat rolled out in a simple mud-brick room, sunlight falling across it; no people."
+    },
+    {
+      "page_number": 12,
+      "text": "Who do you know who is very small? What could you ask them about tomorrow?",
+      "illustration_prompt": "Asmall brown and red bird asleep on a branch outside a window at night, the moon above; no people."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "title": "The Long Sujood",
+  "slug": "the-long-sujood",
+  "age_tier": "little_stars",
+  "age_range": "3-5",
+  "reading_time_minutes": 5,
+  "category": "daily_life",
+  "source_reference": "Sunan an-Nasa'i 1141 (sahih)",
+  "source_detail": "Prophet Muhammad ﷺ and his little grandson",
+  "theme": "kindness",
+  "description": "Why is the prayer taking so long? Because a little boy has climbed onto his grandfather's back. For ages 3 to 5.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Do you like to climb on someone's back?",
+      "illustration_prompt": "Alittle wooden toy camel with a tiny toy rider on a rug; no people."
+    },
+    {
+      "page_number": 2,
+      "text": "One night, the Prophet Muhammad ﷺ came to the mosque to pray with everyone.",
+      "illustration_prompt": "Asimple ancient mosque of mud brick with a flat palm roof at night, warm lamplight in the doorway; no people."
+    },
+    {
+      "page_number": 3,
+      "text": "He was carrying his little grandson.",
+      "illustration_prompt": "Tiny sandals and big sandals side by side on a stone step in the moonlight; no people."
+    },
+    {
+      "page_number": 4,
+      "text": "He put the boy down, and the prayer began.",
+      "illustration_prompt": "Rows of men in long robes and head cloths, seen only from behind, the face not visible, standing in prayer in a room with palm trunk pillars and oil lamps."
+    },
+    {
+      "page_number": 5,
+      "text": "They all bowed down with their heads on the ground. This is called sujood.",
+      "illustration_prompt": "Rows of people in long robes, seen only from behind, the face not visible, with their foreheads on the ground in prayer, soft lamplight."
+    },
+    {
+      "page_number": 6,
+      "text": "They waited. And waited. It was such a long sujood!",
+      "illustration_prompt": "An oil lamp burning quietly beside a palm trunk pillar, stars in the window; no people."
+    },
+    {
+      "page_number": 7,
+      "text": "One man peeked up. What did he see?",
+      "illustration_prompt": "Moonlight and warm lamplight falling across an empty woven prayer mat; no people."
+    },
+    {
+      "page_number": 8,
+      "text": "The little boy was sitting on the Prophet's back!",
+      "illustration_prompt": "Awooden toy camel with a little toy rider on its back, glowing in warm lamplight; no people."
+    },
+    {
+      "page_number": 9,
+      "text": "After the prayer, people asked, \"Did something happen? It took so long.\"",
+      "illustration_prompt": "Several men in long robes and head cloths, seen only from behind, the face not visible, sitting on mats in a lamplit room with palm trunk pillars."
+    },
+    {
+      "page_number": 10,
+      "text": "\"Nothing happened,\" he said. \"My little boy was riding on my back, and I did not want to hurry him until he had finished.\"",
+      "illustration_prompt": "Warm golden light glowing from the doorway of a simple mud-brick building at night, stars above; no people."
+    },
+    {
+      "page_number": 11,
+      "text": "He was that gentle with children, even in the middle of a prayer.",
+      "illustration_prompt": "Atiny pair of sandals on a mat, a soft blanket folded beside them, lamplight; no people."
+    },
+    {
+      "page_number": 12,
+      "text": "Climb up for a cuddle! Then it is time to sleep.",
+      "illustration_prompt": "Acosy bedroom at night with a small warm lamp and a crescent moon in the window; no people."
+    }
+  ]
+}

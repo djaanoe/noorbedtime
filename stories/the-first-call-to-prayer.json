@@ -1,0 +1,74 @@
+{
+  "title": "The First Call to Prayer",
+  "slug": "the-first-call-to-prayer",
+  "age_tier": "rising_moons",
+  "age_range": "6-8",
+  "reading_time_minutes": 5,
+  "category": "islamic_history",
+  "source_reference": "Sunan Abi Dawud 498 and 499, Sahih al-Bukhari 604",
+  "source_detail": "How the adhan began in Madinah, with Bilal",
+  "theme": "unity",
+  "description": "How do you tell a whole town that it is time to pray? A dream, and a man named Bilal with a beautiful voice.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "How would you tell a whole town that it is time for something?",
+      "illustration_prompt": "An ancient town of mud-brick houses among date palms seen from above in early morning; no people. All the houses are plain flat-roofed mud-brick houses."
+    },
+    {
+      "page_number": 2,
+      "text": "When the Muslims first came to Madinah, there was no call to prayer. They had to guess the time.",
+      "illustration_prompt": "Afew men in long robes and head cloths, seen only from behind, the face not visible, looking up at the sun beside a simple mud-brick wall. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 3,
+      "text": "They sat together to think of a way.",
+      "illustration_prompt": "Acircle of men in long robes and head cloths, all seen from behind or above, sitting on mats under a palm-branch roof."
+    },
+    {
+      "page_number": 4,
+      "text": "\"Raise a flag!\" said some. \"Blow a horn!\" \"Ring a bell!\"",
+      "illustration_prompt": "Aplain blue flag, a curved ram's horn and a small brass bell lying side by side on a woven mat; no people."
+    },
+    {
+      "page_number": 5,
+      "text": "None of them felt right. A man named Abdullah ibn Zayd went home, still thinking about it.",
+      "illustration_prompt": "Aman in a long blue robe and head cloth, seen only from behind, the face not visible, walking home along a narrow lane between mud-brick houses at dusk."
+    },
+    {
+      "page_number": 6,
+      "text": "That night, in a dream, someone taught him words to call.",
+      "illustration_prompt": "Asleeping mat by a window at night, soft swirls of golden light and stars drifting in; no people."
+    },
+    {
+      "page_number": 7,
+      "text": "\"Allah is the Greatest! Allah is the Greatest! Come to prayer! Come to success!\"",
+      "illustration_prompt": "Golden light spreading like ripples across a deep blue night sky over a sleeping town; no people. All the houses are plain flat-roofed mud-brick houses."
+    },
+    {
+      "page_number": 8,
+      "text": "In the morning he told the Prophet ﷺ, who said, \"It is a true dream.\"",
+      "illustration_prompt": "Bright morning light over the courtyard of a simple ancient mosque of mud brick with palm trunk pillars; no people."
+    },
+    {
+      "page_number": 9,
+      "text": "\"Teach the words to Bilal,\" said the Prophet ﷺ. \"His voice is louder than yours.\"",
+      "illustration_prompt": "Two men in long robes and head cloths, seen only from behind, the face not visible, one in blue and one in white, standing side by side in a sunny courtyard."
+    },
+    {
+      "page_number": 10,
+      "text": "So Bilal stood up and called. His voice went out over the rooftops.",
+      "illustration_prompt": "Aman in a long white robe and head cloth, seen only from behind, the face not visible, standing on a high wall at dawn, calling out over ancient rooftops and palm trees."
+    },
+    {
+      "page_number": 11,
+      "text": "Umar heard it in his house. He came hurrying out, his cloak trailing behind him. \"I saw the same dream!\" he said.",
+      "illustration_prompt": "Aman in a long brown robe, seen only from behind, the face not visible, hurrying down a lane, his cloak trailing on the ground behind him."
+    },
+    {
+      "page_number": 12,
+      "text": "Today, those same words are called all over the world. Where do you hear the adhan?",
+      "illustration_prompt": "Dawn over a wide landscape of many small towns, soft golden light rising; no people."
+    }
+  ]
+}

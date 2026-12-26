@@ -1,0 +1,74 @@
+{
+  "title": "The Lamp That Went Out",
+  "slug": "the-lamp-that-went-out",
+  "age_tier": "rising_moons",
+  "age_range": "6-8",
+  "reading_time_minutes": 5,
+  "category": "islamic_history",
+  "source_reference": "Sahih al-Bukhari 3798, Quran 59:9",
+  "source_detail": "A family of the Ansar and their hungry guest",
+  "theme": "hospitality",
+  "description": "A hungry guest, a little food, and a lamp that goes out on purpose. The true story of a very kind family in Madinah.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "What do you do when a guest comes and there is only a little food?",
+      "illustration_prompt": "Asingle small loaf of bread on a plate on a low table; no people."
+    },
+    {
+      "page_number": 2,
+      "text": "One day, a hungry man came to the Prophet ﷺ.",
+      "illustration_prompt": "Atraveller in a dusty robe with a small bundle, seen only from behind, the face not visible, arriving at an ancient town at sunset. All the houses are plain flat-roofed mud-brick houses."
+    },
+    {
+      "page_number": 3,
+      "text": "The Prophet ﷺ sent someone to ask at home for food. There was nothing there but water.",
+      "illustration_prompt": "One clay jug of water and an empty shelf in a simple mud-brick room; no people."
+    },
+    {
+      "page_number": 4,
+      "text": "\"Who will take this guest home?\" he asked. \"I will,\" said a man of the Ansar.",
+      "illustration_prompt": "Two men in long robes and head cloths, seen only from behind, the face not visible, walking together down a lane at dusk toward a small house with a lit window."
+    },
+    {
+      "page_number": 5,
+      "text": "At home, his wife whispered, \"We have only the children's supper.\"",
+      "illustration_prompt": "Asmall pot and one plate of food beside a clay oven in a tiny kitchen, warm light; no people."
+    },
+    {
+      "page_number": 6,
+      "text": "So they made a plan. She got the food ready, lit the lamp, and put the children to bed.",
+      "illustration_prompt": "Two small children asleep under a woven blanket, a woman in a long robe and full head cover, seen only from behind, the face not visible, tucking them in."
+    },
+    {
+      "page_number": 7,
+      "text": "They put the food in front of the guest. Then she got up, as if to fix the lamp.",
+      "illustration_prompt": "Awoman's hand with a long sleeve reaching toward a small clay oil lamp on a shelf; no face."
+    },
+    {
+      "page_number": 8,
+      "text": "Poof! It was dark.",
+      "illustration_prompt": "Asmall clay oil lamp just gone out, a thin curl of smoke rising, blue moonlight in a dark room; no people."
+    },
+    {
+      "page_number": 9,
+      "text": "In the dark, the two of them pretended to eat. The guest ate well and never knew.",
+      "illustration_prompt": "Dark silhouettes of three people sitting around a low table in blue moonlight, only shapes visible."
+    },
+    {
+      "page_number": 10,
+      "text": "The family went to bed hungry.",
+      "illustration_prompt": "Aquiet mud-brick house under a sky full of bright stars, its window dark; no people."
+    },
+    {
+      "page_number": 11,
+      "text": "In the morning, the Prophet ﷺ told them that Allah was pleased with what they did that night.",
+      "illustration_prompt": "Bright golden sunrise over a small mud-brick house and palm trees, birds flying; no people."
+    },
+    {
+      "page_number": 12,
+      "text": "The Quran praises people who give to others even when they need it themselves. Who could you put first tomorrow?",
+      "illustration_prompt": "One small clay lamp glowing warmly again on a window ledge at night; no people."
+    }
+  ]
+}

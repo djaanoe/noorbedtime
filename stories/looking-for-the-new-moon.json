@@ -1,0 +1,74 @@
+{
+  "title": "Looking for the New Moon",
+  "slug": "looking-for-the-new-moon",
+  "age_tier": "little_stars",
+  "age_range": "3-5",
+  "reading_time_minutes": 5,
+  "category": "quran_inspired",
+  "source_reference": "Quran 2:185, 2:189, Sahih al-Bukhari 1909",
+  "source_detail": "How the month of Ramadan begins and ends",
+  "theme": "wonder",
+  "description": "Everyone looks up. Is that the new moon? A first story for ages 3 to 5 about how Ramadan begins.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Look up! What can you see in the sky tonight?",
+      "illustration_prompt": "Awide evening sky turning from orange to deep blue above quiet rooftops; no people."
+    },
+    {
+      "page_number": 2,
+      "text": "The sun has gone to bed. The family climbs up to the roof.",
+      "illustration_prompt": "The family climbing up a small staircase onto a flat rooftop at dusk."
+    },
+    {
+      "page_number": 3,
+      "text": "They are looking for something thin and bright. They are looking for the new moon.",
+      "illustration_prompt": "The girl on her father's shoulders pointing up at the evening sky, the boy shading his eyes with his hand."
+    },
+    {
+      "page_number": 4,
+      "text": "Sometimes the moon is big and round.",
+      "illustration_prompt": "One big round full moon over calm hills; no people."
+    },
+    {
+      "page_number": 5,
+      "text": "Sometimes it is a little curve, like a smile.",
+      "illustration_prompt": "One very thin crescent moon low in a deep blue sky above palm trees; no people."
+    },
+    {
+      "page_number": 6,
+      "text": "People asked about the new moons. Allah said they help us count time.",
+      "illustration_prompt": "Arow of moon shapes in a night sky, growing from thin crescent to half moon to full moon; no people."
+    },
+    {
+      "page_number": 7,
+      "text": "The Prophet ﷺ said to start fasting when we see the crescent of Ramadan.",
+      "illustration_prompt": "Close view of a thin golden crescent moon shining between two dark blue clouds; no people."
+    },
+    {
+      "page_number": 8,
+      "text": "But what if there are clouds?",
+      "illustration_prompt": "Big soft grey-blue clouds covering the whole evening sky above rooftops; no people."
+    },
+    {
+      "page_number": 9,
+      "text": "Then we wait. We count thirty days of the month before, and then we begin.",
+      "illustration_prompt": "The boy and the mother sitting at a table putting thirty small round pebbles in neat rows."
+    },
+    {
+      "page_number": 10,
+      "text": "There it is! Ramadan is here, the month when the Quran was sent down.",
+      "illustration_prompt": "The family on the rooftop hugging happily, a thin crescent moon in the sky above them."
+    },
+    {
+      "page_number": 11,
+      "text": "At the end of Ramadan, we look up again. A new moon means the fasting is done.",
+      "illustration_prompt": "The boy and the girl at an open window at dusk looking out at a thin crescent moon."
+    },
+    {
+      "page_number": 12,
+      "text": "Allah made the moon to help us. Can you find it from your window?",
+      "illustration_prompt": "Abedroom window at night with a thin crescent moon outside and a small lamp on the sill; no people."
+    }
+  ]
+}

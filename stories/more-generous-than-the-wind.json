@@ -1,0 +1,74 @@
+{
+  "title": "More Generous Than the Wind",
+  "slug": "more-generous-than-the-wind",
+  "age_tier": "rising_moons",
+  "age_range": "6-8",
+  "reading_time_minutes": 5,
+  "category": "islamic_history",
+  "source_reference": "Sahih al-Bukhari 1902, Quran 2:185",
+  "source_detail": "Prophet Muhammad ﷺ and the angel Jibril in Ramadan",
+  "theme": "generosity",
+  "description": "Every night in Ramadan, the angel Jibril came to the Prophet, and they read the Quran together. Then something beautiful happened.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Close your eyes and think of the wind. Where does it go?",
+      "illustration_prompt": "Agentle wind bending the leaves of tall palm trees under a blue sky; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 2,
+      "text": "The wind does not choose one house. It blows over every roof and every field.",
+      "illustration_prompt": "Wind flowing in soft curved lines over a small ancient town and green fields; no people. All the houses are plain flat-roofed mud-brick houses. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 3,
+      "text": "Sometimes it brings rain, and dry ground turns green.",
+      "illustration_prompt": "Rain clouds blown over dry hills, with fresh green grass and small flowers growing below; no people."
+    },
+    {
+      "page_number": 4,
+      "text": "Long ago in Madinah, there was someone even more generous than that wind.",
+      "illustration_prompt": "An ancient oasis town with many date palms at golden sunset; no people. All the houses are plain flat-roofed mud-brick houses."
+    },
+    {
+      "page_number": 5,
+      "text": "It was the Prophet Muhammad ﷺ. He was the most generous of all people.",
+      "illustration_prompt": "Asimple wooden door left wide open in a mud-brick wall, warm light spilling out onto the path; no people."
+    },
+    {
+      "page_number": 6,
+      "text": "And in Ramadan, he gave even more.",
+      "illustration_prompt": "Baskets full of dates, bread and grain set out on a mat under a thin crescent moon; no people."
+    },
+    {
+      "page_number": 7,
+      "text": "Ramadan is the month when the Quran was sent down, to guide people.",
+      "illustration_prompt": "Anight sky full of stars with a soft beam of golden light coming down over dark mountains; no people."
+    },
+    {
+      "page_number": 8,
+      "text": "Every night in Ramadan, the angel Jibril came to the Prophet ﷺ.",
+      "illustration_prompt": "Asmall mud-brick house at night with bright soft golden light glowing from its window, stars above; no people."
+    },
+    {
+      "page_number": 9,
+      "text": "They went through the Quran together, night after night, until the month was over.",
+      "illustration_prompt": "Sheets of old parchment and a small oil lamp on a low wooden stand in a quiet room at night; no people."
+    },
+    {
+      "page_number": 10,
+      "text": "After those nights, his kindness was faster than the wind.",
+      "illustration_prompt": "Aswift wind carrying golden leaves over an ancient town at sunrise; no people. All the houses are plain flat-roofed mud-brick houses."
+    },
+    {
+      "page_number": 11,
+      "text": "Reading the Quran and being generous belong together in Ramadan.",
+      "illustration_prompt": "Aclosed book with a plain green cover on a wooden stand, beside a bowl of dates ready to share; no people."
+    },
+    {
+      "page_number": 12,
+      "text": "What could you give tomorrow? It can be small, like a date or a smile.",
+      "illustration_prompt": "Acosy bedroom at night with a small warm lamp and a crescent moon in the window; no people."
+    }
+  ]
+}

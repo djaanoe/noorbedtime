@@ -1,0 +1,74 @@
+{
+  "title": "The Little Meal That Fed Everyone",
+  "slug": "the-little-meal-that-fed-everyone",
+  "age_tier": "rising_moons",
+  "age_range": "6-8",
+  "reading_time_minutes": 5,
+  "category": "islamic_history",
+  "source_reference": "Sahih al-Bukhari 4101 and 4102",
+  "source_detail": "Jabir and his wife during the digging of the trench",
+  "theme": "generosity",
+  "description": "Jabir has a small pot of food, enough for a few people. Then the whole hungry camp comes to eat.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "How many people can one pot of food feed?",
+      "illustration_prompt": "Asmall clay cooking pot beside a tiny pile of barley grains; no people."
+    },
+    {
+      "page_number": 2,
+      "text": "The Muslims in Madinah were digging a long trench to keep their town safe.",
+      "illustration_prompt": "Along trench being dug in sandy ground outside an ancient town, a few men in robes and head cloths, seen only from behind, the face not visible, with shovels and baskets. It is bright daytime: light blue sky, strong sunshine, short shadows. All the houses are plain flat-roofed mud-brick houses."
+    },
+    {
+      "page_number": 3,
+      "text": "It was hard work, and there was no food. They had not eaten for three days.",
+      "illustration_prompt": "Shovels and empty baskets lying on a mound of earth beside a trench at sunset; no people."
+    },
+    {
+      "page_number": 4,
+      "text": "A man named Jabir saw how hungry the Prophet ﷺ was. He hurried home.",
+      "illustration_prompt": "Aman in a long rust-coloured robe and a cream head cloth, seen only from behind, the face not visible, hurrying along a sandy path toward a small mud-brick house. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 5,
+      "text": "\"Do we have anything to eat?\" he asked his wife. They had a little barley and one young goat.",
+      "illustration_prompt": "Asmall leather bag of barley on a table in a simple kitchen; no people."
+    },
+    {
+      "page_number": 6,
+      "text": "She ground the barley and made dough. Soon the pot was cooking.",
+      "illustration_prompt": "Close view of two hands with long sleeves kneading dough on a wooden board, a clay pot steaming behind; no face."
+    },
+    {
+      "page_number": 7,
+      "text": "Jabir spoke quietly to the Prophet ﷺ. \"We have a little food. Please come, with one or two others.\"",
+      "illustration_prompt": "Aman in a long rust-coloured robe and a cream head cloth, seen only from behind, the face not visible, standing at the edge of a long trench at golden hour."
+    },
+    {
+      "page_number": 8,
+      "text": "But the Prophet ﷺ called out to everyone, \"Jabir has made a meal. Come!\"",
+      "illustration_prompt": "Avery long line of men in long robes and head cloths, seen only from behind, the face not visible, walking toward a small mud-brick house with smoke rising from its chimney. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 9,
+      "text": "So many people! And only one pot. The Prophet ﷺ asked Allah to bless the food.",
+      "illustration_prompt": "One clay pot on a fire with soft golden light glowing above it; no people."
+    },
+    {
+      "page_number": 10,
+      "text": "He broke the bread, put meat on it, and gave it to them. He kept on giving until everyone was full.",
+      "illustration_prompt": "Many hands with long sleeves reaching out to share flat bread and bowls of stew on a cloth; no faces."
+    },
+    {
+      "page_number": 11,
+      "text": "They all ate. And the pot was still bubbling, as if nobody had touched it!",
+      "illustration_prompt": "Aclay pot full to the top and still bubbling over a fire, a big stack of flat bread beside it; no people."
+    },
+    {
+      "page_number": 12,
+      "text": "\"Eat,\" he told Jabir's wife, \"and give some to others too.\" Who would you like to share a meal with?",
+      "illustration_prompt": "Abowl of warm stew and flat bread on a window ledge in the evening, stars outside; no people."
+    }
+  ]
+}

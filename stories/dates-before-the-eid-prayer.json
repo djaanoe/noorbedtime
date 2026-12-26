@@ -1,0 +1,74 @@
+{
+  "title": "Dates Before the Eid Prayer",
+  "slug": "dates-before-the-eid-prayer",
+  "age_tier": "little_stars",
+  "age_range": "3-5",
+  "reading_time_minutes": 5,
+  "category": "daily_life",
+  "source_reference": "Sahih al-Bukhari 953, 986 and 1503",
+  "source_detail": "The morning of Eid al-Fitr, with Quran 2:185",
+  "theme": "gratitude",
+  "description": "Ramadan is over and it is Eid! Dates first, then the prayer, then a new way home. For ages 3 to 5.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Wake up! Today is Eid.",
+      "illustration_prompt": "The girl sitting up in bed with a big smile as sunlight comes through the window."
+    },
+    {
+      "page_number": 2,
+      "text": "The fasting is finished. We say \"Allahu Akbar\" and thank Allah.",
+      "illustration_prompt": "The family standing together at an open window, smiling at a golden sunrise."
+    },
+    {
+      "page_number": 3,
+      "text": "First, there is something to give.",
+      "illustration_prompt": "Aneat cloth bag of grain and a basket of dates by the front door; no people."
+    },
+    {
+      "page_number": 4,
+      "text": "Before the prayer, every family gives food, so others can have a happy Eid too.",
+      "illustration_prompt": "The boy and the father handing a bag of food to a neighbour, seen only from behind, the face not visible, at an open door in the morning."
+    },
+    {
+      "page_number": 5,
+      "text": "Now, a little breakfast. The Prophet ﷺ ate some dates before he went out to pray.",
+      "illustration_prompt": "Close view of a pretty blue bowl of brown dates on a white cloth in morning light; no people."
+    },
+    {
+      "page_number": 6,
+      "text": "He ate an odd number. One, two, three!",
+      "illustration_prompt": "Exactly three brown dates in a row on a small white plate; no people."
+    },
+    {
+      "page_number": 7,
+      "text": "Then off we go, all together.",
+      "illustration_prompt": "The family walking hand in hand down a sunny street with trees. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 8,
+      "text": "So many people! Everyone stands in rows to pray.",
+      "illustration_prompt": "Many people in colourful clean clothes, seen only from behind, the face not visible, standing in neat rows on a wide green field under a morning sky."
+    },
+    {
+      "page_number": 9,
+      "text": "When it is time to go home, the Prophet ﷺ took a different road.",
+      "illustration_prompt": "Afork where one path splits into two sunny paths, one past a big tree and one past flowers; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 10,
+      "text": "What will we see on the new way? A cat! A garden! More people to greet!",
+      "illustration_prompt": "The boy and the girl waving happily at a small orange cat on a garden wall, the parents behind them. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 11,
+      "text": "At home, we eat, and we share.",
+      "illustration_prompt": "The family sitting around a table with bread, fruit and a bowl of dates, laughing."
+    },
+    {
+      "page_number": 12,
+      "text": "Thank You, Allah, for Ramadan and for Eid. What was your favourite part?",
+      "illustration_prompt": "The girl asleep in bed holding a small date box, the mother beside her, moonlight in the window."
+    }
+  ]
+}

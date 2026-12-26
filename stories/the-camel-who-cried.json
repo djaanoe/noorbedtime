@@ -1,0 +1,74 @@
+{
+  "title": "The Camel Who Cried",
+  "slug": "the-camel-who-cried",
+  "age_tier": "little_stars",
+  "age_range": "3-5",
+  "reading_time_minutes": 5,
+  "category": "islamic_history",
+  "source_reference": "Sunan Abi Dawud 2549 (sahih)",
+  "source_detail": "Prophet Muhammad ﷺ and a tired camel in Madinah",
+  "theme": "compassion",
+  "description": "A tired, hungry camel cries when it sees the Prophet. A short true hadith story about caring for animals.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Can an animal feel sad?",
+      "illustration_prompt": "Abrown camel standing alone under a palm tree with its head hanging low. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 2,
+      "text": "In a garden in Madinah, there lived a camel.",
+      "illustration_prompt": "Agreen walled garden full of date palms with a brown camel in the middle. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 3,
+      "text": "Every day it carried heavy loads.",
+      "illustration_prompt": "Abrown camel walking along a path with very big heavy sacks piled on its back. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 4,
+      "text": "It was tired. And it did not get enough to eat.",
+      "illustration_prompt": "Athin brown camel looking at an empty wooden food trough."
+    },
+    {
+      "page_number": 5,
+      "text": "One day, the Prophet Muhammad ﷺ came into the garden.",
+      "illustration_prompt": "An open wooden gate in a garden wall with warm golden sunlight pouring in; no people."
+    },
+    {
+      "page_number": 6,
+      "text": "When the camel saw him, it made a sad, soft sound. Tears ran from its eyes.",
+      "illustration_prompt": "Close view of a brown camel's gentle face with tears rolling from its big eyes."
+    },
+    {
+      "page_number": 7,
+      "text": "The Prophet ﷺ went to it and stroked its head. The camel grew quiet.",
+      "illustration_prompt": "Abrown camel with closed eyes and a calm happy face, soft golden light around its head."
+    },
+    {
+      "page_number": 8,
+      "text": "\"Whose camel is this?\" he asked.",
+      "illustration_prompt": "Abrown camel standing in a garden, a trail of big round footprints behind it on the sand. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 9,
+      "text": "A young man came. \"It is mine,\" he said.",
+      "illustration_prompt": "Ayoung man in a long green robe and head cloth, seen only from behind, the face not visible, standing in front of a brown camel in a palm garden. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 10,
+      "text": "\"Allah gave you this animal to care for,\" said the Prophet ﷺ. \"It told me that you keep it hungry and make it work too hard.\"",
+      "illustration_prompt": "Heavy sacks lying on the ground beside a resting brown camel in the shade of palms. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 11,
+      "text": "Animals cannot use words like ours. So we look, we listen, and we take care of them.",
+      "illustration_prompt": "Abrown camel happily eating fresh green leaves from a full wooden trough. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 12,
+      "text": "Good night, camel. How can we tell when an animal needs help?",
+      "illustration_prompt": "Abrown camel sleeping peacefully under palm trees and stars."
+    }
+  ]
+}

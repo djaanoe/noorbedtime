@@ -1,0 +1,74 @@
+{
+  "title": "The One Who Cleaned the Mosque",
+  "slug": "the-one-who-cleaned-the-mosque",
+  "age_tier": "rising_moons",
+  "age_range": "6-8",
+  "reading_time_minutes": 5,
+  "category": "islamic_history",
+  "source_reference": "Sahih al-Bukhari 458",
+  "source_detail": "Someone the Prophet did not forget",
+  "theme": "respect",
+  "description": "Someone sweeps the mosque every day, and hardly anyone notices. But the Prophet notices when they are gone.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Who keeps the places you love clean?",
+      "illustration_prompt": "Aclean sunny courtyard with a few palm leaves on the ground; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 2,
+      "text": "In Madinah, the Prophet's mosque was simple. It had walls of mud brick and a roof of palm branches.",
+      "illustration_prompt": "Asimple ancient mosque courtyard with mud-brick walls, palm trunk pillars and a flat roof of palm branches; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 3,
+      "text": "Dust blew in. Leaves fell down.",
+      "illustration_prompt": "Wind blowing dust and dry palm leaves across a courtyard floor; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 4,
+      "text": "There was someone who swept it clean.",
+      "illustration_prompt": "Awoman in a long loose brown robe and a full head cover, seen only from behind, the face not visible, sweeping a courtyard with a palm-leaf broom. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 5,
+      "text": "Swish, swish, swish.",
+      "illustration_prompt": "Close view of a palm-leaf broom sweeping dust on a stone floor, soft curved lines in the dust; no people."
+    },
+    {
+      "page_number": 6,
+      "text": "It was a quiet job. Not many people talked about it.",
+      "illustration_prompt": "Awoman in a long loose brown robe and a full head cover, seen only from behind, the face not visible, alone in a big empty courtyard at sunset with a broom."
+    },
+    {
+      "page_number": 7,
+      "text": "Then one day, the Prophet ﷺ did not see her. \"Where is she?\" he asked.",
+      "illustration_prompt": "Apalm-leaf broom lying alone on the floor of an empty courtyard, a few leaves around it; no people."
+    },
+    {
+      "page_number": 8,
+      "text": "People told him that she had died.",
+      "illustration_prompt": "Asoft pink and gold evening sky with a few birds flying away over palm trees; no people."
+    },
+    {
+      "page_number": 9,
+      "text": "\"Why did you not tell me?\" he said. \"Show me where her grave is.\"",
+      "illustration_prompt": "Aquiet path leading out of an ancient town toward a small hill at golden hour; no people. All the houses are plain flat-roofed mud-brick houses."
+    },
+    {
+      "page_number": 10,
+      "text": "He went there, and he prayed for her.",
+      "illustration_prompt": "Apeaceful grassy hill with small white flowers and a few plain stones in warm golden light; no people."
+    },
+    {
+      "page_number": 11,
+      "text": "No kind job is too small. The Prophet ﷺ cared about the person who did it.",
+      "illustration_prompt": "Sunlight shining on a perfectly clean courtyard floor, a broom standing neatly by the wall; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 12,
+      "text": "Who does quiet work for you? How could you thank them tomorrow?",
+      "illustration_prompt": "Acosy bedroom at night with a small warm lamp and a crescent moon in the window; no people."
+    }
+  ]
+}

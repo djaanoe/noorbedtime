@@ -1,0 +1,74 @@
+{
+  "title": "Eat What Is Near You",
+  "slug": "eat-what-is-near-you",
+  "age_tier": "little_stars",
+  "age_range": "3-5",
+  "reading_time_minutes": 5,
+  "category": "daily_life",
+  "source_reference": "Sahih al-Bukhari 5376",
+  "source_detail": "Umar ibn Abi Salamah, a boy in the Prophet's home",
+  "theme": "respect",
+  "description": "A little boy's hand goes all around the dish. The Prophet teaches him three small things he never forgets.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Is it dinner time? What is on the table?",
+      "illustration_prompt": "Abig round dish of rice and meat on a cloth with bread and a jug of water; no people."
+    },
+    {
+      "page_number": 2,
+      "text": "Long ago in Madinah, a boy named Umar lived in the Prophet's home.",
+      "illustration_prompt": "Asmall boy in an orange tunic and a white cap, seen only from behind, the face not visible, standing at the door of a mud-brick house. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 3,
+      "text": "At meal time, everyone ate from one big dish.",
+      "illustration_prompt": "Several hands with long sleeves around one big round clay dish of food on a cloth; no faces."
+    },
+    {
+      "page_number": 4,
+      "text": "Umar's hand went here. Umar's hand went there. It went all around the dish!",
+      "illustration_prompt": "One small child's hand with an orange sleeve reaching far across a big round dish of food; no face."
+    },
+    {
+      "page_number": 5,
+      "text": "Was the Prophet ﷺ angry? The boy tells us only what he said.",
+      "illustration_prompt": "Soft golden light over a round dish of food and warm bread on a cloth; no people."
+    },
+    {
+      "page_number": 6,
+      "text": "\"Young man, say the name of Allah.\" Bismillah!",
+      "illustration_prompt": "Steam rising from a warm dish of food in golden light; no people."
+    },
+    {
+      "page_number": 7,
+      "text": "\"Eat with your right hand.\"",
+      "illustration_prompt": "One small child's right hand with an orange sleeve holding a piece of bread; no face."
+    },
+    {
+      "page_number": 8,
+      "text": "\"And eat from what is near you.\"",
+      "illustration_prompt": "One small child's hand with an orange sleeve taking food from the near edge of a big round dish; no face."
+    },
+    {
+      "page_number": 9,
+      "text": "Three little things. Can you count them on your fingers?",
+      "illustration_prompt": "One small child's hand holding up three fingers against a plain warm background; no face."
+    },
+    {
+      "page_number": 10,
+      "text": "Umar remembered them every time he ate, even when he was all grown up.",
+      "illustration_prompt": "Atall grown man in a long orange robe and white head cloth, seen only from behind, the face not visible, sitting down at a cloth with a dish of food."
+    },
+    {
+      "page_number": 11,
+      "text": "Good manners make a meal nice for everyone.",
+      "illustration_prompt": "Aclean empty round dish with a few crumbs of bread on a cloth; no people."
+    },
+    {
+      "page_number": 12,
+      "text": "What will we remember to say before breakfast tomorrow?",
+      "illustration_prompt": "Abowl and a spoon waiting on a kitchen table at night, moonlight in the window; no people."
+    }
+  ]
+}

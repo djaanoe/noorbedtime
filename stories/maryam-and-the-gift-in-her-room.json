@@ -1,0 +1,74 @@
+{
+  "title": "Maryam and the Gift in Her Room",
+  "slug": "maryam-and-the-gift-in-her-room",
+  "age_tier": "rising_moons",
+  "age_range": "6-8",
+  "reading_time_minutes": 5,
+  "category": "quran_inspired",
+  "source_reference": "Quran 3:35-37",
+  "source_detail": "Maryam as a girl, in the care of Prophet Zakariya",
+  "theme": "trust",
+  "description": "Every time Zakariya visits Maryam in her prayer room, he finds food there. Where does it come from?",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Where does our food come from? Let's hear how a girl named Maryam answered.",
+      "illustration_prompt": "Abowl of colourful fresh fruit on a wooden table in sunlight; no people."
+    },
+    {
+      "page_number": 2,
+      "text": "Before Maryam was born, her mother made a promise. \"My Lord, the child inside me is for Your service.\"",
+      "illustration_prompt": "Awoman in a long robe and full head cover, seen only from behind, the face not visible, standing at an arched window at dawn with open hands raised in prayer."
+    },
+    {
+      "page_number": 3,
+      "text": "The baby came, and it was a girl! \"I have named her Maryam,\" she said.",
+      "illustration_prompt": "Asmall wooden cradle with a white blanket beside a window full of stars; no people."
+    },
+    {
+      "page_number": 4,
+      "text": "She asked Allah to protect Maryam, and the children who would come after her.",
+      "illustration_prompt": "Atiny sleeping baby wrapped all in white blankets, soft golden light all around, only the wrapped blanket visible."
+    },
+    {
+      "page_number": 5,
+      "text": "Allah accepted her prayer and helped Maryam grow up well.",
+      "illustration_prompt": "Agirl in a long loose white robe and a full white head cover, seen only from behind, the face not visible, watering a small tree in a sunny stone courtyard. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 6,
+      "text": "Prophet Zakariya, peace be upon him, took care of her.",
+      "illustration_prompt": "Zakariya walking along a stone corridor with a small oil lamp in his hand."
+    },
+    {
+      "page_number": 7,
+      "text": "Maryam had a quiet place where she used to pray.",
+      "illustration_prompt": "Agirl in a long loose white robe and a full white head cover, seen only from behind, the face not visible, kneeling in prayer on a mat in a small quiet stone room, light falling from a high window."
+    },
+    {
+      "page_number": 8,
+      "text": "Whenever Zakariya came to see her there, he found food beside her.",
+      "illustration_prompt": "Awoven basket of fresh fruit and bread on a stone ledge in a quiet prayer room; no people."
+    },
+    {
+      "page_number": 9,
+      "text": "He was surprised. \"Maryam,\" he asked, \"where does this come from?\"",
+      "illustration_prompt": "Zakariya standing in a doorway of a stone room, one hand raised in wonder, a basket of bright fruit on a ledge in front of him."
+    },
+    {
+      "page_number": 10,
+      "text": "\"It is from Allah,\" she said.",
+      "illustration_prompt": "Abeam of golden light falling from a high window onto a basket of fruit; no people."
+    },
+    {
+      "page_number": 11,
+      "text": "\"Allah gives to whoever He wills, more than anyone can count.\"",
+      "illustration_prompt": "Awide valley of fruit trees, wheat fields and a river under a bright sky; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 12,
+      "text": "Think of something you ate today. Who gave it to us?",
+      "illustration_prompt": "Acosy bedroom at night with a small warm lamp and a crescent moon in the window; no people."
+    }
+  ]
+}

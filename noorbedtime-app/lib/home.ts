@@ -41,6 +41,9 @@ export function getPickerStories(): PickerStory[] {
 
 // Newest prophet stories, in the order they appear on the homepage shelf.
 const NEW_PROPHET_STORIES = [
+  "hajar-and-the-water-of-zamzam",
+  "ibrahim-and-the-cool-fire",
+  "yusuf-and-the-seven-years",
   "yunus-and-the-big-fish",
   "musa-and-the-parting-sea",
   "nuh-and-the-great-ship",
