@@ -28,6 +28,8 @@ const BLOG_STORIES: Record<string, string[]> = {
     "little-ant-big-thank-you",
     "fortress-of-faith",
     "cave-of-courage",
+    "talut-and-the-river",
+    "luqman-teaches-his-son",
   ],
   "muslim-bedtime-routine-for-kids": [
     "dawn-prayer-promise",
@@ -40,12 +42,16 @@ const BLOG_STORIES: Record<string, string[]> = {
     "the-woollen-toys",
     "night-better-than-a-thousand-months",
     "boy-shared-last-date",
+    "looking-for-the-new-moon",
+    "the-gate-called-ar-rayyan",
   ],
   "prophet-muhammad-stories-for-children": [
     "cave-of-courage",
     "prophet-smile",
     "forgotten-well",
     "spider-lesson",
+    "the-camel-who-cried",
+    "one-bowl-of-milk",
   ],
   "islamic-stories-about-gratitude-for-kids": [
     "little-ant-big-thank-you",
@@ -58,12 +64,14 @@ const BLOG_STORIES: Record<string, string[]> = {
     "bird-trust",
     "lion-mercy",
     "twin-butterflies",
+    "looking-for-the-new-moon",
   ],
   "prophet-yusuf-story-for-kids": [
     "light-of-patience-yusuf",
     "well-of-kindness",
     "mender-of-hearts",
     "traveler-thirst",
+    "yusuf-and-the-seven-years",
   ],
 };
 

@@ -1,0 +1,75 @@
+{
+  "title": "The Jar of Gold",
+  "slug": "the-jar-of-gold",
+  "publish_date": "2027-01-20",
+  "age_tier": "rising_moons",
+  "age_range": "6-8",
+  "reading_time_minutes": 5,
+  "category": "character_building",
+  "source_reference": "Sahih al-Bukhari 3472",
+  "source_detail": "Two honest men and a wise judge",
+  "theme": "honesty",
+  "description": "A man finds a jar full of gold in his field. He wants to give it back, but nobody will take it!",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "If you found treasure, what would you do?",
+      "illustration_prompt": "Something golden glinting in freshly dug brown earth; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 2,
+      "text": "The Prophet ﷺ told a story about a man who bought some land.",
+      "illustration_prompt": "The man in the green tunic standing happily at the edge of a brown field with hills behind. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 3,
+      "text": "One day he found a clay jar in the ground. It was full of gold!",
+      "illustration_prompt": "The man in the green tunic kneeling in a field, amazed, brushing soil from a clay jar full of gold coins. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 4,
+      "text": "He did not hide it. He carried it to the man who had sold him the land.",
+      "illustration_prompt": "The man in the green tunic carrying a heavy clay jar along a country path. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 5,
+      "text": "\"Take your gold,\" he said. \"I bought the land from you. I did not buy the gold.\"",
+      "illustration_prompt": "The man in the green tunic holding out a clay jar of gold to the man in the blue tunic at the door of a mud-brick house. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 6,
+      "text": "But the other man shook his head. \"I sold you the land and everything in it. The gold is yours!\"",
+      "illustration_prompt": "The man in the blue tunic smiling and holding up both hands to refuse, the man in the green tunic still holding out a clay jar of gold. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 7,
+      "text": "\"No, it is yours!\" \"No, it is yours!\"",
+      "illustration_prompt": "Aclay jar of gold coins on the ground between two pairs of leather shoes, seen from low down; no faces. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 8,
+      "text": "So they went to a wise man and asked him to decide.",
+      "illustration_prompt": "The man in the green tunic and the man in the blue tunic walking side by side up a path to a house on a hill, a clay jar between them. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 9,
+      "text": "\"Do you have children?\" the wise man asked. \"I have a son,\" said one. \"I have a daughter,\" said the other.",
+      "illustration_prompt": "An old man with a white beard, a purple robe and a white turban sitting under a big tree, one hand raised as he thinks, a clay jar of gold in front of him. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 10,
+      "text": "\"Let them marry each other,\" he said. \"Spend some of the gold on them, and give the rest to people in need.\"",
+      "illustration_prompt": "Atable set for a wedding meal outdoors, with bread, fruit, flowers and lanterns; no people."
+    },
+    {
+      "page_number": 11,
+      "text": "And nobody argued any more.",
+      "illustration_prompt": "The man in the green tunic and the man in the blue tunic hugging like old friends in a sunny field. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 12,
+      "text": "Finding something does not always make it ours. What would you give back, even if nobody was looking?",
+      "illustration_prompt": "Acosy bedroom at night with a small warm lamp and a crescent moon in the window; no people."
+    }
+  ]
+}

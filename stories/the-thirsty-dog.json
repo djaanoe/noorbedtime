@@ -1,0 +1,75 @@
+{
+  "title": "The Thirsty Dog",
+  "slug": "the-thirsty-dog",
+  "publish_date": "2027-01-04",
+  "age_tier": "little_stars",
+  "age_range": "3-5",
+  "reading_time_minutes": 5,
+  "category": "character_building",
+  "source_reference": "Sahih al-Bukhari 2363 and 2466",
+  "source_detail": "A man, a well and a shoe full of water",
+  "theme": "compassion",
+  "description": "A man climbs all the way back down a well for a thirsty dog. A true hadith story about being kind to animals.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Have you ever seen an animal that was thirsty?",
+      "illustration_prompt": "Athin brown dog lying in the small shade of a rock in the desert. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 2,
+      "text": "The Prophet ﷺ told a story about a man who was walking on a long, hot road.",
+      "illustration_prompt": "The man walking along a dusty desert road under a big hot sun. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 3,
+      "text": "He was so thirsty! Then he found a well.",
+      "illustration_prompt": "The man looking happily down into an old stone well in the desert. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 4,
+      "text": "There was no bucket, so he climbed down and drank.",
+      "illustration_prompt": "The man climbing down the inside of a stone well toward cool blue water below."
+    },
+    {
+      "page_number": 5,
+      "text": "When he climbed out, he saw a dog. It was panting, and licking the wet mud.",
+      "illustration_prompt": "Athin brown dog with its tongue out sniffing a small patch of wet mud beside a stone well. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 6,
+      "text": "\"This dog is as thirsty as I was,\" the man said.",
+      "illustration_prompt": "The man kneeling down and looking kindly at a thin brown dog beside a stone well. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 7,
+      "text": "So down the well he went, all over again.",
+      "illustration_prompt": "The man barefoot on one foot climbing down into a stone well, seen from above."
+    },
+    {
+      "page_number": 8,
+      "text": "He filled his shoe with water. He held it in his teeth so he could climb with both hands.",
+      "illustration_prompt": "The man climbing up the inside of a stone well, holding a dripping leather shoe in his teeth."
+    },
+    {
+      "page_number": 9,
+      "text": "Then he gave the dog a drink.",
+      "illustration_prompt": "The man holding a leather shoe full of water while a thin brown dog drinks from it happily. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 10,
+      "text": "Allah thanked him for it, and forgave him.",
+      "illustration_prompt": "Soft golden light spreading over the desert, a stone well with a happy brown dog sitting beside it."
+    },
+    {
+      "page_number": 11,
+      "text": "People asked, \"Do we get a reward for being kind to animals?\" The Prophet ﷺ said, \"Yes, for every living thing.\"",
+      "illustration_prompt": "Acat, a small bird, a goat and a camel resting together peacefully in the shade of a big tree; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 12,
+      "text": "Is there an animal near your home that might need some water tomorrow?",
+      "illustration_prompt": "Asmall bowl of water on a doorstep at night under the moon, a little cat beside it; no people."
+    }
+  ]
+}

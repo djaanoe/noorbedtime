@@ -1,0 +1,75 @@
+{
+  "title": "A Tree for the Birds",
+  "slug": "a-tree-for-the-birds",
+  "publish_date": "2027-01-20",
+  "age_tier": "little_stars",
+  "age_range": "3-5",
+  "reading_time_minutes": 5,
+  "category": "daily_life",
+  "source_reference": "Sahih al-Bukhari 2320",
+  "source_detail": "Planting something that others can eat from",
+  "theme": "generosity",
+  "description": "You plant one little seed. A bird eats, a goat eats, a friend eats, and every bite is a gift. For ages 3 to 5.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Here is a tiny seed. What will it be?",
+      "illustration_prompt": "One tiny brown seed in a small open child hand; no face."
+    },
+    {
+      "page_number": 2,
+      "text": "Dig, dig, dig. Put it in the soil.",
+      "illustration_prompt": "The girl kneeling in a garden digging a small hole with a little spade. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 3,
+      "text": "Give it water, and wait.",
+      "illustration_prompt": "The girl pouring water from a small blue can onto brown soil. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 4,
+      "text": "One day, a little green leaf says hello!",
+      "illustration_prompt": "One tiny green sprout with two leaves in brown soil; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 5,
+      "text": "Allah makes it grow, and grow, and grow.",
+      "illustration_prompt": "Arow of four plants growing from a tiny sprout to a tall leafy tree; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 6,
+      "text": "Now it is a tree, and it is full of fruit.",
+      "illustration_prompt": "Atall leafy tree full of round red fruit in a green garden; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 7,
+      "text": "A bird comes. Peck, peck, peck!",
+      "illustration_prompt": "Asmall yellow bird eating a red fruit on a branch; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 8,
+      "text": "A goat comes. Munch, munch, munch!",
+      "illustration_prompt": "Asmall white goat stretching up on its back legs to eat green leaves from a low branch; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 9,
+      "text": "A friend comes. Crunch!",
+      "illustration_prompt": "The girl handing a round red fruit to a smiling little boy in a striped shirt under a fruit tree. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 10,
+      "text": "The Prophet ﷺ said that when a Muslim plants something, and a bird or a person or an animal eats from it, it is a gift of charity.",
+      "illustration_prompt": "Abird, a goat and a cat resting together in the shade of a big fruit tree; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 11,
+      "text": "So that one little seed is a gift again and again.",
+      "illustration_prompt": "Abig fruit tree glowing in golden sunset light with many small birds flying to it; no people."
+    },
+    {
+      "page_number": 12,
+      "text": "What would you like to plant?",
+      "illustration_prompt": "Asmall clay pot with one green sprout on a bedroom window sill at night, moon outside; no people."
+    }
+  ]
+}

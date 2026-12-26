@@ -1,0 +1,75 @@
+{
+  "title": "The Guard of the Ramadan Food",
+  "slug": "the-guard-of-the-ramadan-food",
+  "publish_date": "2026-12-26",
+  "age_tier": "rising_moons",
+  "age_range": "6-8",
+  "reading_time_minutes": 5,
+  "category": "islamic_history",
+  "source_reference": "Sahih al-Bukhari 2311",
+  "source_detail": "Abu Hurayrah guards the charity of Ramadan and learns about Ayat al-Kursi",
+  "theme": "wisdom",
+  "description": "Someone keeps coming at night to take the food meant for the poor. Abu Hurayrah catches him three times, and learns something about bedtime.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Have you ever been asked to look after something important?",
+      "illustration_prompt": "Asmall oil lantern glowing beside a closed wooden door at night; no people."
+    },
+    {
+      "page_number": 2,
+      "text": "It was Ramadan. The Prophet ﷺ asked Abu Hurayrah to guard the food that people had given for charity.",
+      "illustration_prompt": "Sacks of grain and baskets of dates stacked in a mud-brick store room, a lantern on the floor; no people."
+    },
+    {
+      "page_number": 3,
+      "text": "In the night, someone crept in and began to take the food by the handful!",
+      "illustration_prompt": "Adark hooded figure, seen only from behind, the face not visible, bending over an open sack of grain in a dim store room."
+    },
+    {
+      "page_number": 4,
+      "text": "Abu Hurayrah caught him. \"I am poor,\" the man said. \"I have a family.\" Abu Hurayrah felt sorry for him and let him go.",
+      "illustration_prompt": "Abu Hurayrah, a man in a long dark green robe and a cream head cloth, seen only from behind, the face not visible, holding up a lantern at an open door while a dark hooded figure walks away into the night."
+    },
+    {
+      "page_number": 5,
+      "text": "In the morning, the Prophet ﷺ said, \"He lied to you. He will come back.\"",
+      "illustration_prompt": "Morning sunlight over the quiet courtyard of a simple ancient mosque made of mud brick with a roof of palm branches; no people."
+    },
+    {
+      "page_number": 6,
+      "text": "And he did! He promised never to come again, and Abu Hurayrah let him go once more.",
+      "illustration_prompt": "Spilled grain on a stone floor with a trail of footprints leading out of an open door into the moonlight; no people."
+    },
+    {
+      "page_number": 7,
+      "text": "On the third night, he came again. \"This is the last time,\" said Abu Hurayrah. \"You keep breaking your promise.\"",
+      "illustration_prompt": "Abu Hurayrah, a man in a long dark green robe and a cream head cloth, seen only from behind, the face not visible, standing firmly in a doorway with a lantern, blocking the way of a dark hooded figure in the store room."
+    },
+    {
+      "page_number": 8,
+      "text": "\"Let me go,\" said the man, \"and I will teach you some words that will help you.\"",
+      "illustration_prompt": "Alantern on the floor casting two long shadows of robed men on a mud-brick wall."
+    },
+    {
+      "page_number": 9,
+      "text": "\"When you go to bed, recite Ayat al-Kursi. Allah will send a guard to watch over you until morning.\"",
+      "illustration_prompt": "Asimple sleeping mat and pillow in a mud-brick room, moonlight and soft golden light all around it; no people."
+    },
+    {
+      "page_number": 10,
+      "text": "Abu Hurayrah told the Prophet ﷺ what he had heard. \"He told you the truth this time,\" the Prophet said, \"even though he is a liar.\"",
+      "illustration_prompt": "Sunrise over ancient mud-brick houses and date palms, birds in the sky; no people. All the houses are plain flat-roofed mud-brick houses."
+    },
+    {
+      "page_number": 11,
+      "text": "\"Do you know who it was? It was Shaytan.\" But the good words were true, and they are still ours to say.",
+      "illustration_prompt": "Adark night cloud blowing far away over the desert as bright stars come out; no people."
+    },
+    {
+      "page_number": 12,
+      "text": "Tonight, Allah can guard you too. Shall we say Ayat al-Kursi together?",
+      "illustration_prompt": "Acosy bedroom at night with a small warm lamp and a crescent moon in the window; no people."
+    }
+  ]
+}

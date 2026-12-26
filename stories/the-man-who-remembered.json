@@ -1,0 +1,75 @@
+{
+  "title": "The Man Who Remembered",
+  "slug": "the-man-who-remembered",
+  "publish_date": "2027-02-01",
+  "age_tier": "rising_moons",
+  "age_range": "6-8",
+  "reading_time_minutes": 5,
+  "category": "character_building",
+  "source_reference": "Sahih al-Bukhari 3464",
+  "source_detail": "Three men and an angel",
+  "theme": "gratitude",
+  "description": "An angel helps three men in need. Years later, he comes back to see who remembers. A hadith story about saying thank you.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Do you remember a time when someone helped you?",
+      "illustration_prompt": "An open hand reaching down to help another hand up; no faces."
+    },
+    {
+      "page_number": 2,
+      "text": "The Prophet ﷺ told a story about three men. One was ill and his skin hurt. One had lost his hair. One could not see.",
+      "illustration_prompt": "Three men in simple worn robes and head cloths, seen only from behind, the face not visible, sitting apart from each other along a village wall."
+    },
+    {
+      "page_number": 3,
+      "text": "Allah sent an angel to each of them. \"What would you like most?\" the angel asked.",
+      "illustration_prompt": "Three beams of soft golden light coming down from the clouds over a small village; no people. All the houses are plain flat-roofed mud-brick houses."
+    },
+    {
+      "page_number": 4,
+      "text": "With Allah's help, the first man got healthy skin. The second got beautiful hair. The third could see!",
+      "illustration_prompt": "The shepherd, eyes wide with joy, looking at his own hands and at a bright flower for the first time. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 5,
+      "text": "Each man was given an animal too: a camel, a cow and a sheep.",
+      "illustration_prompt": "One brown camel, one spotted cow and one white sheep standing side by side in a green field; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 6,
+      "text": "The animals had babies, and more babies, until there was a valley full of camels, a valley full of cows and a valley full of sheep.",
+      "illustration_prompt": "Three green valleys side by side, one full of camels, one full of cows and one full of white sheep; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 7,
+      "text": "Then the angel came back, looking like a poor traveller. \"Please, will you give me a camel for my journey?\" he asked the first man.",
+      "illustration_prompt": "Apoor traveller in a patched cloak with a walking stick, seen only from behind, the face not visible, standing at the edge of a field full of camels."
+    },
+    {
+      "page_number": 8,
+      "text": "\"No,\" said the man. \"I have too much to pay for already.\" \"Were you not poor once?\" \"Me? Never!\" he said. That was not true.",
+      "illustration_prompt": "Aman in a rich red robe and turban, seen only from behind, the face not visible, turning away with one hand raised to refuse, camels behind him."
+    },
+    {
+      "page_number": 9,
+      "text": "The second man said no as well. He had forgotten too.",
+      "illustration_prompt": "Abig wooden gate shut tight in front of a field of cows; no people."
+    },
+    {
+      "page_number": 10,
+      "text": "Then the traveller came to the third man and asked for one sheep.",
+      "illustration_prompt": "The shepherd standing among his white sheep, listening kindly to a poor traveller in a patched cloak, seen only from behind, the face not visible,. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 11,
+      "text": "\"I could not see, and Allah gave me my sight,\" he said. \"I was poor, and Allah gave me plenty. Take whatever you like!\"",
+      "illustration_prompt": "The shepherd with open arms and a big smile, offering his whole flock of white sheep in a green valley. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 12,
+      "text": "He remembered. What has Allah given you that you want to remember tonight?",
+      "illustration_prompt": "Acosy bedroom at night with a small warm lamp and a crescent moon in the window; no people."
+    }
+  ]
+}

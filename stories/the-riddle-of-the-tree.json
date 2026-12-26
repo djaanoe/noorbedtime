@@ -1,0 +1,75 @@
+{
+  "title": "The Riddle of the Tree",
+  "slug": "the-riddle-of-the-tree",
+  "publish_date": "2027-01-29",
+  "age_tier": "rising_moons",
+  "age_range": "6-8",
+  "reading_time_minutes": 5,
+  "category": "islamic_history",
+  "source_reference": "Sahih al-Bukhari 61 and 131",
+  "source_detail": "Abdullah ibn Umar as a boy",
+  "theme": "knowledge",
+  "description": "The Prophet asks a riddle about a tree. One boy knows the answer, but he feels too shy to say it.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Do you like riddles? Here is a very old one.",
+      "illustration_prompt": "Asunny garden path with many different trees on both sides; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 2,
+      "text": "One day, the Prophet ﷺ sat with his companions. A boy named Abdullah was there too.",
+      "illustration_prompt": "Several men in long robes and head cloths and one small boy in a blue tunic, all seen only from behind, sitting on mats in the shade of a palm-branch roof. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 3,
+      "text": "\"There is a tree whose leaves do not fall,\" said the Prophet ﷺ. \"It is like a Muslim. Tell me, what is it?\"",
+      "illustration_prompt": "One mysterious tall tree shape in silhouette on a hill against a glowing golden sky; no people."
+    },
+    {
+      "page_number": 4,
+      "text": "Everyone began to think. They thought of all the trees in the desert.",
+      "illustration_prompt": "Awide desert valley with thorny acacia trees, bushes and shrubs; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 5,
+      "text": "Was it this one? Was it that one?",
+      "illustration_prompt": "Three very different desert trees side by side, one thorny, one round and one bent by the wind; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 6,
+      "text": "Abdullah thought, \"It is the date palm!\"",
+      "illustration_prompt": "Asmall boy in a blue tunic, seen only from behind, the face not visible, looking up at a tall date palm full of golden dates. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 7,
+      "text": "But he looked around. Everyone else was older. He felt shy, so he said nothing.",
+      "illustration_prompt": "One small boy in a blue tunic sitting among tall grown men in long robes, all seen only from behind."
+    },
+    {
+      "page_number": 8,
+      "text": "\"Tell us, what is it?\" they asked. The Prophet ﷺ said, \"It is the date palm.\"",
+      "illustration_prompt": "Close view looking up into the green crown of a date palm with big bunches of golden dates; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 9,
+      "text": "Abdullah had been right all along!",
+      "illustration_prompt": "Ripe golden dates on a woven tray beside a green palm leaf; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 10,
+      "text": "Later he told his father, Umar, what he had been thinking.",
+      "illustration_prompt": "Asmall boy in a blue tunic and his father in a long brown robe and head cloth, seen only from behind, the face not visible, walking hand in hand along a path of date palms at sunset."
+    },
+    {
+      "page_number": 11,
+      "text": "Umar said he would have loved to hear him say it, more than having many precious things.",
+      "illustration_prompt": "Warm sunset light over an ancient town and a garden of date palms; no people. All the houses are plain flat-roofed mud-brick houses."
+    },
+    {
+      "page_number": 12,
+      "text": "Did you ever know an answer and feel too shy to say it? You can tell me now.",
+      "illustration_prompt": "Asmall potted date palm on a bedroom window sill at night, a little lamp beside it; no people."
+    }
+  ]
+}

@@ -37,6 +37,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: story.title,
       description: story.description,
       type: "article",
+      publishedTime: story.publish_date,
       images: [{ url: `/illustrations/${slug}/page-00.webp`, width: 1200, height: 800 }],
     },
   };
@@ -86,6 +87,7 @@ export default async function StoryPage({ params }: Props) {
         ? `${story.source_reference}: ${story.source_detail}`
         : story.source_reference,
       inLanguage: "en",
+      datePublished: story.publish_date,
       isFamilyFriendly: true,
       isAccessibleForFree: true,
       numberOfPages: story.pages.length,
@@ -168,6 +170,18 @@ export default async function StoryPage({ params }: Props) {
                   </div>
                 </div>
               </div>
+
+              <p className="text-xs text-gray-400 mb-4">
+                Published{" "}
+                <time dateTime={story.publish_date}>
+                  {new Date(story.publish_date).toLocaleDateString("en-US", {
+                    year: "numeric",
+                    month: "long",
+                    day: "numeric",
+                    timeZone: "UTC",
+                  })}
+                </time>
+              </p>
 
               {translatedLangs.length > 0 && (
                 <p className="text-xs text-gray-500 mb-4">

@@ -1,0 +1,75 @@
+{
+  "title": "One Bowl of Milk",
+  "slug": "one-bowl-of-milk",
+  "publish_date": "2027-01-08",
+  "age_tier": "rising_moons",
+  "age_range": "6-8",
+  "reading_time_minutes": 5,
+  "category": "islamic_history",
+  "source_reference": "Sahih al-Bukhari 6452",
+  "source_detail": "Abu Hurayrah and the people of the Suffah",
+  "theme": "generosity",
+  "description": "Abu Hurayrah is very hungry, and there is only one bowl of milk. Then he is asked to share it with everyone.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Have you ever been so hungry that you could think of nothing else?",
+      "illustration_prompt": "An empty clay plate on a woven mat in a bare mud-brick room; no people."
+    },
+    {
+      "page_number": 2,
+      "text": "Abu Hurayrah was that hungry. He sat by the road and hoped that someone would notice.",
+      "illustration_prompt": "Abu Hurayrah, a man in a long dark green robe and a cream head cloth, seen only from behind, the face not visible, sitting alone at the side of a dusty road. It is bright daytime: light blue sky, strong sunshine, short shadows. All the houses are plain flat-roofed mud-brick houses."
+    },
+    {
+      "page_number": 3,
+      "text": "People he knew passed by, but they did not see that he was hungry.",
+      "illustration_prompt": "Two men in long robes and head cloths, seen only from behind, the face not visible, walking away down a sunny road between date palms. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 4,
+      "text": "Then the Prophet ﷺ came. He smiled, because he understood. \"Follow me,\" he said.",
+      "illustration_prompt": "Abu Hurayrah, a man in a long dark green robe and a cream head cloth, seen only from behind, the face not visible, standing up from the side of a road, warm golden sunlight shining from ahead of him."
+    },
+    {
+      "page_number": 5,
+      "text": "In the house there was a bowl of milk, a gift from someone.",
+      "illustration_prompt": "Awooden bowl of white milk on a low table beside a small window; no people."
+    },
+    {
+      "page_number": 6,
+      "text": "\"Go and call the people of the Suffah,\" said the Prophet ﷺ. They were poor, and they had no family to go to.",
+      "illustration_prompt": "Asimple shaded area with a roof of palm branches along a mud-brick wall, mats on the ground, several men in robes, seen only from behind, the face not visible, sitting there."
+    },
+    {
+      "page_number": 7,
+      "text": "Abu Hurayrah thought, \"How will this little milk be enough? Will there be any left for me?\"",
+      "illustration_prompt": "Abu Hurayrah, a man in a long dark green robe and a cream head cloth, seen only from behind, the face not visible, standing in a doorway looking at one small bowl of milk on a table."
+    },
+    {
+      "page_number": 8,
+      "text": "But he went and called them. They came in and sat down.",
+      "illustration_prompt": "Many men in simple long robes and head cloths, seen only from behind, the face not visible, sitting close together in a mud-brick room."
+    },
+    {
+      "page_number": 9,
+      "text": "He gave the bowl to the first man, who drank until he was full. Then the next man, and the next.",
+      "illustration_prompt": "Close view of two hands with long green sleeves passing a wooden bowl of milk to two other hands; no faces."
+    },
+    {
+      "page_number": 10,
+      "text": "Everyone drank until they were full. And there was still milk in the bowl!",
+      "illustration_prompt": "Awooden bowl still full of white milk held in two open hands, soft golden light around it; no faces."
+    },
+    {
+      "page_number": 11,
+      "text": "\"Sit and drink,\" the Prophet ﷺ told Abu Hurayrah. \"Drink. Drink more!\" He drank until he had no room left. Then the Prophet praised Allah and drank last.",
+      "illustration_prompt": "Abu Hurayrah, a man in a long dark green robe and a cream head cloth, seen only from behind, the face not visible, sitting on a mat holding a wooden bowl up with both hands, warm lamplight in the room."
+    },
+    {
+      "page_number": 12,
+      "text": "Allah can make a little into plenty. What could you share tomorrow, even if it is small?",
+      "illustration_prompt": "Acosy bedroom at night with a small warm lamp and a crescent moon in the window; no people."
+    }
+  ]
+}

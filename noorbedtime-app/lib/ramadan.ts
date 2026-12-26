@@ -19,18 +19,18 @@ export const RAMADAN_PARTS: RamadanPart[] = [
   {
     id: "first-ten-nights",
     title: "Nights 1 to 10",
-    intro: "Two stories about fasting to begin with, then the first prophets, from Adam to Ibrahim.",
+    intro: "The new moon comes first, then three stories about fasting, then the first prophets, from Adam to Ibrahim.",
     nights: [
+      { slug: "looking-for-the-new-moon", ask: "What are you looking forward to in Ramadan?" },
       { slug: "from-suhoor-to-iftar", ask: "What are you looking forward to most at iftar?" },
       { slug: "the-woollen-toys", ask: "What helps you when you have to wait?" },
+      { slug: "the-gate-called-ar-rayyan", ask: "What is something wonderful you once had to wait for?" },
       { slug: "adam-learns-the-names", ask: "What is something new you learned today?" },
-      { slug: "three-prophets-to-remember", ask: "What small good thing did you do today?" },
       { slug: "nuh-and-the-great-ship", ask: "When is it hard to keep trying?" },
       { slug: "hud-and-the-strong-wind", ask: "What did Allah give you that makes you strong?" },
       { slug: "salih-and-the-she-camel", ask: "What has someone trusted you to take care of?" },
       { slug: "ibrahim-looks-at-the-sky", ask: "What do you see in the sky tonight, and who made it?" },
       { slug: "the-guests-who-brought-good-news", ask: "Who would you like to invite for iftar?" },
-      { slug: "shepherd-lost-lamb", ask: "What do you do when something is very hard?" },
     ],
   },
   {
@@ -53,18 +53,18 @@ export const RAMADAN_PARTS: RamadanPart[] = [
   {
     id: "last-ten-nights",
     title: "Nights 21 to 30",
-    intro: "Laylat al-Qadr comes first, because Muslims look for it in the last ten nights. The final story is about sharing, just before Eid.",
+    intro: "Laylat al-Qadr comes first, because Muslims look for it in the last ten nights. The final story is for the night before Eid.",
     nights: [
       { slug: "night-better-than-a-thousand-months", ask: "What would you like to ask Allah for tonight?" },
+      { slug: "more-generous-than-the-wind", ask: "What could you give someone this week?" },
+      { slug: "the-guard-of-the-ramadan-food", ask: "What would you like to read before you sleep tonight?" },
       { slug: "ilyas-speaks-the-truth", ask: "When is it hard to tell the truth?" },
       { slug: "yunus-and-the-big-fish", ask: "What can we say to Allah when we make a mistake?" },
       { slug: "the-quiet-prayer-of-zakariya", ask: "What would you whisper in a quiet prayer?" },
       { slug: "the-first-word-was-read", ask: "Which part of the Quran do you know by heart?" },
       { slug: "cave-of-courage", ask: "Who can you remember when you are afraid?" },
-      { slug: "give-the-little-birds-back", ask: "How can you be gentle with an animal?" },
-      { slug: "prophet-smile", ask: "Who did you make smile today?" },
-      { slug: "honest-fisherman", ask: "What would you do if you found something that is not yours?" },
       { slug: "boy-shared-last-date", ask: "What could you share with someone for Eid?" },
+      { slug: "dates-before-the-eid-prayer", ask: "What was your favourite part of Ramadan?" },
     ],
   },
 ];
@@ -72,7 +72,7 @@ export const RAMADAN_PARTS: RamadanPart[] = [
 export const RAMADAN_FAQ = [
   {
     q: "What are good Ramadan stories for kids?",
-    a: "Start with stories about the month itself: a day of fasting from suhoor to iftar, the children of Madinah who played with woollen toys while they learned to fast, and Laylat al-Qadr. After that, stories of the prophets in the Quran work well, because Ramadan is the month the Quran was revealed (Quran 2:185).",
+    a: "Start with stories about the month itself: looking for the new moon, a day of fasting from suhoor to iftar, the children of Madinah who played with woollen toys while they learned to fast, the gate of Paradise for people who fasted, and Laylat al-Qadr. After that, stories of the prophets in the Quran work well, because Ramadan is the month the Quran was revealed (Quran 2:185).",
   },
   {
     q: "Which story should we read on Laylat al-Qadr?",
@@ -80,7 +80,7 @@ export const RAMADAN_FAQ = [
   },
   {
     q: "What if we miss a night, or Ramadan has only 29 days?",
-    a: "Read two short stories the next night, or skip one. Each story stands on its own, except Yusuf's, which runs over nights 11 to 13. If the month has 29 days, keep the last story for the night of Eid.",
+    a: "Read two short stories the next night, or skip one. Each story stands on its own, except Yusuf's, which runs over nights 11 to 13. If the month has 29 days, skip one and keep the last story for the night before Eid.",
   },
   {
     q: "What age is this plan for?",

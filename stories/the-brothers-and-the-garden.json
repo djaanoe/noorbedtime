@@ -1,0 +1,75 @@
+{
+  "title": "The Brothers and the Garden",
+  "slug": "the-brothers-and-the-garden",
+  "publish_date": "2027-01-25",
+  "age_tier": "rising_moons",
+  "age_range": "6-8",
+  "reading_time_minutes": 5,
+  "category": "quran_inspired",
+  "source_reference": "Quran 68:17-33",
+  "source_detail": "The people of the garden, Surah Al-Qalam",
+  "theme": "generosity",
+  "description": "They whisper a plan so that no poor person will get any of their fruit. In the morning, the garden is not what they expect.",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Have you ever kept something just for yourself, and then wished you had shared it?",
+      "illustration_prompt": "One red apple on a table beside an empty plate; no people."
+    },
+    {
+      "page_number": 2,
+      "text": "The Quran tells us about some people who owned a garden full of fruit.",
+      "illustration_prompt": "Abeautiful garden with rows of trees heavy with ripe red and golden fruit; no people. It is bright daytime: light blue sky, strong sunshine, short shadows."
+    },
+    {
+      "page_number": 3,
+      "text": "One evening they made a promise to each other. \"Early in the morning, we will pick it all.\"",
+      "illustration_prompt": "The three men sitting together around a small lantern at night, planning."
+    },
+    {
+      "page_number": 4,
+      "text": "They did not say, \"If Allah wills.\"",
+      "illustration_prompt": "Three empty baskets waiting by a wooden door at night; no people."
+    },
+    {
+      "page_number": 5,
+      "text": "While they slept, something came upon the garden from their Lord.",
+      "illustration_prompt": "Adark swirling storm cloud over a walled garden at night; no people."
+    },
+    {
+      "page_number": 6,
+      "text": "At dawn they called to one another, \"Come early, if you want to pick the fruit!\"",
+      "illustration_prompt": "The three men stepping out of a mud-brick house at dawn, each holding an empty basket."
+    },
+    {
+      "page_number": 7,
+      "text": "Off they went, whispering, \"Do not let any poor person come in today.\"",
+      "illustration_prompt": "The three men tiptoeing along a path at dawn, leaning close together and whispering, fingers on their lips."
+    },
+    {
+      "page_number": 8,
+      "text": "But when they saw the garden, they stopped. It was bare. \"We must be lost!\" they said.",
+      "illustration_prompt": "The three men with shocked faces at an open gate, looking at a garden of bare black trees with no leaves and no fruit."
+    },
+    {
+      "page_number": 9,
+      "text": "Then they understood. \"No, it is all gone.\"",
+      "illustration_prompt": "Bare dark tree branches with no leaves against a pale grey morning sky; no people."
+    },
+    {
+      "page_number": 10,
+      "text": "The best one among them said, \"Did I not tell you to remember Allah?\"",
+      "illustration_prompt": "One of the three men, the one in green, speaking gently with an open hand while the other two look down at the ground."
+    },
+    {
+      "page_number": 11,
+      "text": "They were sorry. \"We did wrong,\" they said. \"Glory be to our Lord. Perhaps He will give us something better. We turn to Him in hope.\"",
+      "illustration_prompt": "The three men sitting on the ground in a bare garden at sunrise with open hands raised in prayer."
+    },
+    {
+      "page_number": 12,
+      "text": "What we have is a gift from Allah, and there is enough in it to share. What could you share tomorrow?",
+      "illustration_prompt": "One small green leaf growing on a bare branch in morning light; no people."
+    }
+  ]
+}
