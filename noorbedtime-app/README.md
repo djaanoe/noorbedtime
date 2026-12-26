@@ -40,8 +40,11 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
+## Deploy
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+noorbedtime.com runs on Cloudflare Workers (static export in `./out`, settings in `wrangler.jsonc`).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- A push to `main` builds and deploys the live site. Other branches get a preview URL on `workers.dev`, which also shows stories that are not released yet.
+- Redirects live in `public/_redirects`, headers in `public/_headers`. The copies in `vercel.json` are not used by the live site.
+- `worker/index.js` only handles `/audio/*`, so audio can be played in parts (needed for Safari and for seeking).
+- Vercel no longer deploys this repo (`git.deploymentEnabled` is `false` in `vercel.json`).

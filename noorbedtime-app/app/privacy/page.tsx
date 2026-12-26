@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 export default function PrivacyPage() {
-  const updated = "May 2026";
+  const updated = "December 2026";
 
   return (
     <>
@@ -90,7 +90,7 @@ export default function PrivacyPage() {
                   {" "}(Analytics + AdSense)
                 </li>
                 <li>
-                  <a href="https://vercel.com/legal/privacy-policy" className="text-gold hover:underline" target="_blank" rel="noopener noreferrer">Vercel Privacy Policy</a>
+                  <a href="https://www.cloudflare.com/privacypolicy/" className="text-gold hover:underline" target="_blank" rel="noopener noreferrer">Cloudflare Privacy Policy</a>
                   {" "}(hosting)
                 </li>
               </ul>

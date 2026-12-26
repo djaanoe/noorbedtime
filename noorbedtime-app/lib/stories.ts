@@ -18,7 +18,9 @@ const FREE_SLUGS = new Set([
 // The daily release workflow rebuilds the site at 05:00 in Jakarta, so a story's day starts there.
 const TODAY = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Jakarta" });
 // Previews and local work show every story, so the coming ones can be checked first.
-const SHOW_UNRELEASED = process.env.VERCEL_ENV === "preview" || process.env.NODE_ENV === "development";
+// Cloudflare's build sets WORKERS_CI_BRANCH; only main is the live site.
+const PREVIEW_BRANCH = process.env.WORKERS_CI_BRANCH ?? "main";
+const SHOW_UNRELEASED = PREVIEW_BRANCH !== "main" || process.env.NODE_ENV === "development";
 
 /** Every story that is live. Stories with a later publish_date are left out. */
 export function getAllStories(): Story[] {
