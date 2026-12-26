@@ -1,7 +1,7 @@
 name: Release stories
 
 # Every morning at 05:00 in Jakarta: if a story's publish_date has arrived, push a small commit
-# to main. That commit makes Vercel rebuild the site, and the build then includes the story.
+# to main. That commit makes Cloudflare rebuild the site, and the build then includes the story.
 on:
   schedule:
     - cron: "0 22 * * *"
