@@ -115,6 +115,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `https://noorbedtime.com/story/${s.slug}`,
     priority: 0.85,
     changeFrequency: "weekly",
+    lastModified: s.publish_date,
   }));
 
   return [

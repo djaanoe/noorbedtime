@@ -7,6 +7,8 @@ export interface StoryPage {
 export interface Story {
   title: string;
   slug: string;
+  /** The day the story goes live, as YYYY-MM-DD. Until then it is left out of the build. */
+  publish_date: string;
   age_tier: "little_stars" | "rising_moons" | "young_explorers";
   age_range: string;
   reading_time_minutes: number;

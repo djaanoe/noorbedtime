@@ -15,35 +15,30 @@ const FREE_SLUGS = new Set([
   "light-of-patience-yusuf",
 ]);
 
+// The daily release workflow rebuilds the site at 05:00 in Jakarta, so a story's day starts there.
+const TODAY = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Jakarta" });
+// Previews and local work show every story, so the coming ones can be checked first.
+const SHOW_UNRELEASED = process.env.VERCEL_ENV === "preview" || process.env.NODE_ENV === "development";
+
+/** Every story that is live. Stories with a later publish_date are left out. */
 export function getAllStories(): Story[] {
   try {
     const files = fs.readdirSync(STORIES_DIR).filter((f) => f.endsWith(".json"));
-    return files.map((file) => {
-      const raw = fs.readFileSync(path.join(STORIES_DIR, file), "utf-8");
-      const story: Story = JSON.parse(raw);
-      story.is_free = FREE_SLUGS.has(story.slug);
-      return story;
-    });
+    return files
+      .map((file) => {
+        const raw = fs.readFileSync(path.join(STORIES_DIR, file), "utf-8");
+        const story: Story = JSON.parse(raw);
+        story.is_free = FREE_SLUGS.has(story.slug);
+        return story;
+      })
+      .filter((s) => SHOW_UNRELEASED || s.publish_date <= TODAY);
   } catch {
     return [];
   }
 }
 
 export function getStoryBySlug(slug: string): Story | null {
-  try {
-    const files = fs.readdirSync(STORIES_DIR).filter((f) => f.endsWith(".json"));
-    for (const file of files) {
-      const raw = fs.readFileSync(path.join(STORIES_DIR, file), "utf-8");
-      const story: Story = JSON.parse(raw);
-      if (story.slug === slug) {
-        story.is_free = FREE_SLUGS.has(story.slug);
-        return story;
-      }
-    }
-    return null;
-  } catch {
-    return null;
-  }
+  return getAllStories().find((s) => s.slug === slug) ?? null;
 }
 
 export function getStoriesByTier(tier: Story["age_tier"]): Story[] {

@@ -1,0 +1,30 @@
+name: Release stories
+
+# Every morning at 05:00 in Jakarta: if a story's publish_date has arrived, push a small commit
+# to main. That commit makes Vercel rebuild the site, and the build then includes the story.
+on:
+  schedule:
+    - cron: "0 22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Push a release commit when stories are due
+        run: |
+          due=$(python3 scripts/list-due-stories.py)
+          if [ -z "$due" ]; then
+            echo "No stories due today."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add noorbedtime-app/last-release.txt
+          git commit -m "Release stories" -m "$due"
+          git push
